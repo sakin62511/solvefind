@@ -35,6 +35,8 @@ on the site is an original one-liner written for SolveFind.
   sub-intent for the category: website→fix, excel→formula, video→edit, design→photo,
   research→search.
 - Return the top 5 with score > 0. If no category is detected, search all tools by token score.
+- Qualification (anti-fabrication rule): a tool may only appear if it genuinely matches — (a) its category is the detected category, or (b) its name contains a query token corroborated by a topical token (a known single-word category/sub keyword, or a general tag), or (c) one of its general tags matches a query token. Description/best-only matches NEVER qualify. A bare generic verb ('remove') must not drag in an unrelated tool. Name matches use prefix matching only, both sides ≥3 chars.
+- Result count: return count + total (5). When 1–4 qualify, the UI must say "Showing X of 5 verified tools" — never silently show fewer as if that were the Verified-5. When 0 qualify, show the friendly empty state ("No verified match for that yet") + the 5 category cards. Never invent tools to fill the 5.
 - Actually-Free toggle: when on, only tools with free === true are eligible.
 - Ambiguous query (category detected, no sub-intent — e.g. "Excel problem"): show sub-intent
   chips above the results (Formula / Clean data / Charts / Automate) and show the top 5 across
