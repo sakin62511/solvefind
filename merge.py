@@ -63,6 +63,13 @@ STEPS = {
  ('research','notes'):["Open {tool} and create a notebook for your topic.","Add your papers, links and notes in one place.","Ask it questions about your own material.","Check its answers against your sources.","Keep adding to the same notebook — it gets more useful over time."],
 }
 
+def steps_for(cat, sub, tool, free):
+    # Step 1 must never claim a free tier unless the tool is verified free.
+    steps = [s.format(tool=tool) for s in STEPS[(cat, sub)]]
+    if free is not True and steps and 'the free tier needs no card' in steps[0]:
+        steps[0] = f"Open {tool} and sign in if it asks — check the pricing page before you pay."
+    return steps
+
 def urlkey(u):
     try:
         p = urlparse(u)
@@ -110,7 +117,7 @@ for cat, lst in cands.items():
                'free': None, 'desc': make_desc(x['task'], cat, sub),
                'best': f"Best for {SUB_LABEL[(cat, sub)]}.",
                'limits': 'Pricing not verified — check the pricing page on the tool’s site before you pay.',
-               'steps': [s.format(tool=x['name']) for s in STEPS[(cat, sub)]],
+               'steps': steps_for(cat, sub, x['name'], None),
                'source': 'dataset'}
         if add_tool(rec, 'dataset'): n0 += 1
 print('from dataset:', n0)
@@ -143,7 +150,7 @@ for f in glob.glob('awesome-full/*/catalog/tools/*.json'):
            'free': None, 'desc': make_desc(d.get('description',''), cat, sub),
            'best': f"Best for {SUB_LABEL[(cat, sub)]}.",
            'limits': 'Pricing not verified — check the pricing page on the tool’s site before you pay.',
-           'steps': [s.format(tool=name) for s in STEPS[(cat, sub)]],
+           'steps': steps_for(cat, sub, name, None),
            'source': 'awesome'}
     if add_tool(rec, 'awesome'): n1 += 1
 print('from awesome:', n1)
@@ -159,7 +166,7 @@ for (name, url, cat, sub, free, desc, best, limits) in FLAGSHIPS:
     rec = {'name': name, 'url': url, 'category': cat, 'sub': sub, 'free': free,
            'desc': desc, 'best': best,
            'limits': limits if limits else 'Pricing not verified — check the pricing page on the tool’s site before you pay.',
-           'steps': [s.format(tool=name) for s in STEPS[(cat, sub)]],
+           'steps': steps_for(cat, sub, name, free),
            'source': 'flagship'}
     tools[urlkey(url)] = rec
     seen.add(urlkey(url)); seen.add(name.strip().lower())

@@ -9,7 +9,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open AI Excel Translator and sign in if it asks — the free tier needs no card.",
+   "Open AI Excel Translator and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -29,7 +29,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Free AI Excel Formula Generator and sign in if it asks — the free tier needs no card.",
+   "Open Free AI Excel Formula Generator and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -69,7 +69,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open SheetMagic and sign in if it asks — the free tier needs no card.",
+   "Open SheetMagic and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -89,7 +89,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open ChatGPT+ Google Sheet and sign in if it asks — the free tier needs no card.",
+   "Open ChatGPT+ Google Sheet and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -109,7 +109,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open QuickData.ai and sign in if it asks — the free tier needs no card.",
+   "Open QuickData.ai and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -149,7 +149,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Excel Master and sign in if it asks — the free tier needs no card.",
+   "Open Excel Master and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -169,27 +169,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Goodlookup and sign in if it asks — the free tier needs no card.",
-   "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
-   "Copy the formula it gives you and paste it into your spreadsheet.",
-   "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
-   "Save the working formula so you can reuse it next time."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
-  "name": "Tablesmith",
-  "url": "https://m.betgray459.com/",
-  "category": "excel",
-  "sub": "formula",
-  "free": null,
-  "desc": "AI tool for writing Excel formulas.",
-  "best": "Best for writing Excel formulas.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Tablesmith and sign in if it asks — the free tier needs no card.",
+   "Open Goodlookup and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -209,7 +189,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open SheetSavvy AI and sign in if it asks — the free tier needs no card.",
+   "Open SheetSavvy AI and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -249,7 +229,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Finsheet and sign in if it asks — the free tier needs no card.",
+   "Open Finsheet and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -269,7 +249,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Macabacus and sign in if it asks — the free tier needs no card.",
+   "Open Macabacus and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -289,7 +269,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open DatumFuse.AI and sign in if it asks — the free tier needs no card.",
+   "Open DatumFuse.AI and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -309,7 +289,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Grist and sign in if it asks — the free tier needs no card.",
+   "Open Grist and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -329,7 +309,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open ChatFlow App and sign in if it asks — the free tier needs no card.",
+   "Open ChatFlow App and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -349,7 +329,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open BlogNLP and sign in if it asks — the free tier needs no card.",
+   "Open BlogNLP and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -369,7 +349,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Smartaitoolz and sign in if it asks — the free tier needs no card.",
+   "Open Smartaitoolz and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -389,7 +369,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open SV Master by Startupvisors and sign in if it asks — the free tier needs no card.",
+   "Open SV Master by Startupvisors and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -409,7 +389,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Softr Studio and sign in if it asks — the free tier needs no card.",
+   "Open Softr Studio and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -449,7 +429,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Talktotables and sign in if it asks — the free tier needs no card.",
+   "Open Talktotables and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -480,26 +460,6 @@
   "http": 200
  },
  {
-  "name": "Excel Formul Bot",
-  "url": "https://7papuwa4d.com/",
-  "category": "excel",
-  "sub": "formula",
-  "free": null,
-  "desc": "AI tool for writing Excel formulas.",
-  "best": "Best for writing Excel formulas.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Excel Formul Bot and sign in if it asks — the free tier needs no card.",
-   "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
-   "Copy the formula it gives you and paste it into your spreadsheet.",
-   "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
-   "Save the working formula so you can reuse it next time."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
   "name": "Flowshot",
   "url": "https://flowshot.ai/",
   "category": "excel",
@@ -509,7 +469,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Flowshot and sign in if it asks — the free tier needs no card.",
+   "Open Flowshot and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -529,7 +489,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Excelformularizer and sign in if it asks — the free tier needs no card.",
+   "Open Excelformularizer and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -549,7 +509,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open ParallelGPT and sign in if it asks — the free tier needs no card.",
+   "Open ParallelGPT and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -569,7 +529,7 @@
   "best": "Best for writing Excel formulas.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
-   "Open Brayniac and sign in if it asks — the free tier needs no card.",
+   "Open Brayniac and sign in if it asks — check the pricing page before you pay.",
    "Describe what you want in plain words, e.g. “add up sales by month, ignoring blanks”.",
    "Copy the formula it gives you and paste it into your spreadsheet.",
    "Check the first result by hand — if it is wrong, paste the error back and ask for a fix.",
@@ -1298,26 +1258,6 @@
   "source": "dataset",
   "checked": "2026-12-26",
   "http": 200
- },
- {
-  "name": "CalcLeads",
-  "url": "https://www.hugedomains.com/domain_profile.cfm?d=calcleads.com",
-  "category": "website",
-  "sub": "build",
-  "free": null,
-  "desc": "AI tool for building a website.",
-  "best": "Best for building a website.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open CalcLeads and describe the website you want in one or two sentences.",
-   "Pick the design it suggests, or ask for changes in plain words.",
-   "Add your real text, images and links — replace every placeholder.",
-   "Preview the site on phone and desktop before publishing.",
-   "Publish it, then open the live link and click every button yourself."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 403
  },
  {
   "name": "uKit AI",
@@ -2440,26 +2380,6 @@
   "http": 200
  },
  {
-  "name": "CognitiveMill",
-  "url": "https://www.linque.com/",
-  "category": "video",
-  "sub": "edit",
-  "free": null,
-  "desc": "AI tool for editing videos.",
-  "best": "Best for editing videos.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open CognitiveMill and upload your video clip.",
-   "Cut the boring parts first — silence, mistakes, long pauses.",
-   "Add captions so people can follow with the sound off.",
-   "Check the export size and quality before you publish.",
-   "Export in 1080p vertical for Shorts, Reels and TikTok."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
   "name": "Obiklip",
   "url": "https://obiklip.com/",
   "category": "video",
@@ -2590,26 +2510,6 @@
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
   "steps": [
    "Open CAPTURELAB and upload your video clip.",
-   "Cut the boring parts first — silence, mistakes, long pauses.",
-   "Add captions so people can follow with the sound off.",
-   "Check the export size and quality before you publish.",
-   "Export in 1080p vertical for Shorts, Reels and TikTok."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
-  "name": "Klipme",
-  "url": "https://www.linque.com/",
-  "category": "video",
-  "sub": "edit",
-  "free": null,
-  "desc": "AI tool for editing videos.",
-  "best": "Best for editing videos.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Klipme and upload your video clip.",
    "Cut the boring parts first — silence, mistakes, long pauses.",
    "Add captions so people can follow with the sound off.",
    "Check the export size and quality before you publish.",
@@ -2978,26 +2878,6 @@
   "source": "dataset",
   "checked": "2026-12-26",
   "http": 200
- },
- {
-  "name": "NinjaVid",
-  "url": "https://forsale.dynadot.com/ninjavid.com?drefid=2071",
-  "category": "video",
-  "sub": "captions",
-  "free": null,
-  "desc": "AI tool for adding captions and subtitles.",
-  "best": "Best for adding captions and subtitles.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open NinjaVid and upload your video.",
-   "Let it generate captions automatically, then read them through.",
-   "Fix any wrong words — names and slang are where it slips.",
-   "Style the captions so they are readable on a phone.",
-   "Export with captions burned in for social feeds."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 403
  },
  {
   "name": "Video Mood",
@@ -3458,26 +3338,6 @@
   "source": "dataset",
   "checked": "2026-12-26",
   "http": 200
- },
- {
-  "name": "ImgToVideoAI",
-  "url": "https://expireddomains.com/domain/imgtovideoai.com?utm_source=redi",
-  "category": "video",
-  "sub": "edit",
-  "free": null,
-  "desc": "AI tool for editing videos.",
-  "best": "Best for editing videos.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open ImgToVideoAI and upload your video clip.",
-   "Cut the boring parts first — silence, mistakes, long pauses.",
-   "Add captions so people can follow with the sound off.",
-   "Check the export size and quality before you publish.",
-   "Export in 1080p vertical for Shorts, Reels and TikTok."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 403
  },
  {
   "name": "AI Video Cut",
@@ -7880,26 +7740,6 @@
   "http": 200
  },
  {
-  "name": "Slaw",
-  "url": "https://www.atom.com/name/Slaw.ai",
-  "category": "research",
-  "sub": "papers",
-  "free": null,
-  "desc": "AI tool for finding research papers.",
-  "best": "Best for finding research papers.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Slaw and type your research question in plain words.",
-   "Skim the top results — read titles and abstracts first.",
-   "Open 3–5 papers that actually match your question.",
-   "Save the useful ones and note why each matters.",
-   "Follow their citations to find the next papers."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 403
- },
- {
   "name": "PaperClip",
   "url": "https://www.paperclipapp.xyz/",
   "category": "research",
@@ -7918,26 +7758,6 @@
   "source": "dataset",
   "checked": "2026-12-26",
   "http": 200
- },
- {
-  "name": "Arro",
-  "url": "https://www.atom.com/name/Arro.co",
-  "category": "research",
-  "sub": "papers",
-  "free": null,
-  "desc": "AI tool for finding research papers.",
-  "best": "Best for finding research papers.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Arro and type your research question in plain words.",
-   "Skim the top results — read titles and abstracts first.",
-   "Open 3–5 papers that actually match your question.",
-   "Save the useful ones and note why each matters.",
-   "Follow their citations to find the next papers."
-  ],
-  "source": "dataset",
-  "checked": "2026-12-26",
-  "http": 403
  },
  {
   "name": "Linnk AI: Web Research Assistant & PDF Summarizer",
@@ -10260,26 +10080,6 @@
   "http": 200
  },
  {
-  "name": "Kling AI",
-  "url": "https://kling.ai/",
-  "category": "video",
-  "sub": "generate",
-  "free": null,
-  "desc": "AI tool for generating videos with AI.",
-  "best": "Best for generating videos with AI.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Kling AI and write a short prompt describing the scene.",
-   "Pick the style and length, then generate a first draft.",
-   "Watch it fully — AI video often has small glitches.",
-   "Regenerate the weak shots with a clearer prompt.",
-   "Export and check it on a phone before posting."
-  ],
-  "source": "awesome",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
   "name": "Krea AI",
   "url": "https://www.krea.ai/",
   "category": "design",
@@ -11700,26 +11500,6 @@
   "http": 200
  },
  {
-  "name": "Vercel v0",
-  "url": "https://v0.app/",
-  "category": "website",
-  "sub": "design",
-  "free": null,
-  "desc": "AI tool for website design.",
-  "best": "Best for website design.",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
-  "steps": [
-   "Open Vercel v0 and describe the site or screen you want.",
-   "Start from its draft layout instead of a blank page.",
-   "Swap in your own colours, fonts and images.",
-   "Test the design on a phone screen — most visitors are on mobile.",
-   "Export the design or hand it to your builder with the specs."
-  ],
-  "source": "awesome",
-  "checked": "2026-12-26",
-  "http": 200
- },
- {
   "name": "VideoText",
   "url": "https://videotext.io/",
   "category": "video",
@@ -12300,7 +12080,7 @@
   "http": 200
  },
  {
-  "name": "v0",
+  "name": "Vercel v0",
   "url": "https://v0.app/",
   "category": "website",
   "sub": "build",
@@ -12309,7 +12089,7 @@
   "best": "Turning a text description into a working site",
   "limits": "Free credits run out fast on big builds.",
   "steps": [
-   "Open v0 and describe the website you want in one or two sentences.",
+   "Open Vercel v0 and describe the website you want in one or two sentences.",
    "Pick the design it suggests, or ask for changes in plain words.",
    "Add your real text, images and links — replace every placeholder.",
    "Preview the site on phone and desktop before publishing.",
@@ -13121,7 +12901,7 @@
  },
  {
   "name": "Sora",
-  "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+  "url": "https://sora.com/",
   "category": "video",
   "sub": "generate",
   "free": false,

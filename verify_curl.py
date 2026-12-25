@@ -1,5 +1,13 @@
-import json, subprocess, collections
+import json, re, subprocess, collections
 from concurrent.futures import ThreadPoolExecutor, as_completed
+
+# Domains/URL patterns that mean "dead, parked, for sale, or discontinued" even
+# when they return HTTP 200 — a status-code-only liveness check passes them.
+PARKING_RE = re.compile(
+    r'hugedomains\.com|dynadot\.com/forsale|expireddomains\.com|atom\.com/name|'
+    r'dan\.com|sedo\.com|afternic\.com|domain_profile|/forsale|for-sale|'
+    r'discontinuation|sunsetting',
+    re.I)
 
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
 
@@ -20,6 +28,9 @@ def check(url):
     code, final = check_once(url)
     if code == 0 or code >= 500:  # transient / proxy flap: one retry
         code, final = check_once(url)
+    if PARKING_RE.search(final):
+        # Parked / for-sale / discontinued pages return 200 but the tool is gone.
+        return {'alive': False, 'code': code, 'final': final, 'reason': 'parking/sale/discontinued'}
     if 200 <= code < 400 or code in (401, 403, 429):
         return {'alive': True, 'code': code, 'final': final}
     return {'alive': False, 'code': code, 'final': final}

@@ -73,14 +73,19 @@ function detectCategory(tokens) {
   }
   return bestScore > 0 ? best : null;
 }
-function detectSub(cat, tokens) {
+function detectSub(cat, tokens, raw) {
   if (!cat) return null;
   let best = null, bestScore = 0;
   for (const [key, kws] of Object.entries(SUB_KW)) {
     const [c, sub] = key.split('|');
     if (c !== cat) continue;
     let s = 0;
-    for (const tok of tokens) if (kws.some(k => tok === k || tok.includes(k) || k.includes(tok))) s++;
+    // Single-word keywords: token match (exact or substring).
+    for (const tok of tokens) if (kws.some(k => !k.includes(' ') && (tok === k || tok.includes(k) || k.includes(tok)))) s++;
+    // Multi-word keywords ('text to video', 'no code') must match as a phrase
+    // in the raw query — never as a substring of one token ('video' in
+    // 'text to video' used to misroute 'video repurpose' to generate).
+    for (const k of kws) if (k.includes(' ') && raw.includes(k)) s++;
     if (s > bestScore) { bestScore = s; best = sub; }
   }
   return bestScore > 0 ? best : null;
@@ -89,12 +94,12 @@ function search(query, opts = {}) {
   const tokens = tokenize(query);
   const freeOnly = !!opts.freeOnly;
   const cat = detectCategory(tokens);
-  let sub = detectSub(cat, tokens);
+  let sub = detectSub(cat, tokens, query.toLowerCase());
   if (cat && !sub) {
     const raw = translateBangla(query.toLowerCase());
     if (PROBLEM_WORDS.some(w => raw.includes(w))) sub = DEFAULT_SUB_ON_PROBLEM[cat] || null;
   }
-  const wantsFree = tokens.includes('free');
+  const wantsFree = query.toLowerCase().includes('free'); // 'free' is a stopword, so tokens never contain it
   const pool = TOOLS.filter(t => !freeOnly || t.free === true);
   const scored = pool.map(t => {
     let s = 0;
@@ -107,7 +112,11 @@ function search(query, opts = {}) {
       if (hay.includes(tok)) s += 1;
       if (tags.some(g => g === tok || g.includes(tok) || tok.includes(g))) s += 2;
     }
-    if (t.source === 'flagship') s += 5;
+    // Flagship boost only when the tool already matches the query — otherwise
+    // every query (even gibberish or empty) returns the same 5 flagships and
+    // the friendly empty state can never appear.
+    const base = s;
+    if (base > 0 && t.source === 'flagship') s += 5;
     if (wantsFree && t.free === true) s += 1;
     return { t, s };
   });
