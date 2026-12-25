@@ -1,0 +1,570 @@
+{
+  "repo": "global-16k-ai-tools-directory-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "Complete_AI_Tools_Dataset_2025_-_16763_Tools_from_AIToo.parquet",
+      "rows": 16739,
+      "bytes": 2907161,
+      "columns": [
+        {
+          "column": "Name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Link",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Logo",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Category",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Primary Task",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Keywords",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Year Founded",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Short Description",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "industry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "technologies",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Website",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "Website Status",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column013",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column014",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column015",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column016",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column017",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column018",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column019",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column020",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column021",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column022",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column023",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column024",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column025",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column026",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column027",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column028",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column029",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column030",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column031",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column032",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column033",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column034",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column035",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column036",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column037",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column038",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column039",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column040",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column041",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column042",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column043",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column044",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column045",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column046",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column047",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column048",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column049",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column050",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column051",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column052",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column053",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column054",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column055",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column056",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column057",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column058",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column059",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column060",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column061",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column062",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column063",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column064",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column065",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column066",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column067",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column068",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column069",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column070",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column071",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column072",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column073",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column074",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column075",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column076",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column077",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column078",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column079",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column080",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column081",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column082",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column083",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column084",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column085",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column086",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column087",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column088",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column089",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column090",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column091",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column092",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column093",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column094",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column095",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column096",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column097",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column098",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column099",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column100",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column101",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column102",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column103",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column104",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column105",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column106",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column107",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column108",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column109",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column110",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column111",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column112",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column113",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column114",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column115",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column116",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column117",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column118",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column119",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column120",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column121",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column122",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column123",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column124",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column125",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column126",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column127",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column128",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column129",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column130",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column131",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column132",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column133",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column134",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column135",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column136",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column137",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "column138",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}

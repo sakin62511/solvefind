@@ -1,0 +1,15 @@
+import pandas as pd
+df = pd.read_parquet('full.parquet')
+print('shape:', df.shape)
+print('columns:', list(df.columns))
+print(df.head(2).to_string())
+print()
+print('--- Category value counts (top 40) ---')
+print(df['Category'].value_counts(dropna=False).head(40).to_string())
+print()
+print('--- nulls per col ---')
+print(df.isna().sum().to_string())
+print()
+if 'Website Status' in df.columns:
+    print('--- Website Status counts ---')
+    print(df['Website Status'].value_counts(dropna=False).head(10).to_string())

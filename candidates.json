@@ -1,0 +1,5612 @@
+{
+ "excel": [
+  {
+   "name": "AI Excel Translator",
+   "url": "https://aiexceltranslator.com",
+   "category": "excel",
+   "score": 12,
+   "task": "Spreadsheet translation",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Free AI Excel Formula Generator",
+   "url": "https://excelformulabot.com",
+   "category": "excel",
+   "score": 10,
+   "task": "Excel formulas",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AskCSV",
+   "url": "https://askcsv.com",
+   "category": "excel",
+   "score": 9,
+   "task": "AI Spreadsheet Tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Sheet Copilot",
+   "url": "https://www.sheetcopilot.ai",
+   "category": "excel",
+   "score": 8,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SheetMagic",
+   "url": "https://sheetmagic.ai",
+   "category": "excel",
+   "score": 8,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatGPT+ Google Sheet",
+   "url": "https://kiswani.gumroad.com/l/CGEA-4",
+   "category": "excel",
+   "score": 8,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Tomat.AI",
+   "url": "https://www.tomat.ai",
+   "category": "excel",
+   "score": 6,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "QuickData.ai",
+   "url": "https://quickdata.ai",
+   "category": "excel",
+   "score": 5,
+   "task": "Real estate data analysis",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "AskExcel",
+   "url": "https://askexcel.cc",
+   "category": "excel",
+   "score": 5,
+   "task": "Database Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ExcelDashboard AI",
+   "url": "https://www.exceldashboard.ai",
+   "category": "excel",
+   "score": 5,
+   "task": "Dashboards",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Excel Master",
+   "url": "https://excelmaster.ai",
+   "category": "excel",
+   "score": 5,
+   "task": "Excel assistance",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Goodlookup",
+   "url": "https://www.goodlookup.com",
+   "category": "excel",
+   "score": 5,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Tablesmith",
+   "url": "https://tablesmith.io",
+   "category": "excel",
+   "score": 5,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SheetSavvy AI",
+   "url": "https://sheetsavvyai.com",
+   "category": "excel",
+   "score": 5,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ReportPDF",
+   "url": "https://www.reportpdf.com",
+   "category": "excel",
+   "score": 5,
+   "task": "Business reports",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Finsheet",
+   "url": "https://finsheet.io",
+   "category": "excel",
+   "score": 5,
+   "task": "AI finance tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Macabacus",
+   "url": "https://macabacus.com/solutions/ai",
+   "category": "excel",
+   "score": 4,
+   "task": "Excel",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "DatumFuse.AI",
+   "url": "https://www.datumfuse.ai",
+   "category": "excel",
+   "score": 4,
+   "task": "Data analysis",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Grist",
+   "url": "https://www.getgrist.com/ai/spreadsheet-generator",
+   "category": "excel",
+   "score": 4,
+   "task": "Spreadsheets",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Excel Whisper",
+   "url": "https://excelwhisper.com",
+   "category": "excel",
+   "score": 4,
+   "task": "Productivity",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AGOGE",
+   "url": "https://www.agoge-ai.com",
+   "category": "excel",
+   "score": 3,
+   "task": "Communication improvement",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatFlow App",
+   "url": "https://chat-flow.app",
+   "category": "excel",
+   "score": 3,
+   "task": "Customer support",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BlogNLP",
+   "url": "https://www.blognlp.com",
+   "category": "excel",
+   "score": 3,
+   "task": "Writing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Smartaitoolz",
+   "url": "https://smartaitoolz.com",
+   "category": "excel",
+   "score": 3,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MyEssayTyper",
+   "url": "https://myessaytyper.ai",
+   "category": "excel",
+   "score": 3,
+   "task": "Essay writing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SV Master by Startupvisors",
+   "url": "https://startupvisors.gumroad.com/l/SV",
+   "category": "excel",
+   "score": 3,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Softr Studio",
+   "url": "https://softrplatformsgmbh.grsm.io/4a8exk97h4m7",
+   "category": "excel",
+   "score": 3,
+   "task": "No code AI tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Mermaid Chart",
+   "url": "https://www.mermaidchart.com",
+   "category": "excel",
+   "score": 2,
+   "task": "Diagrams",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2022
+  },
+  {
+   "name": "Talktotables",
+   "url": "https://talktotables.com",
+   "category": "excel",
+   "score": 2,
+   "task": "Database Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SQLbuddy",
+   "url": "https://sqlbuddy.herokuapp.com",
+   "category": "excel",
+   "score": 2,
+   "task": "SQL queries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Chartz",
+   "url": "https://chartz.ai",
+   "category": "excel",
+   "score": 2,
+   "task": "Analytics",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Excel Formul Bot",
+   "url": "https://www.excelformulabot.me",
+   "category": "excel",
+   "score": 9,
+   "task": "Excel formulas",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Flowshot",
+   "url": "https://flowshot.ai",
+   "category": "excel",
+   "score": 8,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Error 525",
+   "year": null
+  },
+  {
+   "name": "ChatYourExcel",
+   "url": "https://chatyourexcel.com",
+   "category": "excel",
+   "score": 8,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Excelformularizer",
+   "url": "https://excelformularizer.com",
+   "category": "excel",
+   "score": 7,
+   "task": "Excel formulas",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "ParallelGPT",
+   "url": "https://www.parallelgpt.ai",
+   "category": "excel",
+   "score": 5,
+   "task": "Spreadsheet tasks",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Structured Labs",
+   "url": "https://www.structuredlabs.io",
+   "category": "excel",
+   "score": 5,
+   "task": "Business intelligence",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Brayniac",
+   "url": "https://brayniac.io",
+   "category": "excel",
+   "score": 2,
+   "task": "Database Q&A",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  }
+ ],
+ "website": [
+  {
+   "name": "MyClever AI Website Builder",
+   "url": "https://mycleverai.com/ai-website-builder",
+   "category": "website",
+   "score": 12,
+   "task": "Websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NoCodeSites",
+   "url": "https://nocodesites.ai",
+   "category": "website",
+   "score": 8,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Relume Site Builder",
+   "url": "https://relume-library.webflow.io/site-builder",
+   "category": "website",
+   "score": 8,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DIY Websites AI",
+   "url": "https://www.diywebsites.ai",
+   "category": "website",
+   "score": 6,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Sitewith.ai",
+   "url": "https://sitewith.ai",
+   "category": "website",
+   "score": 6,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Landing AI",
+   "url": "https://landing-ai.com",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BiglyPage",
+   "url": "https://biglypage.com",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Wib AI",
+   "url": "https://wib.ai",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MakeLanding",
+   "url": "https://makelanding.ai",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Form2Agent AI",
+   "url": "https://form2agent.freeportmetrics.com",
+   "category": "website",
+   "score": 4,
+   "task": "Website forms",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Landing Genie",
+   "url": "https://landinggenie.com",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Lando AI",
+   "url": "https://landoai.com",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DesignBuddy.net",
+   "url": "https://designbuddy.net",
+   "category": "website",
+   "score": 4,
+   "task": "Web design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Roastrocket",
+   "url": "https://roastrocket.com",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PageGPT",
+   "url": "https://pagegpt.pro",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ThemeAI",
+   "url": "https://www.themeai.io",
+   "category": "website",
+   "score": 4,
+   "task": "Web design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Exoname",
+   "url": "https://exoname.com",
+   "category": "website",
+   "score": 4,
+   "task": "Domain name ideas",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Chatbot GPT3 Plugin",
+   "url": "https://chatbotgpt3.bubbleapps.io/version-test",
+   "category": "website",
+   "score": 4,
+   "task": "ChatGPT for websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Lander",
+   "url": "https://lndr.pro",
+   "category": "website",
+   "score": 4,
+   "task": "No code AI tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "WTF Does This Company Do?",
+   "url": "https://wtfdoesthiscompanydo.vercel.app",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hexowatch",
+   "url": "https://hexowatch.com",
+   "category": "website",
+   "score": 3,
+   "task": "Website monitoring",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Chat2Build",
+   "url": "https://chat2build.com",
+   "category": "website",
+   "score": 3,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Audit Landin Page",
+   "url": "https://audit.landin.page",
+   "category": "website",
+   "score": 3,
+   "task": "Landing page analysis",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Codenull",
+   "url": "https://codenullai.versoly.page",
+   "category": "website",
+   "score": 3,
+   "task": "Models",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Content Canvas",
+   "url": "https://contentcanvas.ai",
+   "category": "website",
+   "score": 3,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "UXAudit",
+   "url": "https://uxaudit.vercel.app",
+   "category": "website",
+   "score": 3,
+   "task": "Landing page analysis",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "WP Pro Converter",
+   "url": "https://www.wpproconverter.com",
+   "category": "website",
+   "score": 3,
+   "task": "Website conversion",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MDN Plus",
+   "url": "https://developer.mozilla.org/en-US/plus/ai-help",
+   "category": "website",
+   "score": 3,
+   "task": "Q&A on MDN",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "LandingPage.fyi",
+   "url": "https://landingpage.fyi/structure-generator",
+   "category": "website",
+   "score": 3,
+   "task": "Landing page structure",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PageGenie",
+   "url": "https://pagegenie.ai",
+   "category": "website",
+   "score": 3,
+   "task": "SEO content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Zyfo",
+   "url": "https://zyfo.ai",
+   "category": "website",
+   "score": 3,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Coresite",
+   "url": "https://coresite.me",
+   "category": "website",
+   "score": 3,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "i18n",
+   "url": "https://chatgpt-i18n.vercel.app",
+   "category": "website",
+   "score": 3,
+   "task": "Development",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "HeyBoss AI",
+   "url": "https://heyboss.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Lumi.new",
+   "url": "https://lumi.new",
+   "category": "website",
+   "score": 2,
+   "task": "Websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Dora AI",
+   "url": "https://www.dora.run/ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2021
+  },
+  {
+   "name": "AI Ghostwriter",
+   "url": "https://www.ai-ghostwriter.com",
+   "category": "website",
+   "score": 2,
+   "task": "ChatGPT for Wordpress",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Aii",
+   "url": "https://aii.cx",
+   "category": "website",
+   "score": 2,
+   "task": "Apps",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIBlogger",
+   "url": "https://aiblogger.dotdev.it",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "UiMagic",
+   "url": "https://www.uimagic.io",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Sirio",
+   "url": "https://sirio.chiron.ai/en",
+   "category": "website",
+   "score": 2,
+   "task": "Website monitoring",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Style AI",
+   "url": "https://usestyle.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "GPTHelp",
+   "url": "https://gpthelp.ai",
+   "category": "website",
+   "score": 2,
+   "task": "ChatGPT for websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CodeWP",
+   "url": "https://codewp.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Coding",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Enhance AI",
+   "url": "https://www.enhanceai.dev",
+   "category": "website",
+   "score": 2,
+   "task": "Text autocompletion",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CalcLeads",
+   "url": "https://calcleads.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website calculators",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "uKit AI",
+   "url": "https://ukit.ai/en",
+   "category": "website",
+   "score": 2,
+   "task": "Website optimization",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Aspen",
+   "url": "https://www.getaspenai.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Blogbooster",
+   "url": "https://blogbooster.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Solo AI",
+   "url": "https://soloist.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Handywriter",
+   "url": "https://handyplugins.co/handywriter",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Humane AI pin",
+   "url": "https://hu.ma.ne",
+   "category": "website",
+   "score": 2,
+   "task": "Personal computing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Yacss",
+   "url": "https://yacss.site",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "JustConvert",
+   "url": "https://justconvert.co",
+   "category": "website",
+   "score": 2,
+   "task": "Website conversion optimization",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "WP Dev AI",
+   "url": "https://wpdevai.com",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress feature automation",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Wpaibot",
+   "url": "https://wpaibot.com",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Just Mark",
+   "url": "https://justmark.1object.ai/en",
+   "category": "website",
+   "score": 2,
+   "task": "Bookmarking",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "mai.bio",
+   "url": "https://mai.bio",
+   "category": "website",
+   "score": 2,
+   "task": "Social media to websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatWP",
+   "url": "https://wpdocs.chat",
+   "category": "website",
+   "score": 2,
+   "task": "WordPress Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "GPT-AdBlocker",
+   "url": "https://www.pureblock.app",
+   "category": "website",
+   "score": 2,
+   "task": "Adblocker",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "GetSite",
+   "url": "https://www.getsite.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "R.O.B. (Robot Of Business)",
+   "url": "https://www.robotofbusiness.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "HeyBot",
+   "url": "https://heybot.thesamur.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website to chatbot",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pickaxe",
+   "url": "https://www.pickaxeproject.com",
+   "category": "website",
+   "score": 2,
+   "task": "Apps",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "WPTurbo",
+   "url": "https://wpturbo.dev",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress snippets",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Replexica",
+   "url": "https://replexica.com/en",
+   "category": "website",
+   "score": 2,
+   "task": "Frontend code",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SitePro",
+   "url": "https://www.sitepro.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hostinger | Horizons",
+   "url": "https://www.hostg.xyz/aff_c",
+   "category": "website",
+   "score": 2,
+   "task": "Websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "InteraxAI",
+   "url": "https://interaxai.com",
+   "category": "website",
+   "score": 2,
+   "task": "No code AI tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Builder.io",
+   "url": "https://www.builder.io",
+   "category": "website",
+   "score": 2,
+   "task": "AI tools for developper",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "JustCopy.ai",
+   "url": "https://justcopy.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Websites",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Zoer",
+   "url": "https://zoer.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Apps",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CodewpAI",
+   "url": "https://telex.automattic.ai/from-codewp",
+   "category": "website",
+   "score": 2,
+   "task": "Code",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Onu",
+   "url": "https://joinonu.com",
+   "category": "website",
+   "score": 2,
+   "task": "No code AI tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Helper AI GPT-4 Extension",
+   "url": "https://iideaman.gumroad.com/l/helperai",
+   "category": "website",
+   "score": 2,
+   "task": "AI tools for developper",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Insyte AI",
+   "url": "https://www.insyte.tech",
+   "category": "website",
+   "score": 5,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Mobirise",
+   "url": "https://mobirise.com/builder/ai-website-builder.html",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "SitesGPT",
+   "url": "https://app.sitesgpt.in",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error 406",
+   "year": null
+  },
+  {
+   "name": "LansiAI",
+   "url": "https://lansiai.com",
+   "category": "website",
+   "score": 5,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Plinx",
+   "url": "https://www.plinx.xyz",
+   "category": "website",
+   "score": 5,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "SupaClip Pro",
+   "url": "https://www.supaclip.pro",
+   "category": "website",
+   "score": 4,
+   "task": "Video to text",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "DesignlyAI",
+   "url": "https://designlyai.com",
+   "category": "website",
+   "score": 4,
+   "task": "Web design",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Rapidpages",
+   "url": "https://www.rapidpages.io",
+   "category": "website",
+   "score": 4,
+   "task": "Landing pages",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Vzy",
+   "url": "https://vzy.co",
+   "category": "website",
+   "score": 3,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": 2023
+  },
+  {
+   "name": "GenWebBuilder",
+   "url": "https://genwebbuilder.com",
+   "category": "website",
+   "score": 3,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "AI Slide Maker",
+   "url": "https://ai-slidemaker.com/landing",
+   "category": "website",
+   "score": 3,
+   "task": "Presentation slides",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "CodeSnaps",
+   "url": "https://www.codesnaps.io",
+   "category": "website",
+   "score": 3,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "Chatmate",
+   "url": "https://chatmate.fly.dev",
+   "category": "website",
+   "score": 3,
+   "task": "Customer engagement",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "GPT Stick",
+   "url": "https://gptstick.kb2a.vn/en",
+   "category": "website",
+   "score": 2,
+   "task": "ChatGPT for websites",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Bappfy",
+   "url": "https://www.bappfy.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "BetterBlog",
+   "url": "https://betterblog.ai",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Dream App",
+   "url": "https://usedream.app",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "IntelliPlugin",
+   "url": "https://intelliplugin.com",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress plugins",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "DimaBlocks",
+   "url": "https://noonwp.com/dimablocks-ai",
+   "category": "website",
+   "score": 2,
+   "task": "Wordpress content",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Typedream",
+   "url": "https://ai.typedream.xyz/ai",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Knowstory",
+   "url": "https://knowstory.io",
+   "category": "website",
+   "score": 2,
+   "task": "Website search bar",
+   "keywords": "None",
+   "status": "Error 525",
+   "year": null
+  },
+  {
+   "name": "Relume Ipsum",
+   "url": "https://www.relumeipsum.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website building",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Wavechat",
+   "url": "https://www.wavechat.ai",
+   "category": "website",
+   "score": 2,
+   "task": "ChatGPT for websites",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "RetrievalAI",
+   "url": "https://retrieval.tech",
+   "category": "website",
+   "score": 2,
+   "task": "Website navigation",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "AIWidgetPro",
+   "url": "https://www.aiwidgetpro.com",
+   "category": "website",
+   "score": 2,
+   "task": "Website widgets",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  }
+ ],
+ "video": [
+  {
+   "name": "Video Candy",
+   "url": "https://videocandy.com",
+   "category": "video",
+   "score": 9,
+   "task": "AI video editing tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Keyframes.studio",
+   "url": "https://keyframes.studio",
+   "category": "video",
+   "score": 8,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vmaker",
+   "url": "https://www.vmaker.com/ai-video-editor",
+   "category": "video",
+   "score": 7,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Dojoclip",
+   "url": "https://dojoclip.com",
+   "category": "video",
+   "score": 7,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Captions",
+   "url": "https://www.captions.ai",
+   "category": "video",
+   "score": 7,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Xole AI | Text to Video",
+   "url": "https://xole.ai/text-to-video",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Munch",
+   "url": "https://www.getmunch.com",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2021
+  },
+  {
+   "name": "VisImagine - AI VIdeo Creation Platform",
+   "url": "https://visimagine.com",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Text to Video AI",
+   "url": "https://text-to-video.vercel.app",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Shortmake",
+   "url": "https://app.shortmake.com",
+   "category": "video",
+   "score": 6,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Adori",
+   "url": "https://www.adorilabs.com",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vidnami",
+   "url": "https://vidnamipro.com",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Spelly",
+   "url": "https://spelly.ai",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Emu Video",
+   "url": "https://emu-video.metademolab.com",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "RenderFit",
+   "url": "https://renderfit.com",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Snapy",
+   "url": "https://www.videosilenceremover.com",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Morise",
+   "url": "https://morise.ai",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Loud Fame",
+   "url": "https://www.loudfame.com",
+   "category": "video",
+   "score": 6,
+   "task": "Anime videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "RecCloud",
+   "url": "https://reccloud.com",
+   "category": "video",
+   "score": 6,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Contentfries",
+   "url": "https://www.contentfries.com",
+   "category": "video",
+   "score": 6,
+   "task": "AI video editing tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Deepfakes Web",
+   "url": "https://deepfakesweb.com",
+   "category": "video",
+   "score": 6,
+   "task": "AI video editing tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Lucy Edit AI",
+   "url": "https://lucyedit.co",
+   "category": "video",
+   "score": 6,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Unboring",
+   "url": "https://unboring.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Image & video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ai4video",
+   "url": "https://ai4video.co",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vrew",
+   "url": "https://vrew.voyagerx.com/en",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FaceMod",
+   "url": "https://www.facengine.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Image & video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Cosmos",
+   "url": "https://golivecosmos.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ceacle tools",
+   "url": "https://tools.ceacle.com",
+   "category": "video",
+   "score": 5,
+   "task": "Image & video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "cre8tiveAI",
+   "url": "https://cre8tiveai.com",
+   "category": "video",
+   "score": 5,
+   "task": "Image & video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CognitiveMill",
+   "url": "https://cognitivemill.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Obiklip",
+   "url": "https://www.obiklip.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "I Love Captions",
+   "url": "https://iheartcaptions.cc",
+   "category": "video",
+   "score": 5,
+   "task": "Video subtitles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "bigmp4",
+   "url": "https://bigmp4.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatGPT Phantom",
+   "url": "https://chatgpt-phantom.vercel.app",
+   "category": "video",
+   "score": 5,
+   "task": "Video scripts",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Deepshot",
+   "url": "https://www.deepshot.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AutoCut",
+   "url": "https://www.autocut.fr/en",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Video Search Engine",
+   "url": "https://avse.vercel.app",
+   "category": "video",
+   "score": 5,
+   "task": "Video content indexing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CAPTURELAB",
+   "url": "https://capturelab.gg",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Klipme",
+   "url": "https://klipmeapp.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Video2Quiz",
+   "url": "https://video2quiz.com",
+   "category": "video",
+   "score": 5,
+   "task": "Quizzes from videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DreamCut",
+   "url": "https://dreamcut.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Transcriptal",
+   "url": "https://transcriptal.com",
+   "category": "video",
+   "score": 5,
+   "task": "Transcriptions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Smartrazor",
+   "url": "https://smartrazor.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Video editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "KrockIO",
+   "url": "https://krock.io",
+   "category": "video",
+   "score": 5,
+   "task": "AI video editing tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AdpexAI",
+   "url": "https://www.adpexai.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Waver 1.0",
+   "url": "https://waver1.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Type Studio",
+   "url": "https://www.typestudio.co/tool/video-to-text",
+   "category": "video",
+   "score": 5,
+   "task": "AI video editing tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Effluence",
+   "url": "https://effluence.io",
+   "category": "video",
+   "score": 5,
+   "task": "AI Avatar Generators",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FacelessVideos APP",
+   "url": "https://facelessvideos.app",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Magi-1.AI",
+   "url": "https://magi-1.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Mochi 1",
+   "url": "https://aimochi1.com",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Veo 3 AI",
+   "url": "https://veo3ai.org",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Veo 3 Flow",
+   "url": "https://veo3flow.ai",
+   "category": "video",
+   "score": 5,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Clipnote",
+   "url": "https://clipnote.ai",
+   "category": "video",
+   "score": 4,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ClipBuddy",
+   "url": "https://clipbuddy.io",
+   "category": "video",
+   "score": 4,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Floodcraft",
+   "url": "https://www.floodcraft.com",
+   "category": "video",
+   "score": 4,
+   "task": "Video summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "OI Avatar",
+   "url": "https://www.oiavatar.oiedu.co.uk",
+   "category": "video",
+   "score": 4,
+   "task": "English lessons",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SubtitleO",
+   "url": "https://subtitleo.com",
+   "category": "video",
+   "score": 4,
+   "task": "Video captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "KwiCut",
+   "url": "https://kwicut.wondershare.com",
+   "category": "video",
+   "score": 4,
+   "task": "Speech to text",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BlogFox",
+   "url": "https://blogfox.ai",
+   "category": "video",
+   "score": 4,
+   "task": "Video to blogs",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AutoRepurpose AI",
+   "url": "https://www.autorepurpose.io",
+   "category": "video",
+   "score": 4,
+   "task": "Video repurposing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NinjaVid",
+   "url": "https://ninjavid.com",
+   "category": "video",
+   "score": 4,
+   "task": "Video subtitles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Video Mood",
+   "url": "https://videomood.co",
+   "category": "video",
+   "score": 4,
+   "task": "Youtube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Videoticle",
+   "url": "https://www.videoticle.com",
+   "category": "video",
+   "score": 4,
+   "task": "Video to articles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ClipMaker",
+   "url": "https://www.clipmaker.ai",
+   "category": "video",
+   "score": 4,
+   "task": "Social media AI tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ray3",
+   "url": "https://airay3.com",
+   "category": "video",
+   "score": 4,
+   "task": "Optimize",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SliceTube",
+   "url": "https://www.slicetube.io",
+   "category": "video",
+   "score": 4,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "yesTool | AI Music Video",
+   "url": "https://yestool.ai/ai/tools/ai-music-video",
+   "category": "video",
+   "score": 3,
+   "task": "Music videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "AI Facefy | AI Kissing Video Generator",
+   "url": "https://aifacefy.com/ai-kiss-video",
+   "category": "video",
+   "score": 3,
+   "task": "Kissing videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "LipsyncAI.net",
+   "url": "https://lipsyncai.net/lipsync-ai",
+   "category": "video",
+   "score": 3,
+   "task": "Lip sync videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "PDF to Video AI",
+   "url": "https://pdftovideo.ai",
+   "category": "video",
+   "score": 3,
+   "task": "PDF to videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "InfoCaptor",
+   "url": "https://my.infocaptor.com",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "DeepNostalgia AI Kissing Video Generator",
+   "url": "https://deepnostalgia.ai/ai-kissing",
+   "category": "video",
+   "score": 3,
+   "task": "Kissing videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2024
+  },
+  {
+   "name": "Klap",
+   "url": "https://klap.app",
+   "category": "video",
+   "score": 3,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Yolt",
+   "url": "https://yolt.app",
+   "category": "video",
+   "score": 3,
+   "task": "Youtube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YouTube to Chatbot",
+   "url": "https://youtube-to-chatbot.streamlit.app",
+   "category": "video",
+   "score": 3,
+   "task": "Youtube video Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Freesubtitles",
+   "url": "https://freesubtitles.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Video subtitles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ListenRobo",
+   "url": "https://listenrobo.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video subtitles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YouTube Scribe",
+   "url": "https://www.shoki.app",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Explore AI",
+   "url": "https://exploreai.vercel.app",
+   "category": "video",
+   "score": 3,
+   "task": "Youtube video Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YTSummarizer",
+   "url": "https://ytsummarizer.io",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Summarify",
+   "url": "https://summarify.app",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AICO",
+   "url": "https://aico.tv/en",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube shorts",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MidGenie",
+   "url": "https://midgenie.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video dubbing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "You-tldr",
+   "url": "https://www.you-tldr.com",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AutoCaption",
+   "url": "https://www.autocaption.io",
+   "category": "video",
+   "score": 3,
+   "task": "Video captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Capit",
+   "url": "https://capit.app",
+   "category": "video",
+   "score": 3,
+   "task": "Social media captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatTube AI",
+   "url": "https://chattubeai.com",
+   "category": "video",
+   "score": 3,
+   "task": "Youtube video Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CaptionCreator",
+   "url": "https://captioncreator.cc",
+   "category": "video",
+   "score": 3,
+   "task": "Video subtitles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ImgToVideoAI",
+   "url": "https://imgtovideoai.com",
+   "category": "video",
+   "score": 3,
+   "task": "Image to video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Video Cut",
+   "url": "https://www.aivideocut.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video repurposing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "StoryTok",
+   "url": "https://storytok.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Reddit to video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Music 2 Tube",
+   "url": "https://music2tube.com",
+   "category": "video",
+   "score": 3,
+   "task": "Audio to video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YoutubeDigest",
+   "url": "https://www.youtubedigest.app",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Shorts Faceless",
+   "url": "https://www.shortsfaceless.com",
+   "category": "video",
+   "score": 3,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MagicPublish",
+   "url": "https://www.magicpublish.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Video metadata",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Rivetto",
+   "url": "https://rivetto.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Video shortening",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "QnAYoutube",
+   "url": "https://qnayoutube.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video transcription",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Clip Studio AI",
+   "url": "https://www.clipstudio.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Faceless videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vidyo",
+   "url": "https://vidyo.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Video Tap",
+   "url": "https://videotapit.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video repurposing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Twip AI",
+   "url": "https://www.twip.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BIGVU",
+   "url": "https://desk.bigvu.tv/welcome",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "KapKap",
+   "url": "https://www.kapkap.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Lip-sync videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Glato AI",
+   "url": "https://glato.ai/en",
+   "category": "video",
+   "score": 3,
+   "task": "Product videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Make-A-Video",
+   "url": "https://makeavideo.studio",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Stepify",
+   "url": "https://stepify.tech",
+   "category": "video",
+   "score": 3,
+   "task": "Video tutorials",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Twinsync",
+   "url": "https://twinsync.xyz",
+   "category": "video",
+   "score": 3,
+   "task": "Video avatars",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CreatorMagic",
+   "url": "https://creatormagicai.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video to text",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Video2Recipe",
+   "url": "https://video2recipe.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video to recipes",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Reemix",
+   "url": "https://reemix.co",
+   "category": "video",
+   "score": 3,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Scrivvy",
+   "url": "https://scrivvy.ai",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SendFame",
+   "url": "https://sendfame.com",
+   "category": "video",
+   "score": 3,
+   "task": "Celebrity videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ChatGPT for YouTube",
+   "url": "https://chatgpt4youtube.com",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YouTube Titles by Reignewz",
+   "url": "https://reignewz.com/youtube-title-generator",
+   "category": "video",
+   "score": 3,
+   "task": "Youtube titles",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "VideoMind",
+   "url": "https://videomind.vercel.app",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hailuo AI Video Generator",
+   "url": "https://hailuo02.video",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SummarizeYT",
+   "url": "https://summarizeyt.com",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Suinfy",
+   "url": "https://www.suinfy.com",
+   "category": "video",
+   "score": 3,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Video Summarizer AI",
+   "url": "https://videosummarizerai.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ShortGen Video",
+   "url": "https://shortgen.video",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Image To Video Generator",
+   "url": "https://aiimagetovideo.com",
+   "category": "video",
+   "score": 3,
+   "task": "Image to video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Footage",
+   "url": "https://footage.com",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ai Hugging",
+   "url": "https://ai-hugging.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Kungfu Video Generator",
+   "url": "https://aikungfu.net",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Sota Video AI",
+   "url": "https://sotavideo.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "TaleTok.io",
+   "url": "https://taletok.io",
+   "category": "video",
+   "score": 3,
+   "task": "Faceless videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "veo3 prompt",
+   "url": "https://veo3prompt.org",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIVideoGenerator.me",
+   "url": "https://aivideogenerator.me",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Seedance.run",
+   "url": "https://seedance.run",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "GeminiAIVideo",
+   "url": "https://geminiaivideo.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Edimakor",
+   "url": "https://edimakor.hitpaw.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hooked",
+   "url": "https://www.tryhooked.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Flow Video AI",
+   "url": "https://flowvideo.io",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "2D&3D Video Converter",
+   "url": "https://idatapp.com/software/3d-converter",
+   "category": "video",
+   "score": 3,
+   "task": "AI 3D Model Generator",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Imagetovideo",
+   "url": "https://www.imagetovideofree.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Kissing Video Generator",
+   "url": "https://aikissingvideogenerator.online",
+   "category": "video",
+   "score": 3,
+   "task": "Kissing videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Kiss Video Generator",
+   "url": "https://aikiss.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Kissing videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Youtube Summarizer",
+   "url": "https://youtubesummarizer.org",
+   "category": "video",
+   "score": 3,
+   "task": "Copywriting",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Crevas AI",
+   "url": "https://crevas.ai",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DownTik.app",
+   "url": "https://downtik.app",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Magi-1",
+   "url": "https://magi-1.video",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "VideoPoet by Google",
+   "url": "https://sites.research.google/videopoet",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photo to Video AI.io",
+   "url": "https://phototovideoai.io",
+   "category": "video",
+   "score": 3,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "VO3 AI",
+   "url": "https://www.vo3ai.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Mochi 1 AI",
+   "url": "https://www.mochiai.org",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Dubbing.io",
+   "url": "https://aidubbing.io",
+   "category": "video",
+   "score": 3,
+   "task": "Video dubbing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Image to Video AI",
+   "url": "https://imagetovideo.dev",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vibe Videoing",
+   "url": "https://vibevideoing.com",
+   "category": "video",
+   "score": 3,
+   "task": "Video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YouArt",
+   "url": "https://youart.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Yolly AI",
+   "url": "https://www.yolly.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "KissGen AI",
+   "url": "https://www.kissgenai.com",
+   "category": "video",
+   "score": 2,
+   "task": "Kissing videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Blipix",
+   "url": "https://blipix.pro",
+   "category": "video",
+   "score": 2,
+   "task": "Faceless videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "AlephAI.app",
+   "url": "https://alephai.app",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Thumbr.ai",
+   "url": "https://www.thumbr.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Street Interview AI",
+   "url": "https://streetinterview.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "FluxProWeb | AI Talking Baby Generator",
+   "url": "https://fluxproweb.com/ai-talking-baby",
+   "category": "video",
+   "score": 2,
+   "task": "Talking baby videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Remakeit",
+   "url": "https://www.remakeit.io/en",
+   "category": "video",
+   "score": 2,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "AI Transcriptions by Riverside",
+   "url": "https://riverside.fm/transcription",
+   "category": "video",
+   "score": 2,
+   "task": "Video transcription",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2020
+  },
+  {
+   "name": "MusicLM by Google",
+   "url": "https://musiclm.com",
+   "category": "video",
+   "score": 2,
+   "task": "Text to music",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vipro AI",
+   "url": "https://vipro.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Product videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Voicestars",
+   "url": "https://www.voicestars.co",
+   "category": "video",
+   "score": 2,
+   "task": "Music covers",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BityClips",
+   "url": "https://www.bityclips.com",
+   "category": "video",
+   "score": 2,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Imagetocaption.ai",
+   "url": "https://www.imagetocaption.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Image captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YTSummary",
+   "url": "https://ytsummary.app",
+   "category": "video",
+   "score": 2,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Image to caption",
+   "url": "https://image-to-caption.com",
+   "category": "video",
+   "score": 2,
+   "task": "Image captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Face Swap So",
+   "url": "https://faceswap.so",
+   "category": "video",
+   "score": 2,
+   "task": "Face swap",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Dreamshorts",
+   "url": "https://dreamshorts.com",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BlipCut",
+   "url": "https://videotranslator.blipcut.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video dubbing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ZippyNotes",
+   "url": "https://zippynotes.co",
+   "category": "video",
+   "score": 2,
+   "task": "YouTube summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AutoDubber",
+   "url": "https://autodubber.neurals.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Video dubbing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Viva AI",
+   "url": "https://vivago.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Image & video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Mango AI",
+   "url": "https://mangoanimate.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video avatars",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ebsynth",
+   "url": "https://ebsynth.com",
+   "category": "video",
+   "score": 2,
+   "task": "Image animations",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Runway Gen-2",
+   "url": "https://research.runwayml.com/gen2",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Deep NostalgiaAi",
+   "url": "https://deepnostalgiaai.com",
+   "category": "video",
+   "score": 2,
+   "task": "Image animations",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BgRem",
+   "url": "https://bgrem.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AutoPod",
+   "url": "https://www.autopod.fm",
+   "category": "video",
+   "score": 2,
+   "task": "Podcast editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Allinpod",
+   "url": "https://allinpod.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Podcasts",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AiClips.co",
+   "url": "https://aiclips.co",
+   "category": "video",
+   "score": 2,
+   "task": "Faceless videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Predict",
+   "url": "https://aipredict.vercel.app",
+   "category": "video",
+   "score": 2,
+   "task": "Image funny descriptions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Webcameffects",
+   "url": "https://webcameffects.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Webcam video effects",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hachi",
+   "url": "https://ramanlabs.in/static/hachi.html",
+   "category": "video",
+   "score": 2,
+   "task": "Video & image searching",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FacePlay",
+   "url": "https://www.faceplay.cc",
+   "category": "video",
+   "score": 2,
+   "task": "Face swap",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Voyager1",
+   "url": "https://voyager1.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Image & video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AnimateDiff",
+   "url": "https://www.animatediff.org",
+   "category": "video",
+   "score": 2,
+   "task": "Image animations",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Lumiere",
+   "url": "https://lumiere-video.github.io",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "MediaFlows",
+   "url": "https://www.home.mediaflows.cloudinary.com/ai-video-summarization",
+   "category": "video",
+   "score": 2,
+   "task": "Video summaries",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nuz",
+   "url": "https://getnuz.co",
+   "category": "video",
+   "score": 2,
+   "task": "News",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "YT Copycat",
+   "url": "https://ytcopycat.com",
+   "category": "video",
+   "score": 2,
+   "task": "Content from Youtube",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Lugs",
+   "url": "https://lugs.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PhotoTag.ai",
+   "url": "https://keyword.camera",
+   "category": "video",
+   "score": 2,
+   "task": "Image descriptions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Cebra",
+   "url": "https://cebra.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Brain signals to video",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AICut",
+   "url": "https://www.aicut.pro",
+   "category": "video",
+   "score": 2,
+   "task": "Short videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Galiads",
+   "url": "https://galiads.com",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Muzaic.studio",
+   "url": "https://muzaic.studio",
+   "category": "video",
+   "score": 2,
+   "task": "Video soundtracks",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PromoMix",
+   "url": "https://www.promomix.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Voiceovers",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SocialCaption",
+   "url": "https://socialcaption.com",
+   "category": "video",
+   "score": 2,
+   "task": "Image captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Kling",
+   "url": "https://kling.kuaishou.com/en",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AskVideo",
+   "url": "https://www.askvideo.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Youtube video Q&A",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Comment Explorer",
+   "url": "https://www.commentexplorer.com",
+   "category": "video",
+   "score": 2,
+   "task": "Youtube comments analysis",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Proteus",
+   "url": "https://cristianstoianurzi.wixsite.com/proteusai",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CaptionMaster",
+   "url": "https://captionmaster.io",
+   "category": "video",
+   "score": 2,
+   "task": "Image captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "EazyCaptions",
+   "url": "https://eazycaptions.com",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Moonvalley",
+   "url": "https://moonvalley.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Shorts Generator",
+   "url": "https://www.shortsgenerator.com",
+   "category": "video",
+   "score": 2,
+   "task": "YouTube shorts",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Captiongenerator",
+   "url": "https://www.captiongenerator.io",
+   "category": "video",
+   "score": 2,
+   "task": "Captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BlogMyVideo",
+   "url": "https://www.blogmyvideo.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video to blogs",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "VideoToTextAI",
+   "url": "https://www.videototextai.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video transcription",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Captioncue",
+   "url": "https://www.captioncue.com",
+   "category": "video",
+   "score": 2,
+   "task": "Image captions",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Appblit Scribe",
+   "url": "https://www.appblit.com/scribe",
+   "category": "video",
+   "score": 2,
+   "task": "Video punctuation",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vid2txt",
+   "url": "https://vid2txt.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video transcription",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Deepfake Detector",
+   "url": "https://deepfakedetector.ai",
+   "category": "video",
+   "score": 2,
+   "task": "AI video & audio detection",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Remove Backgrounds AI",
+   "url": "https://www.removebackgroundsai.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video background removal",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photo AI",
+   "url": "https://photoai.com",
+   "category": "video",
+   "score": 2,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Animatable",
+   "url": "https://animatable-web.vercel.app",
+   "category": "video",
+   "score": 2,
+   "task": "Animated videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "UGC Scripts",
+   "url": "https://www.ugcscripts.com",
+   "category": "video",
+   "score": 2,
+   "task": "Video scripts",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Taleblocks",
+   "url": "https://www.taleblocks.com",
+   "category": "video",
+   "score": 2,
+   "task": "Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Yescribe",
+   "url": "https://yescribe.ai",
+   "category": "video",
+   "score": 2,
+   "task": "Audio & video transcription",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Cliplama",
+   "url": "https://cliplama.com",
+   "category": "video",
+   "score": 2,
+   "task": "Faceless Videos",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  }
+ ],
+ "design": [
+  {
+   "name": "Socialbook Photostudio",
+   "url": "https://photostudio.socialbook.io",
+   "category": "design",
+   "score": 8,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NewPic.io",
+   "url": "https://newpic.io",
+   "category": "design",
+   "score": 7,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Visio Studio",
+   "url": "https://visio.studio",
+   "category": "design",
+   "score": 7,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photodot AI",
+   "url": "https://www.photodot.ai",
+   "category": "design",
+   "score": 7,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PixPretty AI",
+   "url": "https://pixpretty.tenorshare.ai",
+   "category": "design",
+   "score": 7,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AILogoGenerator",
+   "url": "https://ailogogenerator.net",
+   "category": "design",
+   "score": 6,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Logo Maker",
+   "url": "https://ailogomaker.co",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Logomaster",
+   "url": "https://logomaster.ai",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "LOGO Theme AI",
+   "url": "https://logo-theme-ai.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "HidingElephant",
+   "url": "https://www.hidingelephant.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Rast.AI",
+   "url": "https://rast.ai",
+   "category": "design",
+   "score": 5,
+   "task": "Graphic design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Logorax",
+   "url": "https://logorax.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pandas Make",
+   "url": "https://www.pandasmake.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CreateLogo",
+   "url": "https://createlogo.app",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Sologo",
+   "url": "https://www.sologo.ai",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CreateYourThumbnail",
+   "url": "https://createyourthumbnail.com",
+   "category": "design",
+   "score": 5,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Vanlogo",
+   "url": "https://www.vanlogo.co",
+   "category": "design",
+   "score": 5,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIflyer",
+   "url": "https://aiflyer.ai",
+   "category": "design",
+   "score": 5,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AppLogoCreater",
+   "url": "https://applogocreator.com",
+   "category": "design",
+   "score": 5,
+   "task": "AI logo generator",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nano Banana AI",
+   "url": "https://banananano.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Text-to-image generation",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "LuminaBrush",
+   "url": "https://luminabrush.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Imagable | AI Image Editor",
+   "url": "https://imagable.ai/tools/image-editor",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Picsman AI",
+   "url": "https://www.picsman.ai/tools/nano-banana",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Picnana",
+   "url": "https://picnana.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "NanaBanana.ai",
+   "url": "https://nanabanana.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "Somake | Text to Image Generator",
+   "url": "https://www.somake.ai/tools/text-to-image-generator",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2025
+  },
+  {
+   "name": "RenderNet",
+   "url": "https://rendernet.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Draw Things: AI-assisted Image Generation",
+   "url": "https://draw.nnc.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Artificial Art",
+   "url": "https://artificial-art.eu",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Alter Ego AI",
+   "url": "https://alterego-ai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Avatars",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Styledrop",
+   "url": "https://styledrop.github.io",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DPTH",
+   "url": "https://www.dpth.app",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Magickimg",
+   "url": "https://magickimg.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Emu Edit",
+   "url": "https://emu-edit.metademolab.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Instanice",
+   "url": "https://instanice.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AILab Tools",
+   "url": "https://www.ailabtools.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Backgroundremoverai",
+   "url": "https://www.backgroundremoverai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Background removal",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "4DDiG",
+   "url": "https://4ddig.tenorshare.com/photo-repair.html",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Moonlightai",
+   "url": "https://moonlightai.art",
+   "category": "design",
+   "score": 4,
+   "task": "Paintings",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PixelPet",
+   "url": "https://brain.pet",
+   "category": "design",
+   "score": 4,
+   "task": "Photoshop images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photoleap",
+   "url": "https://www.photoleapapp.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image to image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Irmo",
+   "url": "https://www.irmoai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DeepAI",
+   "url": "https://deepai.org/machine-learning-model/text2img",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Paragraphica",
+   "url": "https://bjoernkarmann.dk/project/paragraphica",
+   "category": "design",
+   "score": 4,
+   "task": "Context to image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIeasypic",
+   "url": "https://aieasypic.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "WPimagines",
+   "url": "https://www.wpimagines.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Devoid AI",
+   "url": "https://devoid.pics",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Artimator",
+   "url": "https://artimator.io",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FlushAI",
+   "url": "https://www.flushai.cloud",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Maker AI",
+   "url": "https://maker.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Humai.in",
+   "url": "https://humai.in",
+   "category": "design",
+   "score": 4,
+   "task": "Content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DonnY",
+   "url": "https://donny.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pic Craft",
+   "url": "https://www.piccraftai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Stylize",
+   "url": "https://www.usestylize.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ExtendImage",
+   "url": "https://www.extendimage.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ArtSpace",
+   "url": "https://www.artspace.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Img-Cut",
+   "url": "https://img-cut.aishoot.co",
+   "category": "design",
+   "score": 4,
+   "task": "Background removal",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Fixpix",
+   "url": "https://fixpix.net",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Art Latitude",
+   "url": "https://ai-art.latitude.io",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ArtiverseHub",
+   "url": "https://artiversehub.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PicWonderful",
+   "url": "https://www.picwonderful.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pixelhunter",
+   "url": "https://pixelhunter.io",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "artvisual.ai",
+   "url": "https://artvisual.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Artwork style images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NeuralPix",
+   "url": "https://neuralpix.app",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Visionmorpher",
+   "url": "https://visionmorpher.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nexa4AI",
+   "url": "https://www.nexa4ai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Product images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PicTush",
+   "url": "https://pictush.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "jpgRM",
+   "url": "https://jpgrm.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PicassoPix",
+   "url": "https://picassopix.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DaVinci - AI Art Generator",
+   "url": "https://davinci.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photoeditor",
+   "url": "https://photoeditor.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ObjectRemover",
+   "url": "https://objectremover.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NMKD Stable Diffusion",
+   "url": "https://nmkd.itch.io/t2i-gui",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Online AI Image Enhancer",
+   "url": "https://avc.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Oneimg",
+   "url": "https://www.oneimg.online",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIArtGenerator.net",
+   "url": "https://www.ai-art-generator.net",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SupaRes AI Image Enhancer",
+   "url": "https://supares.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Top VS Best",
+   "url": "https://topvsbest.com/aiimagecreator",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Image Enlarger",
+   "url": "https://imglarger.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SoulGem",
+   "url": "https://mysoulgem.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image generation",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Scribble Diffusion",
+   "url": "https://scribblediffusion.com",
+   "category": "design",
+   "score": 4,
+   "task": "Sketch to image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Photo Editor",
+   "url": "https://www.aiphotoeditor.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "StableDiffusion.vercel",
+   "url": "https://stablediffusion.vercel.app",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Magic Studio",
+   "url": "https://magicstudio.com",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Imageeditor.ai",
+   "url": "https://imageeditor.ai",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nano-Banana.com",
+   "url": "https://www.nano-banana.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nano Banana.org",
+   "url": "https://nanobanana.org",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Ghibli AI Art",
+   "url": "https://ghibliart.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ImageKontextAI",
+   "url": "https://imagekontextai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Hitpaw AI",
+   "url": "https://www.hitpaw.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Writing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "NanoAI",
+   "url": "https://nanoai.run",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pixverse AI",
+   "url": "https://pixverseai.net",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FramEdits.Tech",
+   "url": "https://frameditsai.tech",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nana Banana.Pro",
+   "url": "https://nanabanana.pro",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "flux 1.1 Pro AI",
+   "url": "https://flux1-1.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "4o Image Generation",
+   "url": "https://4oimagegen.app",
+   "category": "design",
+   "score": 4,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Fluxx AI",
+   "url": "https://www.fluxx.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FramePack AI",
+   "url": "https://framepack.net",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Reve Art AI",
+   "url": "https://reve-art.com",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "GTAAI",
+   "url": "https://gtaai.io",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Waifu2x",
+   "url": "https://waifu2x.udp.jp/index.html",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Dream",
+   "url": "https://dream.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Luma Photon",
+   "url": "https://lumaphoton.com",
+   "category": "design",
+   "score": 4,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Image Candy",
+   "url": "https://imgcandy.com",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "FlashImageAI",
+   "url": "https://flashimage.app",
+   "category": "design",
+   "score": 4,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Flux Tools",
+   "url": "https://fluxtools.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "QwenImageEdit",
+   "url": "https://qwen-image-edit.net",
+   "category": "design",
+   "score": 4,
+   "task": "Logo",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "BG Remover",
+   "url": "https://bgremover.stockphotos.com",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Brat Generator",
+   "url": "https://bratgenerator.tools",
+   "category": "design",
+   "score": 4,
+   "task": "Image",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Image to Image.tech",
+   "url": "https://imagetoimage.tech",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Image Editor Online",
+   "url": "https://imageeditor.online",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Banana Nano AI",
+   "url": "https://bananananoai.net/ai-image-to-image-generator",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PixiFixi",
+   "url": "https://pixifixi.app",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Dreamega AI | Image Effects",
+   "url": "https://www.dreamega.ai/image/template",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Anime Ai Art Generator",
+   "url": "https://www.animeaigen.com",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "ScreamAI",
+   "url": "https://screamai.art",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SoulGen",
+   "url": "https://www.soulgen.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "IMGN",
+   "url": "https://imagine-ai.net",
+   "category": "design",
+   "score": 4,
+   "task": "AI image editing tool",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "XJoy AI",
+   "url": "https://www.xjoy.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Art",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Durbun",
+   "url": "https://durbun.net",
+   "category": "design",
+   "score": 3,
+   "task": "SEO content",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Public Prompts",
+   "url": "https://publicprompts.art",
+   "category": "design",
+   "score": 3,
+   "task": "AI Prompt Generator",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Pheeds Prompt Silo",
+   "url": "https://pheeds.com/PromptSilo.php",
+   "category": "design",
+   "score": 3,
+   "task": "AI Prompt Generator",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Rolemantic AI",
+   "url": "https://rolemantic.com",
+   "category": "design",
+   "score": 3,
+   "task": "Chatbot",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AI Poster Generator",
+   "url": "https://aipostergenerator.com",
+   "category": "design",
+   "score": 2,
+   "task": "Posters",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2024
+  },
+  {
+   "name": "Relogoai",
+   "url": "https://relogoai.com",
+   "category": "design",
+   "score": 2,
+   "task": "Logo redesign",
+   "keywords": "None",
+   "status": "Active",
+   "year": 2018
+  },
+  {
+   "name": "Disney AI Poster",
+   "url": "https://www.disneyaiposter.com",
+   "category": "design",
+   "score": 2,
+   "task": "Disney style posters",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "IconWizardAI",
+   "url": "https://www.iconwizardai.com",
+   "category": "design",
+   "score": 2,
+   "task": "App icons",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Unstock",
+   "url": "https://unstock.ai",
+   "category": "design",
+   "score": 2,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "KitchenGPT",
+   "url": "https://kitchengpt.io",
+   "category": "design",
+   "score": 2,
+   "task": "Kitchen design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Facetopia",
+   "url": "https://facetopia.net",
+   "category": "design",
+   "score": 2,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AIGF",
+   "url": "https://www.aigf.art",
+   "category": "design",
+   "score": 2,
+   "task": "Movie poster avatars",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Custom Story Creator",
+   "url": "https://customstorycreator.com",
+   "category": "design",
+   "score": 2,
+   "task": "Story writing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Room Genius",
+   "url": "https://room-genius-xi.vercel.app",
+   "category": "design",
+   "score": 2,
+   "task": "Interior design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Microsoft Designer",
+   "url": "https://designer.microsoft.com",
+   "category": "design",
+   "score": 2,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "T-shirt Designs Mockup Generator",
+   "url": "https://www.tshirtdesigns.com/batchmockup",
+   "category": "design",
+   "score": 2,
+   "task": "Design",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "IMAGIX",
+   "url": "https://www.imagix.app",
+   "category": "design",
+   "score": 2,
+   "task": "AI logo generator",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "IconCraft",
+   "url": "https://iconcraft.app",
+   "category": "design",
+   "score": 2,
+   "task": "Icons",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Photospells",
+   "url": "https://photospells.com",
+   "category": "design",
+   "score": 7,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Diffusion Logo Studio",
+   "url": "https://diffusion-logo-studio.gradientinsight.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Hidden Logo",
+   "url": "https://hiddenlogo.ai",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "LogoPicture AI",
+   "url": "https://logopictureai.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "Logomeld",
+   "url": "https://logomeld.com",
+   "category": "design",
+   "score": 5,
+   "task": "Logo design",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "JourneyArt",
+   "url": "https://www.journeyart.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Edit At Scale",
+   "url": "https://edit-at-scale.cloudinary.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "ImagineMe - Personal AI Art Generator",
+   "url": "https://imagineme.app",
+   "category": "design",
+   "score": 4,
+   "task": "Avatars",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "Diffusion World",
+   "url": "https://diffusion.world",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "ELBO Art",
+   "url": "https://art.elbo.ai/facets",
+   "category": "design",
+   "score": 4,
+   "task": "Avatars",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "Metapix",
+   "url": "https://metapix.me",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Canvas",
+   "url": "https://www.kevinhermawan.com/canvas",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "ImprovalAI",
+   "url": "https://improvalai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "FreeImage",
+   "url": "https://freeimage.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Trazo",
+   "url": "https://thetrazo.com",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Karlo",
+   "url": "https://karlo.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Textify by Storia",
+   "url": "https://textify.storia.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Onepic",
+   "url": "https://onepic.ai",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Impress",
+   "url": "https://withimpress.com/imagine",
+   "category": "design",
+   "score": 4,
+   "task": "Images",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Picasso AI",
+   "url": "https://picassoai.art",
+   "category": "design",
+   "score": 4,
+   "task": "Image generation",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "PicGenieAI",
+   "url": "https://picgenieai.com",
+   "category": "design",
+   "score": 4,
+   "task": "Featured image generation",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "PixelFixer",
+   "url": "https://www.getpixelfixer.com",
+   "category": "design",
+   "score": 4,
+   "task": "Image editing",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "Unrealphotoshoot",
+   "url": "https://unrealphotoshoot.com",
+   "category": "design",
+   "score": 4,
+   "task": "Avatars",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Brandity.ai",
+   "url": "https://about.brandity.ai",
+   "category": "design",
+   "score": 3,
+   "task": "Brand identity",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Ask Robi",
+   "url": "https://www.askrobi.com",
+   "category": "design",
+   "score": 3,
+   "task": "Chatting",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Zipx",
+   "url": "https://www.zipx.ai",
+   "category": "design",
+   "score": 3,
+   "task": "Sales",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "SneakerLogoAi",
+   "url": "https://www.sneakerlogoai.com",
+   "category": "design",
+   "score": 3,
+   "task": "Sneaker logos",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "DeepFashion AI",
+   "url": "https://deepfashion.us",
+   "category": "design",
+   "score": 2,
+   "task": "Fashion design",
+   "keywords": "None",
+   "status": "Error 530",
+   "year": null
+  },
+  {
+   "name": "BannerBot",
+   "url": "https://www.bannerbot.xyz",
+   "category": "design",
+   "score": 2,
+   "task": "Banners",
+   "keywords": "None",
+   "status": "Error 436",
+   "year": null
+  },
+  {
+   "name": "IconlabAI",
+   "url": "https://www.iconlabai.com",
+   "category": "design",
+   "score": 2,
+   "task": "App icons",
+   "keywords": "design services",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "NegosAI",
+   "url": "https://www.negosai.com",
+   "category": "design",
+   "score": 2,
+   "task": "Posters",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "MovieAIPoster",
+   "url": "https://movieaiposter.com",
+   "category": "design",
+   "score": 2,
+   "task": "Movie poster design",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  }
+ ],
+ "research": [
+  {
+   "name": "Enago Read",
+   "url": "https://www.read.enago.com",
+   "category": "research",
+   "score": 9,
+   "task": "Academic research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PaperBrain",
+   "url": "https://www.paperbrain.study",
+   "category": "research",
+   "score": 6,
+   "task": "AI tools for education",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Mirrorthink",
+   "url": "https://mirrorthink.ai",
+   "category": "research",
+   "score": 5,
+   "task": "Academic research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Elicit",
+   "url": "https://elicit.org",
+   "category": "research",
+   "score": 5,
+   "task": "Academic research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Seaml.es",
+   "url": "https://seaml.es",
+   "category": "research",
+   "score": 5,
+   "task": "Literature reviews",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Slaw",
+   "url": "https://www.slaw.ai",
+   "category": "research",
+   "score": 5,
+   "task": "Research papers",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "PaperClip",
+   "url": "https://www.paperclipapp.xyz",
+   "category": "research",
+   "score": 5,
+   "task": "AI info storing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Arro",
+   "url": "https://www.arro.co",
+   "category": "research",
+   "score": 4,
+   "task": "User interviews",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "CalendarPrep",
+   "url": "https://www.calendarprep.com",
+   "category": "research",
+   "score": 4,
+   "task": "Calendar assistant",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Linnk AI: Web Research Assistant & PDF Summarizer",
+   "url": "https://www.linnk.ai/readai",
+   "category": "research",
+   "score": 4,
+   "task": "Text reading",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Branchminds",
+   "url": "https://www.branchminds.com",
+   "category": "research",
+   "score": 4,
+   "task": "Notion link search",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Litmaps",
+   "url": "https://www.litmaps.com",
+   "category": "research",
+   "score": 4,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "DeepPDF",
+   "url": "https://deeppdf.ai",
+   "category": "research",
+   "score": 4,
+   "task": "Writing",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Papers GPT",
+   "url": "https://jessezhang.org/llmdemo",
+   "category": "research",
+   "score": 4,
+   "task": "AI experiments Tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Connected Papers",
+   "url": "https://www.connectedpapers.com",
+   "category": "research",
+   "score": 3,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Matrices",
+   "url": "https://matrices.app",
+   "category": "research",
+   "score": 2,
+   "task": "Research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AlphaInquire",
+   "url": "https://www.alphainquire.com",
+   "category": "research",
+   "score": 2,
+   "task": "Learning",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "AcademicGPT",
+   "url": "https://academicgpt.net",
+   "category": "research",
+   "score": 2,
+   "task": "Academic writing",
+   "keywords": "research services",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Advacheck",
+   "url": "https://advacheck.com",
+   "category": "research",
+   "score": 2,
+   "task": "AI tools for education",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Adept",
+   "url": "https://www.adept.ai",
+   "category": "research",
+   "score": 2,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Paperade",
+   "url": "https://www.paperade.co",
+   "category": "research",
+   "score": 2,
+   "task": "AI startup tools",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Dropbox AI",
+   "url": "https://blog.dropbox.com/topics/product/introducing-AI-powered-tools",
+   "category": "research",
+   "score": 2,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Nonbot",
+   "url": "https://nonbot.org",
+   "category": "research",
+   "score": 2,
+   "task": "Research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "SuggestAI",
+   "url": "https://suggest-ai.vercel.app",
+   "category": "research",
+   "score": 2,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Byterat",
+   "url": "https://www.byterat.io",
+   "category": "research",
+   "score": 2,
+   "task": "AI tools for research",
+   "keywords": "None",
+   "status": "Active",
+   "year": null
+  },
+  {
+   "name": "Scispace",
+   "url": "https://typeset.io",
+   "category": "research",
+   "score": 9,
+   "task": "Academic research",
+   "keywords": "None",
+   "status": "Error 403",
+   "year": null
+  },
+  {
+   "name": "PDFAI.one",
+   "url": "https://pdfai.one",
+   "category": "research",
+   "score": 5,
+   "task": "Academic research",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "ArxivPaperAI",
+   "url": "https://www.arxivpaperai.com",
+   "category": "research",
+   "score": 4,
+   "task": "Document Q&A",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Copilot Hub",
+   "url": "https://app.copilothub.ai/home",
+   "category": "research",
+   "score": 2,
+   "task": "Learning",
+   "keywords": "None",
+   "status": "Error 404",
+   "year": null
+  },
+  {
+   "name": "Instaphrase",
+   "url": "https://www.instaphrase.com",
+   "category": "research",
+   "score": 2,
+   "task": "Research",
+   "keywords": "None",
+   "status": "Error",
+   "year": null
+  },
+  {
+   "name": "Lumina Chat",
+   "url": "https://lumina-chat.com",
+   "category": "research",
+   "score": 2,
+   "task": "Academic Q&A",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Pocket Hansei",
+   "url": "https://pocket.hansei.app",
+   "category": "research",
+   "score": 2,
+   "task": "Learning",
+   "keywords": "None",
+   "status": "Not Reachable",
+   "year": null
+  },
+  {
+   "name": "Aginsi",
+   "url": "https://aginsi.com",
+   "category": "research",
+   "score": 2,
+   "task": "Research",
+   "keywords": "None",
+   "status": "Error 410",
+   "year": null
+  }
+ ]
+}
