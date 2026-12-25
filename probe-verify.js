@@ -136,19 +136,20 @@ check('SF04d', 'organize my notes', (r) => r.count === 5 && r.genuineCount >= 2 
 check('SF04e', 'make a logo', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0);
 check('SF04f', 'remove background from photo', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0);
 
-// --- SF-14 ambiguous queries show sub-intent choices, never a silent default ---
-check('SF14a', 'Excel problem', (r) => r.ambiguous === true && r.sub === null && r.count === 0 &&
-  Array.isArray(r.subChoices) && r.subChoices.length === 4 &&
-  r.subChoices.map(c => c.sub).join(',') === 'formula,clean,dashboard,automate');
-check('SF14b', 'video problem', (r) => r.ambiguous === true && r.sub === null && r.count === 0 &&
-  r.subChoices.map(c => c.sub).join(',') === 'edit,captions,generate,repurpose');
-check('SF14c', 'website problem', (r) => r.ambiguous === true && r.subChoices.length === 4);
+// --- SF-14 REVERTED (owner 26 Dec: "আগের মতো করো — সরাসরি result দেখাবে") ---
+// Bare category queries default to the category's default sub-intent and
+// return its Verified-5 directly — no choice screen, no silent 0 results.
+check('SF14a', 'Excel problem', nSub(5, 'excel', 'formula'));
+check('SF14b', 'video problem', nSub(5, 'video', 'edit'));
+check('SF14c', 'website problem', nSub(5, 'website', 'fix'));
 check('SF14d', 'Excel formula problem', (r) => r.ambiguous !== true && r.sub === 'formula' && r.count === 5);
 check('SF14e', 'clean up video', (r) => r.ambiguous !== true && r.count === 5 && r.category === 'video');
+check('SF14f', 'design problem', nSub(5, 'design', 'photo'));
+check('SF14g', 'research problem', nSub(5, 'research', 'search'));
 
 // --- SF-15 Romanised Bangla ---
-check('SF15a', 'excel somossha', (r) => r.category === 'excel' && r.ambiguous === true && r.subChoices.length === 4);
-check('SF15b', 'excel somossa', (r) => r.category === 'excel' && r.ambiguous === true);
+check('SF15a', 'excel somossha', nSub(5, 'excel', 'formula'));
+check('SF15b', 'excel somossa', nSub(5, 'excel', 'formula'));
 check('SF15c', 'amar excel formula kaj korche na', nSub(5, 'excel', 'formula'));
 check('SF15d', 'excel somossha formula', nSub(5, 'excel', 'formula'));
 

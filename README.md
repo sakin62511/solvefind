@@ -56,9 +56,11 @@ Run it: `python3 verify_curl.py` (writes `tools.json` in place,
   so the UI can say "3 exact matches + 2 related Excel tools".
   Fill never happens without a detected category — nonsense and
   no-match queries stay honestly empty.
-- **Ambiguous queries (SF-14):** a bare category query ("Excel
-  problem", "video problem") returns no tools and the sub-intent
-  choices instead (`subChoices`) — never a silent default.
+- **Bare category queries (SF-14 REVERTED, owner 26 Dec):** a bare
+  category query ("Excel problem", "video problem", "এক্সেল সমস্যা")
+  defaults to the category's default sub-intent (Excel → formula,
+  website → fix, video → edit, design → photo, research → search)
+  and returns its Verified-5 directly — no choice screen.
 - **Romanised Bangla (SF-15):** "excel somossha", "amar excel
   formula kaj korche na" are understood (`ROMAN_BANGLA_MAP`).
 - Bangla script, case/whitespace variants, and the 20 niche problems

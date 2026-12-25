@@ -202,9 +202,14 @@ function isGenuine(t, tokens, cat, sub) {
   }
   return false;
 }
-// Sub-intent choices shown when a query names a category but no sub-intent
-// (SF-14): a bare "Excel problem" must offer Formula / Clean data /
-// Charts / Automate instead of silently defaulting to Formula.
+// REVERTED SF-14 (owner 26 Dec: "আগের মতো করো — সরাসরি result দেখাবে"):
+// "এক্সেল সমস্যা" was only an example, never a spec. Bare category
+// queries go back to the pre-89981c4 behaviour: default to the category's
+// default sub-intent and return its Verified-5 directly (Excel → formula).
+// SUB_CHOICES is kept only as data (niche labels reference the examples);
+// the choice screen no longer triggers.
+const PROBLEM_WORDS = ['problem','problems','issue','issues','broken','error','errors','fix','fixing','crash','slow','not working','wrong','help'];
+const DEFAULT_SUB_ON_PROBLEM = { website: 'fix', excel: 'formula', video: 'edit', design: 'photo', research: 'search' };
 const SUB_CHOICES = {
   excel: [
     { sub: 'formula', label: 'Write a formula', example: 'Excel formula problem' },
@@ -242,15 +247,12 @@ function search(query, opts = {}) {
   const freeOnly = !!opts.freeOnly;
   const cat = detectCategory(tokens);
   let sub = detectSub(cat, tokens, query.toLowerCase());
-  // SF-14: a bare category query ("Excel problem", "video problem",
-  // "excel somossha") names no sub-intent — show the sub-intent choices
-  // instead of silently defaulting to one. (The old code defaulted Excel
-  // to Formula here; that default is gone.)
-  const CAT_NAME_WORDS = { excel: ['excel'], website: ['website', 'web', 'site'], video: ['video'], design: ['design'], research: ['research'] };
-  const bareCategory = !!cat && tokens.filter(t => !(CAT_NAME_WORDS[cat] || []).includes(t)).length === 0;
-  if (cat && !sub && bareCategory) {
-    return { query, tokens, category: cat, sub: null, ambiguous: true,
-             subChoices: SUB_CHOICES[cat], count: 0, total: 5, results: [] };
+  // Bare category query ("Excel problem", "video problem", "excel somossha"):
+  // default to the category's default sub-intent (pre-89981c4 behaviour,
+  // restored per owner decision 26 Dec) and return its Verified-5 directly.
+  if (cat && !sub) {
+    const raw = translateBangla(query.toLowerCase());
+    if (PROBLEM_WORDS.some(w => raw.includes(w))) sub = DEFAULT_SUB_ON_PROBLEM[cat] || null;
   }
   const wantsFree = query.toLowerCase().includes('free'); // 'free' is a stopword, so tokens never contain it
   // SF-01: only verified tools may appear in a Verified-5. A tool whose
