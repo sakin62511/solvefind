@@ -115,6 +115,13 @@ BLOCKED_HOSTS = {
     'aifacefy.com', 'scribblediffusion.com', 'codewp.ai', 'askrobi.com',
     'paperbrain.study', 'sqlbuddy.herokuapp.com', 'chatgpt-i18n.vercel.app',
     'askexcel.cc', 'excelwhisper.com',
+    # 26 Dec 2026 (89981c4 cleanup, SF-12): hosts removed by verification —
+    # parked/junk/dead destinations. Added here so a re-merge can never
+    # resurrect them. NOT blocked on purpose: 'betteranalyst.com' (Formula
+    # Bot still lives there — the dup record was removed by name, not host)
+    # and 'devin.ai' (Windsurf still lives at devin.ai/desktop).
+    'aimochi1.com', 'makelanding.ai', 'softr.io', 'lofitutor.com',
+    'seemaker.si', 'xoilaczde.tv', 'armorysystem.com', 'picassopix.com',
 }
 def reg_host(url):
     h = urlparse(url).netloc.lower()

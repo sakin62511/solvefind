@@ -63,9 +63,42 @@ Run it: `python3 verify_curl.py` (writes `tools.json` in place,
   and returns its Verified-5 directly — no choice screen.
 - **Romanised Bangla (SF-15):** "excel somossha", "amar excel
   formula kaj korche na" are understood (`ROMAN_BANGLA_MAP`).
+- **Bangla vocabulary (SF-06, 26 Dec 2026):** `BANGLA_MAP` covers
+  inflected Bangla (এক্সেলের, ভিডিওটি, লোগোটা work by substring
+  replacement) plus এসইও → seo, পরিষ্কার → clean, ডেটা → data,
+  ডকুমেন্ট → document, অডিও → audio, নয়েজ → noise, অনুবাদ →
+  translate, স্পিচ → speech, টেক্সট → text. Intents with no
+  category (audio/noise removal, translation, speech-to-text) stay
+  honestly empty in Bangla exactly as in English (S06/S07/S12).
 - Bangla script, case/whitespace variants, and the 20 niche problems
   (4 sub-intents × 5 categories, exactly 5 each) are covered by
   `probe-verify.js` — run `node probe-verify.js`.
+
+## Ranking standard (SF-07)
+
+The Verified-5 order is deterministic and documented — no hidden
+boosts, no paid placement, ever:
+
+- **Pool:** only `verified !== false` tools (`search.js` excludes
+  unverified tools; `verified === false` = bot-blocked / login-gated).
+- **Score:** category match +10, sub-intent match +8, name-token
+  match +2, description/best match +1, general-tag match +2,
+  `free: true` +1 when the query says "free". A flagship gets +5
+  **only if it already scored > 0** — a flagship never appears for a
+  query it does not match, and the boost never outranks a higher
+  genuine score (a non-flagship with category + sub = 18 beats a
+  flagship with category only = 15).
+- **Tie-break:** score desc, flagship first, then catalog order.
+  The old non-transitive comparator is gone — the same query always
+  returns the same order (probes V01–V03).
+- **Genuine vs fill:** tier 1 is a genuine match (category + sub,
+  or name/tag with topical corroboration). Fill from the same
+  category only tops the 5 up, and the result reports
+  `genuineCount` / `filledCount` so the UI says so honestly.
+- **Guard:** a keyword must not qualify tools for an unrelated
+  intent — `detectSub` skips `video|captions` for noise queries
+  ("remove noise from video audio" must not return caption tools
+  as genuine matches; probes NOISE1/NOISE2).
 
 ## Votes (`votes.js`, SF-13)
 
@@ -88,8 +121,9 @@ until somebody votes.
 - `verify_curl.py` — the liveness verifier.
 - `merge.py` / `flagships.py` — catalog build from the dataset,
   awesome-ai-tools, and the hand-checked flagship list.
-- `probe-verify.js` — regression suite (96 checks: 63 original
-  probes + SF-04 / SF-14 / SF-15 / SF-19 / SF-13 / SF-01 / SF-11).
+- `probe-verify.js` — regression suite (107 checks: 63 original
+  probes + SF-04 / SF-14 / SF-15 / SF-19 / SF-13 / SF-01 / SF-11 /
+  SF-06 / SF-07).
 - `browser_verified.json` — browser-fetch liveness overrides.
 - `verify-results.json` — per-tool verification records (1:1).
 - `verify-review-<date>.json` — removals, dedupes, flags per run.

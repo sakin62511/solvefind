@@ -14,7 +14,15 @@ const BANGLA_MAP = {
   'অনুসন্ধান':'search','লেখা':'writing','কোড':'code','প্রম্পট':'prompt',
   'সাবটাইটেল':'subtitles','থাম্বনেইল':'thumbnail','ব্যাখ্যা':'explain',
   'পিডিএফ':'pdf','ব্যাকগ্রাউন্ড':'background','সরানো':'remove',
-  'সোশ্যাল':'social','পোস্ট':'post'
+  'সোশ্যাল':'social','পোস্ট':'post',
+  // SF-06 (26 Dec 2026): measured Bangla gaps — 'এসইও' and 'পরিষ্কার' had no
+  // mapping, so 'ওয়েবসাইটের এসইও' returned a fill of website tools (no SEO
+  // sub-intent) and 'স্প্রেডশিটের ডেটা পরিষ্কার' missed excel|clean entirely.
+  // 'অডিও'/'নয়েজ'/'অনুবাদ'/'স্পিচ'/'টেক্সট'/'ডকুমেন্ট' map to the English
+  // words so Bangla behaves exactly like English: those intents have no
+  // category, so they stay honestly empty (S06/S07/S12), never fabricated.
+  'এসইও':'seo','পরিষ্কার':'clean','ডেটা':'data','ডকুমেন্ট':'document',
+  'অডিও':'audio','নয়েজ':'noise','অনুবাদ':'translate','স্পিচ':'speech','টেক্সট':'text'
 };
 const STOPWORDS = new Set(['problem','problems','issue','issues','ai','tool','tools','best','help','please','my','the','a','an','for','to','with','how','i','need','want','can','you','me','any','good','top','free','somossha']);
 const CAT_KW = {
@@ -34,6 +42,9 @@ const SUB_KW = {
   'website|seo': ['seo','rank','keyword'],
   'website|design': ['design','redesign','mockup','ui','ux'],
   'video|edit': ['edit','cut','trim'],
+  // 'audio' stays a captions keyword for real transcription queries
+  // (S12b, NOISE2) — but see the 'noise' guard in detectSub: a noise-removal
+  // query must never select the captions sub-intent.
   'video|captions': ['caption','subtitle','transcript','transcribe','speech','audio'],
   'video|generate': ['generat','text to video','avatar'],
   'video|repurpose': ['repurpose','clip','viral','podcast'],
@@ -121,6 +132,13 @@ function detectSub(cat, tokens, raw) {
   for (const [key, kws] of Object.entries(SUB_KW)) {
     const [c, sub] = key.split('|');
     if (c !== cat) continue;
+    // SF-07 (26 Dec 2026): 'audio' is a captions keyword, so without this
+    // guard 'remove noise from video audio' selected video|captions and
+    // returned caption tools as GENUINE matches — a noise problem is not a
+    // captions problem. Noise queries leave the sub-intent undetected and
+    // fall to honest same-category fill (NOISE1). 'transcribe'/'speech'
+    // still route real speech-to-text queries (S12b, NOISE2).
+    if (key === 'video|captions' && tokens.some(t => t.includes('noise'))) continue;
     let s = 0, maxLen = 0;
     // Exact keyword match counts double — a generic verb's substring match
     // ('generate' ~ 'generat') must not beat an exact intent word

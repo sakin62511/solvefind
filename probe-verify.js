@@ -41,6 +41,11 @@ check('S08c', 'create a deck', (r, names) => r.count === 5 && r.category === 'de
 check('S04b', 'ask questions from a pdf', (r) => r.count === 5 && r.category === 'research');
 // mapping fires only with a video token — 'transcribe my video' routes to captions
 check('S12b', 'transcribe my video', nSub(5, 'video', 'captions'));
+// SF-07 (26 Dec 2026): 'audio' no longer qualifies caption tools — a noise
+// problem must not return a caption Verified-5. The sub-intent stays
+// undetected (honest same-category fill); real speech-to-text still routes.
+check('NOISE1', 'remove noise from video audio', (r) => r.count === 5 && r.category === 'video' && r.sub === null);
+check('NOISE2', 'speech to text from my video', nSub(5, 'video', 'captions'));
 // pure name lookup still works
 check('NAME1', 'canva', (r, names) => r.count >= 1 && names[0] === 'Canva');
 check('NAME2', 'chatgpt', (r, names) => r.count >= 1 && names[0] === 'ChatGPT');
@@ -60,6 +65,15 @@ check('BN07', 'গবেষণা পেপার', nSub(5, 'research', 'papers'
 check('BN08', 'ভিডিও ক্যাপশন', nSub(5, 'video', 'captions'));
 check('BN09', 'সোশ্যাল মিডিয়া পোস্ট ডিজাইন', nSub(5, 'design', 'social'));
 check('BN10', 'এক্সেল ড্যাশবোর্ড চার্ট', nSub(5, 'excel', 'dashboard'));
+// --- BN11-BN14 (SF-06 Bangla vocabulary, 26 Dec 2026) ---
+// 'এসইও' (SEO) and 'পরিষ্কার' (clean) were unmapped: the SEO query filled
+// with generic website tools and the clean query missed excel|clean.
+check('BN11', 'ওয়েবসাইটের এসইও', (r) => r.count === 5 && r.category === 'website' && r.sub === 'seo' && ['CrakSEO Search Console MCP', 'PageGenie', 'LogNorm'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
+check('BN12', 'স্প্রেডশিটের ডেটা পরিষ্কার করতে চাই', (r) => r.count === 5 && r.category === 'excel' && r.sub === 'clean' && ['SheetAI', 'Arcwise AI', 'AskCSV'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
+// Audio / translate intents have no category: Bangla must stay honestly
+// empty exactly like the English S06/S07 probes, never fabricated.
+check('BN13', 'অডিও থেকে নয়েজ সরাতে চাই', empty);
+check('BN14', 'ডকুমেন্ট অনুবাদ করতে চাই', empty);
 
 // --- 20 niche problems (4 sub-intents x 5 categories) — exactly 5 each ---
 const NICHE = [
