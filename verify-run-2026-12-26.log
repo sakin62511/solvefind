@@ -1,0 +1,13 @@
+checking 695 urls from tools.json ...
+... 100 done
+... 200 done
+... 300 done
+... 400 done
+... 500 done
+... 600 done
+tools kept: 693 | verify records: 693
+verified (curl 200): 388 | browser-verified: 28 | unverified: 279
+removed dead: 0 | removed junk-final: 0 | dups removed: 2 | unrelated flagged: 0
+free=True: 79 | free=False: 5 | unverified pricing: 609
+Counter({'video': 234, 'design': 190, 'website': 145, 'research': 86, 'excel': 38})
+EXIT:0

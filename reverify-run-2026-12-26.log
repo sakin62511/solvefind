@@ -1,0 +1,14 @@
+override http fixed: 27
+checked dates normalized: 693
+rechecking http==0 tools: 269
+... 50 done
+... 100 done
+... 150 done
+... 200 done
+... 250 done
+tools kept: 692 | verify records: 692
+rechecked: 269 | flipped to 200: 123 | still 0/non-200: 145
+removed dead: 0 | removed junk-final: 1 | unrelated flagged: 0
+verified now: 537 | unverified: 155
+free=True: 79 | free=False: 5 | unverified pricing: 608
+Counter({'video': 233, 'design': 190, 'website': 145, 'research': 86, 'excel': 38})

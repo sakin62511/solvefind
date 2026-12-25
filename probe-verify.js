@@ -119,5 +119,134 @@ for (const [id, q] of [
   else { fail++; console.log(`FAIL ${id} | ${JSON.stringify(q)} | got ${r.results.map(x => x.name).join(' ; ')}`); }
 }
 
+// --- SF-04 tiered qualification (genuine leads, category fill is honest) ---
+// A query whose sub-intent has fewer than 5 genuine tools still returns 5,
+// but the first slots must be the genuine ones and the result must SAY how
+// many are genuine vs filled.
+check('SF04a', 'Clean messy data', (r) => r.count === 5 && r.genuineCount === 3 && r.filledCount === 2);
+check('SF04b', 'automate repetitive Excel work', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0 &&
+  ['Coefficient', 'Numerous.ai'].every(n => r.results.slice(0, 2).map(x => x.name).includes(n)));
+// Note on SF04b: only 2 excel|automate tools exist, but the other 3 slots
+// are genuine too — AI Excel Translator / Excel Master / Excelformularizer
+// are Excel tools whose NAMES contain the topical token 'excel', so they
+// qualify by the name path, not by category fill. The 2 automate tools
+// still lead (sub-intent bonus).
+check('SF04c', 'SEO & ranking', (r) => r.count === 5 && r.genuineCount === 3 && r.filledCount === 2);
+check('SF04d', 'organize my notes', (r) => r.count === 5 && r.genuineCount >= 2 && r.genuineCount <= 3 && r.filledCount === 5 - r.genuineCount);
+check('SF04e', 'make a logo', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0);
+check('SF04f', 'remove background from photo', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0);
+
+// --- SF-14 ambiguous queries show sub-intent choices, never a silent default ---
+check('SF14a', 'Excel problem', (r) => r.ambiguous === true && r.sub === null && r.count === 0 &&
+  Array.isArray(r.subChoices) && r.subChoices.length === 4 &&
+  r.subChoices.map(c => c.sub).join(',') === 'formula,clean,dashboard,automate');
+check('SF14b', 'video problem', (r) => r.ambiguous === true && r.sub === null && r.count === 0 &&
+  r.subChoices.map(c => c.sub).join(',') === 'edit,captions,generate,repurpose');
+check('SF14c', 'website problem', (r) => r.ambiguous === true && r.subChoices.length === 4);
+check('SF14d', 'Excel formula problem', (r) => r.ambiguous !== true && r.sub === 'formula' && r.count === 5);
+check('SF14e', 'clean up video', (r) => r.ambiguous !== true && r.count === 5 && r.category === 'video');
+
+// --- SF-15 Romanised Bangla ---
+check('SF15a', 'excel somossha', (r) => r.category === 'excel' && r.ambiguous === true && r.subChoices.length === 4);
+check('SF15b', 'excel somossa', (r) => r.category === 'excel' && r.ambiguous === true);
+check('SF15c', 'amar excel formula kaj korche na', nSub(5, 'excel', 'formula'));
+check('SF15d', 'excel somossha formula', nSub(5, 'excel', 'formula'));
+
+// --- SF-19 free filter: only t.free === true may be labelled / returned free ---
+const TOOLS = require('./tools.json');
+const VOTES = require('./votes.json');
+const { createVoteStore, baseFromVotesJson, communityPick, sortMostVoted, leaderboard } = require('./votes.js');
+function checkData(id, ok, detail) {
+  if (ok) { pass++; console.log(`PASS ${id} | ${detail}`); }
+  else { fail++; console.log(`FAIL ${id} | ${detail}`); }
+}
+// freeOnly returns only actually-free tools
+{
+  const r1 = search('Excel formula problem', { freeOnly: true });
+  checkData('SF19a', r1.count >= 1 && r1.results.every(x => x.free === true),
+    `freeOnly Excel formula: n=${r1.count}, all free=${r1.results.every(x => x.free === true)}`);
+  const r2 = search('make a logo', { freeOnly: true });
+  checkData('SF19b', r2.count >= 1 && r2.results.every(x => x.free === true),
+    `freeOnly logo: n=${r2.count}, all free=${r2.results.every(x => x.free === true)}`);
+}
+// No unverified (free !== true) tool may claim a free tier anywhere.
+{
+  const bad = TOOLS.filter(t => t.free !== true && (
+    /free trial/i.test(t.limits || '') || /free trial/i.test(t.desc || '') || /free trial/i.test(t.best || '') ||
+    /free tier/i.test((t.steps || []).join(' ')) || /no card/i.test((t.steps || []).join(' '))));
+  checkData('SF19c', bad.length === 0,
+    `unverified tools claiming a free tier/trial: ${bad.length}${bad.length ? ' — ' + bad.slice(0, 5).map(t => t.name).join(', ') : ''}`);
+  const freeTrue = TOOLS.filter(t => t.free === true).length;
+  const freeFalse = TOOLS.filter(t => t.free === false).length;
+  const freeNull = TOOLS.filter(t => t.free !== true && t.free !== false).length;
+  checkData('SF19d', freeTrue + freeFalse + freeNull === TOOLS.length && freeTrue > 0,
+    `free counts: true=${freeTrue} false=${freeFalse} unverified=${freeNull} total=${TOOLS.length}`);
+}
+
+// --- SF-13 votes: one vote per tool per browser, toggleable, honest seed ---
+{
+  const store = createVoteStore(baseFromVotesJson(TOOLS, VOTES));
+  checkData('SF13a', store.totalVotes() === 0 && VOTES.tools.length === TOOLS.length && VOTES.tools.every(v => v === 0),
+    `votes.json seed honest: ${VOTES.tools.length} entries, all zero, totalVotes=${store.totalVotes()}`);
+  const r = search('make a logo');
+  const first = r.results[0];
+  checkData('SF13b', store.toggle(first.url) === 1 && store.hasVoted(first.url) && store.count(first.url) === 1,
+    `toggle on: ${first.name} count=${store.count(first.url)}`);
+  checkData('SF13c', store.toggle(first.url) === 0 && !store.hasVoted(first.url) && store.count(first.url) === 0,
+    `toggle off: ${first.name} count=${store.count(first.url)}`);
+  checkData('SF13d', communityPick(r.results, store) === null,
+    `communityPick with no votes is null (no fake badge)`);
+  store.toggle(r.results[1].url);
+  const pick = communityPick(r.results, store);
+  checkData('SF13e', pick && pick.url === r.results[1].url,
+    `communityPick after one vote: ${pick ? pick.name : 'null'}`);
+  const reranked = sortMostVoted(r.results, store);
+  checkData('SF13f', reranked.length === 5 && reranked.map(x => x.url).sort().join('|') === r.results.map(x => x.url).sort().join('|') && reranked[0].url === r.results[1].url,
+    `most-voted re-ranks the SAME 5, voted tool first`);
+  const lb0 = leaderboard(TOOLS, createVoteStore(baseFromVotesJson(TOOLS, VOTES)), 10);
+  checkData('SF13g', Array.isArray(lb0) && lb0.length === 0,
+    `leaderboard empty until somebody votes (no manufactured entries)`);
+  const lb1 = leaderboard(TOOLS, store, 10);
+  checkData('SF13h', lb1.length === 1 && lb1[0].url === r.results[1].url && lb1[0].votes === 1,
+    `leaderboard after one vote: ${lb1.length} entry, ${lb1[0] ? lb1[0].name : ''} (${lb1[0] ? lb1[0].votes : 0})`);
+  // search() wires votes: results carry counts, Community pick flagged, most-voted sort re-ranks the same 5
+  const rs = search('make a logo', { voteStore: store, sort: 'most-voted' });
+  checkData('SF13i', rs.results.length === 5 && rs.results[0].url === r.results[1].url && rs.results[0].communityPick === true && rs.results[0].votes === 1,
+    `search with voteStore: most-voted first, communityPick flagged, votes attached`);
+}
+
+// --- SF-01 / SF-09 / SF-11 data acceptance (only valid AFTER the verify run) ---
+// Every catalog record must carry a real verification verdict: verified
+// boolean, checked date, HTTP status. verify-results.json must align 1:1
+// with tools.json (same URLs, per-tool checked_at, real final + status).
+{
+  const missing = TOOLS.filter(t => typeof t.verified !== 'boolean' || !t.checked || typeof t.http !== 'number');
+  checkData('SF01a', missing.length === 0,
+    `tools without verified/checked/http: ${missing.length} of ${TOOLS.length}`);
+  const badged = TOOLS.filter(t => t.verified === true && t.http !== 200);
+  checkData('SF01b', badged.length === 0,
+    `verified===true tools with stored HTTP != 200: ${badged.length}`);
+  const badQueries = ['Excel formula problem', 'make a logo', 'remove background from photo', 'build a website', 'find research papers'];
+  const unverifiedShown = badQueries.flatMap(q => search(q).results).filter(x => x.verified === false);
+  checkData('SF01c', unverifiedShown.length === 0,
+    `unverified tools in Verified-5 across 5 probe queries: ${unverifiedShown.length}`);
+  let vr = null;
+  try { vr = require('./verify-results.json'); } catch (e) { vr = null; }
+  if (vr) {
+    const vrUrls = new Set(Object.keys(vr));
+    const toolUrls = new Set(TOOLS.map(t => t.url));
+    const onlyVr = [...vrUrls].filter(u => !toolUrls.has(u));
+    const onlyTools = [...toolUrls].filter(u => !vrUrls.has(u));
+    checkData('SF11a', onlyVr.length === 0 && onlyTools.length === 0,
+      `verify-results.json alignment: ${vrUrls.size} records vs ${toolUrls.size} tools (extra ${onlyVr.length}, missing ${onlyTools.length})`);
+    const stale = Object.values(vr).filter(v => !v.checked_at);
+    const junkAlive = Object.values(vr).filter(v => v.alive === true && v.final && /betgray|armorysystem|7papuwa4d|xoilaczde|lofitutor|hugedomains|forsale|for-sale/i.test(v.final));
+    checkData('SF11b', stale.length === 0 && junkAlive.length === 0,
+      `verify records without checked_at: ${stale.length}; junk finals marked alive: ${junkAlive.length}`);
+  } else {
+    checkData('SF11a', false, 'verify-results.json missing (verify run has not finished)');
+  }
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

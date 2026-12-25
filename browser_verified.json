@@ -1,0 +1,231 @@
+{
+ "verified": {
+  "https://claude.ai": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Claude plans/sign-in page returned"
+  },
+  "https://uxaudit.vercel.app/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Flawless audit page returned"
+  },
+  "https://coresite.me/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Coresite landing page returned"
+  },
+  "https://visimagine.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "VisImagine AI Video Generator page returned"
+  },
+  "https://spelly.ai/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "spelly agency site returned (German)"
+  },
+  "https://clipbuddy.io/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "ClipBuddy FAQ/product page returned"
+  },
+  "https://mangoanimate.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Mango AI video generator page returned"
+  },
+  "https://www.flushai.cloud/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Flush AI Stable Diffusion page returned"
+  },
+  "https://www.adept.ai/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Adept blog page returned"
+  },
+  "https://brainly.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Brainly parents page returned"
+  },
+  "https://dante-ai.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Dante AI support-agent page returned"
+  },
+  "https://www.genspark.ai/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Genspark workspace page returned"
+  },
+  "https://manychat.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Manychat marketing page returned"
+  },
+  "https://objekto.io/en": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "objekto.io 3D-printing page returned"
+  },
+  "https://opencv.org/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "OpenCV homepage returned"
+  },
+  "https://quizlet.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Quizlet study page returned"
+  },
+  "https://replit.com/site/ghostwriter": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "now serves the Replit Agent page; record renamed to Replit Agent"
+  },
+  "https://www.researchgate.net/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "ResearchGate login page returned"
+  },
+  "https://www.tableau.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Tableau BI page returned"
+  },
+  "https://julius.ai/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Julius AI page returned"
+  },
+  "https://lovable.dev/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Lovable builder page returned"
+  },
+  "https://replit.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Replit homepage returned"
+  },
+  "https://www.midjourney.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Midjourney about page returned"
+  },
+  "https://leonardo.ai/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Leonardo.Ai platform page returned"
+  },
+  "https://looka.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Looka logo page returned"
+  },
+  "https://scispace.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "SciSpace research platform page returned"
+  },
+  "https://www.scholarcy.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "Scholarcy summarizer page returned"
+  },
+  "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "remove.bg redirects to this Canva background-remover page; real Canva page returned by browser fetch"
+  },
+  "https://chatgpt.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "ChatGPT homepage returned"
+  },
+  "https://www.canva.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "Canva unsupported-browser interstitial page returned — domain alive and serving"
+  },
+  "https://openai.com/index/dall-e-3/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "DALL·E 3 article page returned"
+  },
+  "https://openai.com/index/introducing-deep-research/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "Deep research article page returned"
+  },
+  "https://www.intercom.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "Intercom homepage returned"
+  },
+  "https://creator.nightcafe.studio/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "NightCafe AI art generator page returned"
+  },
+  "https://create.vista.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "VistaCreate homepage returned"
+  },
+  "https://you.com/": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "You.com homepage returned"
+  },
+  "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T03:22:13+06:00",
+   "note": "OpenAI help article Searching the web with ChatGPT returned"
+  }
+ },
+ "unverified": {
+  "https://lansiai.com/": "403 via curl and via browser fetch",
+  "https://www.freepik.com/": "curl 403; platform fetcher blocks the domain by policy — no successful fetch",
+  "https://youtube-to-chatbot.streamlit.app/-/login?payload=MTc5ODIyNDExMHwzUEpMZHhqQ1p5ZFA1b1lEcUZNeFlGSWQ4M2dGZF9Md0xyeXRHMUZTalh3bDVjWFdxYUluTm1oRFFLbk9Ha2gzQXZ6VWgxVXRZVVBLemdlRnRuSll1STJ6RjV0ZTdSLXFXZHBSeUpXd2ZvWGVyd0dxWXJWZ2huSmU2QmdZendwWTZZLWpyWG1WNWdGWGkyd3F4eHhCT3ZIZjNlTFJEOHJBSG5lNGc5WUp2S0s1d1QzZGZmcGhDYW9BX0JuRkNlRHpuMkhDZF9vdkpKWjgza21veEdHN2dkZmlSSy1XbTlLcDloQWNSVnJ3UzhhQTl5SzZLUnJIRzg1RHJzZFNyTFV4Z01PRGhSWG5DcmtacGxGeldZWWw3RG1wRjh5dDVOZW51OFlYTVU1TE1QQ29ibkpGOHdHcGwxbGVsWGg1U2xSRzdWTk1jYWpIQkJqQ2JDRVFBSWZ6VVpJVXp2OG9pUUtRRXFKSi00dW5kVFFFd0NGMS11eGs2Z1hNOXB3ZFRTZG5xRHI2endaUzdKeWxxYXo0VmcxRXZ0Rk4zVmt3RmlGenc3ZThlc0xlSUxfMjc2VVc2ekNPdDBNcHpSdXp1TXZUT1FacmF4ZU1aby1mY2dUd213Mm55SkJjbWhYR3MtRHFFZGdJS2NLXzAzZ1hBMjdwVjNKWnZSNEZRY0xEd2U3WFMtSTJaVFM2UUNZczJyRXRUelkzcjBuZHljQ2VQSTg9fOBEwybfKAeLSKI3BAxcbei6_FheHk2pJtaY7rObtiEi": "curl 303 login-gated; browser fetch redirect loop"
+ }
+}

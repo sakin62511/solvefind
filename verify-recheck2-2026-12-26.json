@@ -1,0 +1,577 @@
+{
+ "rechecked": 142,
+ "flipped_to_200": [
+  {
+   "name": "Irmo",
+   "url": "https://www.irmoai.com/"
+  },
+  {
+   "name": "Paragraphica",
+   "url": "https://bjoernkarmann.dk/project/paragraphica/"
+  },
+  {
+   "name": "Artimator",
+   "url": "https://ai-image-generator.artimator.io/"
+  },
+  {
+   "name": "Humai.in",
+   "url": "https://humai.in/"
+  },
+  {
+   "name": "Stylize",
+   "url": "https://www.usestylize.com/"
+  },
+  {
+   "name": "ArtSpace",
+   "url": "https://www.artspace.ai/"
+  },
+  {
+   "name": "Fixpix",
+   "url": "https://fixpix.net/"
+  },
+  {
+   "name": "AI Art Latitude",
+   "url": "https://play.aidungeon.com/"
+  },
+  {
+   "name": "PicWonderful",
+   "url": "https://www.picwonderful.com/"
+  },
+  {
+   "name": "Pixelhunter",
+   "url": "https://pixelhunter.io/"
+  },
+  {
+   "name": "artvisual.ai",
+   "url": "https://artvisual.ai/"
+  },
+  {
+   "name": "jpgRM",
+   "url": "https://jpgrm.com/"
+  },
+  {
+   "name": "PicassoPix",
+   "url": "https://www.backtorr.com/feed/click/?t1=128&tid=789&uid=26&subid=picassopix.com&id=g1.pBhRucXC6xeYhra3SkF9hdXXDByeBzvlrNaO1JpduaoG0aeXe_hFAaXAlKfsclNoiswkCGyca9yXksum6CIW8Bsw41AXvi-HYm2tlpgWCWgDA3aG5olU03_w_fYCauzhZ31IxswFAPNFqduSba1b_w6Zp82S3UbE4OMbGfBPgwvE47FsLHnTay7M2RQiUuMxWSrofue9W7Vgflx2QYVPRUWuUT6srQZ6xL2hXMkbZbcpbnFIPjVtb01I14yB1cSyvaYLwhRFPn1-lppEmCxHTkWpEuhszC2reRClNggk9cullXu1g7jdDc-22n6iDDEtadyYcw4zyQCoGnXOJdOD38P2uJPxr9z8IFYwk2kir6OVa2vMXGLI3jt6ArZ62dFiFIKgzYTwSapSsMpBiFwWLo_-2PpM9X_l4RQ1o2OFJ1UvjnRkcyZe9anYkuxl6cWOzdBIBX8JVJY-io66e6nC479C1d0xJ6Bo-1HKbQo"
+  },
+  {
+   "name": "DaVinci - AI Art Generator",
+   "url": "https://davinci.ai/"
+  },
+  {
+   "name": "Photoeditor",
+   "url": "https://photoeditor.ai/"
+  },
+  {
+   "name": "ObjectRemover",
+   "url": "https://objectremover.com/"
+  },
+  {
+   "name": "Online AI Image Enhancer",
+   "url": "https://avc.ai/"
+  },
+  {
+   "name": "SupaRes AI Image Enhancer",
+   "url": "https://supares.com/"
+  },
+  {
+   "name": "Top VS Best",
+   "url": "https://topvsbest.com/aiimagecreator/"
+  },
+  {
+   "name": "SoulGem",
+   "url": "https://mysoulgem.com/"
+  },
+  {
+   "name": "AI Photo Editor",
+   "url": "https://www.aiphotoeditor.ai/"
+  },
+  {
+   "name": "StableDiffusion.vercel",
+   "url": "https://stablediffusion.vercel.app/"
+  },
+  {
+   "name": "Magic Studio",
+   "url": "https://magicstudio.com/"
+  },
+  {
+   "name": "Imageeditor.ai",
+   "url": "https://imageeditor.ai/"
+  },
+  {
+   "name": "Ghibli AI Art",
+   "url": "https://ghibliart.ai/"
+  },
+  {
+   "name": "Hitpaw AI",
+   "url": "https://www.hitpaw.ai/"
+  },
+  {
+   "name": "NanoAI",
+   "url": "https://nanoai.run/"
+  },
+  {
+   "name": "Pixverse AI",
+   "url": "https://pixverseai.net/"
+  },
+  {
+   "name": "Nana Banana.Pro",
+   "url": "https://nanabanana.pro/"
+  },
+  {
+   "name": "4o Image Generation",
+   "url": "https://4oimagegen.app/"
+  },
+  {
+   "name": "Fluxx AI",
+   "url": "https://www.veme.ai/"
+  },
+  {
+   "name": "FramePack AI",
+   "url": "https://framepack.net/"
+  },
+  {
+   "name": "Waifu2x",
+   "url": "https://www.waifu2x.net/index.html"
+  },
+  {
+   "name": "Luma Photon",
+   "url": "https://lumaphoton.com/"
+  },
+  {
+   "name": "BG Remover",
+   "url": "https://bgremover.stockphotos.com/"
+  },
+  {
+   "name": "Image to Image.tech",
+   "url": "https://imagetoimage.tech/"
+  },
+  {
+   "name": "Image Editor Online",
+   "url": "https://imageeditor.online/"
+  },
+  {
+   "name": "PixiFixi",
+   "url": "https://pixifixi.app/"
+  },
+  {
+   "name": "Dreamega AI | Image Effects",
+   "url": "https://www.dreamega.ai/image/template"
+  },
+  {
+   "name": "Anime Ai Art Generator",
+   "url": "https://www.animeaigen.com/"
+  },
+  {
+   "name": "SoulGen",
+   "url": "https://www.soulgen.ai/"
+  },
+  {
+   "name": "IMGN",
+   "url": "https://imagine-ai.net/"
+  },
+  {
+   "name": "XJoy AI",
+   "url": "https://www.xjoy.ai/"
+  },
+  {
+   "name": "Durbun",
+   "url": "https://durbun.net/"
+  },
+  {
+   "name": "Public Prompts",
+   "url": "https://www.publicprompts.art/"
+  },
+  {
+   "name": "Pheeds Prompt Silo",
+   "url": "https://pheeds.com/PromptSilo.php"
+  },
+  {
+   "name": "Disney AI Poster",
+   "url": "https://disneyaiposter.com/"
+  },
+  {
+   "name": "IconWizardAI",
+   "url": "https://www.iconwizardai.com/"
+  },
+  {
+   "name": "Unstock",
+   "url": "https://unstock.ai/"
+  },
+  {
+   "name": "KitchenGPT",
+   "url": "https://kitchengpt.io/"
+  },
+  {
+   "name": "Facetopia",
+   "url": "https://facetopia.net/"
+  },
+  {
+   "name": "AIGF",
+   "url": "https://www.aigf.art/"
+  },
+  {
+   "name": "Room Genius",
+   "url": "https://www.tryroomgenius.com/"
+  },
+  {
+   "name": "T-shirt Designs Mockup Generator",
+   "url": "https://www.tshirtdesigns.com/batchmockup/"
+  },
+  {
+   "name": "IMAGIX",
+   "url": "https://www.imagix.app/"
+  },
+  {
+   "name": "IconCraft",
+   "url": "https://www.iconcraft.app/"
+  },
+  {
+   "name": "Photospells",
+   "url": "https://photospells.com/"
+  },
+  {
+   "name": "Diffusion Logo Studio",
+   "url": "https://eblem.ai/?utm_source=gradientinsight&utm_content=logo-subdomain"
+  },
+  {
+   "name": "ELBO Art",
+   "url": "https://www.puppetry.com/studio/puppet-generator"
+  },
+  {
+   "name": "Trazo",
+   "url": "https://trazo.design/en/"
+  },
+  {
+   "name": "Zipx",
+   "url": "https://www.zipx.ai/"
+  },
+  {
+   "name": "Mirrorthink",
+   "url": "https://vicena.ai/"
+  },
+  {
+   "name": "PaperClip",
+   "url": "https://www.paperclipapp.xyz/"
+  },
+  {
+   "name": "Papers GPT",
+   "url": "https://jessezhang.org/llmdemo"
+  },
+  {
+   "name": "Advacheck",
+   "url": "https://advacheck.com/"
+  },
+  {
+   "name": "Paperade",
+   "url": "https://paperade.co/"
+  },
+  {
+   "name": "SuggestAI",
+   "url": "https://suggest-ai.vercel.app/"
+  },
+  {
+   "name": "Byterat",
+   "url": "https://www.ohm.ai/"
+  },
+  {
+   "name": "Pocket Hansei",
+   "url": "https://hansei.app/"
+  },
+  {
+   "name": "Adalo",
+   "url": "https://www.adalo.com/"
+  },
+  {
+   "name": "AITrustList",
+   "url": "https://aitrustlist.com/"
+  },
+  {
+   "name": "Anima",
+   "url": "https://www.animaapp.com/"
+  },
+  {
+   "name": "Averroes.ai",
+   "url": "https://averroes.ai/"
+  },
+  {
+   "name": "Base44",
+   "url": "https://base44.com/"
+  },
+  {
+   "name": "BrewPage",
+   "url": "https://brewpage.app/"
+  },
+  {
+   "name": "Bubble",
+   "url": "https://bubble.io/"
+  },
+  {
+   "name": "Carnegie Learning",
+   "url": "https://www.carnegielearning.com/"
+  },
+  {
+   "name": "Chatbase",
+   "url": "https://www.chatbase.com/"
+  },
+  {
+   "name": "Chatfuel",
+   "url": "https://chatfuel.com/"
+  },
+  {
+   "name": "CiteMe",
+   "url": "https://citeme.app/"
+  },
+  {
+   "name": "CitePod",
+   "url": "https://citepod.com/"
+  },
+  {
+   "name": "ClipReap",
+   "url": "https://freeaiclipper.com/"
+  },
+  {
+   "name": "Clout",
+   "url": "https://www.tryclout.ai/"
+  },
+  {
+   "name": "Cognii",
+   "url": "https://www.cognii.com/"
+  },
+  {
+   "name": "Continue.dev",
+   "url": "https://continue.dev/"
+  },
+  {
+   "name": "Coursera",
+   "url": "https://www.coursera.org/"
+  },
+  {
+   "name": "Coze",
+   "url": "https://www.coze.com/"
+  },
+  {
+   "name": "CrakSEO Search Console MCP",
+   "url": "https://docs.crakseo.com/mcp-servers/search-console"
+  },
+  {
+   "name": "Cutora AI",
+   "url": "https://usecutora.com/"
+  },
+  {
+   "name": "cv.cm/v",
+   "url": "https://cv.cm/en/v/"
+  },
+  {
+   "name": "Deno Deploy",
+   "url": "https://deno.com/deploy"
+  },
+  {
+   "name": "DESIGN:OS Studio",
+   "url": "https://jangtrinh.github.io/design-os-studio/"
+  },
+  {
+   "name": "DisconfirmAI",
+   "url": "https://disconfirmai.com/en"
+  },
+  {
+   "name": "DreamStudio",
+   "url": "https://brandstudio.com/"
+  },
+  {
+   "name": "Durofy",
+   "url": "https://durofy.com/"
+  },
+  {
+   "name": "EarlyLore",
+   "url": "https://earlylore.com/"
+  },
+  {
+   "name": "EditableImage",
+   "url": "https://editableimage.com/"
+  },
+  {
+   "name": "Effect Video",
+   "url": "https://effect.video/"
+  },
+  {
+   "name": "Elispeak",
+   "url": "https://app.elispeak.com/"
+  },
+  {
+   "name": "Exa",
+   "url": "https://exa.ai/"
+  },
+  {
+   "name": "Face++",
+   "url": "https://www.faceplusplus.com/"
+  },
+  {
+   "name": "FalcoScan",
+   "url": "https://falcoscan.com/"
+  },
+  {
+   "name": "Fliki",
+   "url": "https://fliki.ai/"
+  },
+  {
+   "name": "FlutterFlow",
+   "url": "https://flutterflow.io/"
+  },
+  {
+   "name": "FLUX",
+   "url": "https://bfl.ai/"
+  },
+  {
+   "name": "Fotor AI",
+   "url": "https://www.fotor.com/ai-image-generator/"
+  },
+  {
+   "name": "Google AI Overview",
+   "url": "https://ai.google/"
+  },
+  {
+   "name": "Google AppSheet",
+   "url": "https://about.appsheet.com/home/"
+  },
+  {
+   "name": "HoneyVid",
+   "url": "https://honeyvid.ai/"
+  },
+  {
+   "name": "HyperFrames Studio",
+   "url": "https://hyperframes.studio/"
+  },
+  {
+   "name": "Imagera",
+   "url": "https://imagera.ai/"
+  },
+  {
+   "name": "Jasper Art",
+   "url": "https://www.jasper.ai/image/pipelines"
+  },
+  {
+   "name": "Jules",
+   "url": "https://jules.google/"
+  },
+  {
+   "name": "Karaoke Captions",
+   "url": "https://karaokecaptions.com/"
+  },
+  {
+   "name": "Keenable",
+   "url": "https://keenable.ai/"
+  },
+  {
+   "name": "Kid Story",
+   "url": "https://aikidstory.app/"
+  },
+  {
+   "name": "Launch Automation Redesign",
+   "url": "https://launchautomation.ai/redesign"
+  },
+  {
+   "name": "LibreAI",
+   "url": "https://libreaihub.com/"
+  },
+  {
+   "name": "Magic Hour",
+   "url": "https://magichour.ai/"
+  },
+  {
+   "name": "Make (Integromat)",
+   "url": "https://www.make.com/"
+  },
+  {
+   "name": "MediaPipe",
+   "url": "https://mediapipe.dev/"
+  },
+  {
+   "name": "MiniMax Hailuo",
+   "url": "https://agent.minimax.cn/"
+  },
+  {
+   "name": "Mockup Photos",
+   "url": "https://canvy.com/"
+  },
+  {
+   "name": "Nujan",
+   "url": "https://nujan.app/"
+  },
+  {
+   "name": "OutSystems Agent Workbench",
+   "url": "https://www.outsystems.com/"
+  },
+  {
+   "name": "Papers with Code",
+   "url": "https://huggingface.co/papers/trending"
+  },
+  {
+   "name": "PawMambo",
+   "url": "https://pawmambo.com/"
+  },
+  {
+   "name": "Penpot",
+   "url": "https://penpot.app/"
+  },
+  {
+   "name": "PixGT",
+   "url": "https://www.pixgt.cn/"
+  },
+  {
+   "name": "Pixwit",
+   "url": "https://pixwit.ai/"
+  },
+  {
+   "name": "Prisma",
+   "url": "https://prisma-ai.com/"
+  },
+  {
+   "name": "ProRemover",
+   "url": "https://proremover.io/"
+  },
+  {
+   "name": "Pyramidal Flow",
+   "url": "https://pyramid-flow.github.io/"
+  },
+  {
+   "name": "Qodo",
+   "url": "https://www.qodo.ai/"
+  },
+  {
+   "name": "Railway",
+   "url": "https://railway.com/"
+  },
+  {
+   "name": "RankedAITool",
+   "url": "https://rankedaitool.com/"
+  },
+  {
+   "name": "Rasa",
+   "url": "https://rasa.com/"
+  },
+  {
+   "name": "Roboflow",
+   "url": "https://roboflow.com/"
+  },
+  {
+   "name": "RoomLab.app",
+   "url": "https://roomlab.app/en"
+  },
+  {
+   "name": "RoomMaker AI",
+   "url": "https://roommakerai.org/"
+  },
+  {
+   "name": "ScanRead.ai",
+   "url": "https://scanread.ai/"
+  },
+  {
+   "name": "Scientific Figure",
+   "url": "https://scientificfigure.com/"
+  }
+ ],
+ "still_zero": [],
+ "removed_dead": [],
+ "removed_junk_final": [],
+ "unrelated_redirect_flagged": []
+}

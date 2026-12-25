@@ -1,0 +1,11 @@
+sequential recheck of http==0 tools: 142
+... 25 done
+... 50 done
+... 75 done
+... 100 done
+... 125 done
+tools kept: 692 | verify records: 692
+rechecked: 142 | flipped to 200: 142 | still 0/non-200: 0
+removed dead: 0 | removed junk-final: 0 | unrelated flagged: 0
+verified now: 679 | unverified: 13
+Counter({'video': 233, 'design': 190, 'website': 145, 'research': 86, 'excel': 38})

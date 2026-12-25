@@ -1,0 +1,1416 @@
+{
+ "removed_dead": [],
+ "removed_junk_final": [],
+ "dups_removed": [
+  {
+   "name": "MakeLanding",
+   "url": "https://makelanding.ai/",
+   "kept": "Landing AI"
+  },
+  {
+   "name": "Softr",
+   "url": "https://www.softr.io/",
+   "kept": "Softr Studio"
+  }
+ ],
+ "unrelated_redirect_flagged": [],
+ "unverified": [
+  {
+   "name": "MyClever AI Website Builder",
+   "url": "https://mycleverai.com/auth/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "LansiAI",
+   "url": "https://lansiai.com/",
+   "reason": "403 via curl and via browser fetch"
+  },
+  {
+   "name": "bigmp4",
+   "url": "https://bigmp4.com/en",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AutoCut",
+   "url": "https://www.autocut.com/en/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Video Search Engine",
+   "url": "https://avse.vercel.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "CAPTURELAB",
+   "url": "https://transcript.you/content-ideas-for-streamers",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Video2Quiz",
+   "url": "https://video2quiz.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DreamCut",
+   "url": "https://dreamcut.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Transcriptal",
+   "url": "https://transcriptal.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Smartrazor",
+   "url": "https://smartrazor.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "KrockIO",
+   "url": "https://krock.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AdpexAI",
+   "url": "https://www.adpexai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Type Studio",
+   "url": "https://streamlabs.com/podcast-editor/features/video-to-text",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "FacelessVideos APP",
+   "url": "https://facelessvideos.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Magi-1.AI",
+   "url": "https://magi-1.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Mochi 1",
+   "url": "https://aimochi1.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Veo 3 AI",
+   "url": "https://veo3ai.org/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Veo 3 Flow",
+   "url": "https://veo3flow.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Clipnote",
+   "url": "https://clipnote.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Floodcraft",
+   "url": "https://www.floodcraft.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "OI Avatar",
+   "url": "https://www.oiavatar.oiedu.co.uk/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Video Mood",
+   "url": "https://videomood.co/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Videoticle",
+   "url": "https://videoticle.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "YouTube to Chatbot",
+   "url": "https://youtube-to-chatbot.streamlit.app/-/login?payload=MTc5ODIyNDExMHwzUEpMZHhqQ1p5ZFA1b1lEcUZNeFlGSWQ4M2dGZF9Md0xyeXRHMUZTalh3bDVjWFdxYUluTm1oRFFLbk9Ha2gzQXZ6VWgxVXRZVVBLemdlRnRuSll1STJ6RjV0ZTdSLXFXZHBSeUpXd2ZvWGVyd0dxWXJWZ2huSmU2QmdZendwWTZZLWpyWG1WNWdGWGkyd3F4eHhCT3ZIZjNlTFJEOHJBSG5lNGc5WUp2S0s1d1QzZGZmcGhDYW9BX0JuRkNlRHpuMkhDZF9vdkpKWjgza21veEdHN2dkZmlSSy1XbTlLcDloQWNSVnJ3UzhhQTl5SzZLUnJIRzg1RHJzZFNyTFV4Z01PRGhSWG5DcmtacGxGeldZWWw3RG1wRjh5dDVOZW51OFlYTVU1TE1QQ29ibkpGOHdHcGwxbGVsWGg1U2xSRzdWTk1jYWpIQkJqQ2JDRVFBSWZ6VVpJVXp2OG9pUUtRRXFKSi00dW5kVFFFd0NGMS11eGs2Z1hNOXB3ZFRTZG5xRHI2endaUzdKeWxxYXo0VmcxRXZ0Rk4zVmt3RmlGenc3ZThlc0xlSUxfMjc2VVc2ekNPdDBNcHpSdXp1TXZUT1FacmF4ZU1aby1mY2dUd213Mm55SkJjbWhYR3MtRHFFZGdJS2NLXzAzZ1hBMjdwVjNKWnZSNEZRY0xEd2U3WFMtSTJaVFM2UUNZczJyRXRUelkzcjBuZHljQ2VQSTg9fOBEwybfKAeLSKI3BAxcbei6_FheHk2pJtaY7rObtiEi",
+   "reason": "curl 303 login-gated; browser fetch redirect loop"
+  },
+  {
+   "name": "VideoMind",
+   "url": "https://videomind.vercel.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SummarizeYT",
+   "url": "https://summarizeyt.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Video Summarizer AI",
+   "url": "https://videosummarizerai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Image To Video Generator",
+   "url": "https://aiimagetovideo.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Footage",
+   "url": "https://footage.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Ai Hugging",
+   "url": "https://ai-hugging.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Sota Video AI",
+   "url": "https://sotavideo.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "TaleTok.io",
+   "url": "https://taletok.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AIVideoGenerator.me",
+   "url": "https://aivideogenerator.me/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Kissing Video Generator",
+   "url": "https://aikissingvideogenerator.online/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Kiss Video Generator",
+   "url": "https://aikiss.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Youtube Summarizer",
+   "url": "https://youtubesummarizer.org/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DownTik.app",
+   "url": "https://downtik.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AskVideo",
+   "url": "https://www.askvideo.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Moonvalley",
+   "url": "https://www.moonvalley.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Shorts Generator",
+   "url": "https://www.shortsgenerator.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Captiongenerator",
+   "url": "https://www.captiongenerator.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "VideoToTextAI",
+   "url": "https://videototextai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Appblit Scribe",
+   "url": "https://www.appblit.com/quickscribe",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Vid2txt",
+   "url": "https://vid2txt.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Deepfake Detector",
+   "url": "https://deepfakedetector.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Photo AI",
+   "url": "https://photoai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Irmo",
+   "url": "https://www.irmoai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Paragraphica",
+   "url": "https://bjoernkarmann.dk/project/paragraphica/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Artimator",
+   "url": "https://ai-image-generator.artimator.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Humai.in",
+   "url": "https://humai.in/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Stylize",
+   "url": "https://www.usestylize.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ArtSpace",
+   "url": "https://www.artspace.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fixpix",
+   "url": "https://fixpix.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Art Latitude",
+   "url": "https://play.aidungeon.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PicWonderful",
+   "url": "https://www.picwonderful.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pixelhunter",
+   "url": "https://pixelhunter.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "artvisual.ai",
+   "url": "https://artvisual.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "jpgRM",
+   "url": "https://jpgrm.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PicassoPix",
+   "url": "https://picassopix.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DaVinci - AI Art Generator",
+   "url": "https://davinci.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Photoeditor",
+   "url": "https://photoeditor.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ObjectRemover",
+   "url": "https://objectremover.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Online AI Image Enhancer",
+   "url": "https://avc.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SupaRes AI Image Enhancer",
+   "url": "https://supares.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Top VS Best",
+   "url": "https://topvsbest.com/aiimagecreator/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SoulGem",
+   "url": "https://mysoulgem.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AI Photo Editor",
+   "url": "https://www.aiphotoeditor.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "StableDiffusion.vercel",
+   "url": "https://stablediffusion.vercel.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Magic Studio",
+   "url": "https://magicstudio.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Imageeditor.ai",
+   "url": "https://imageeditor.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Ghibli AI Art",
+   "url": "https://ghibliart.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Hitpaw AI",
+   "url": "https://www.hitpaw.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "NanoAI",
+   "url": "https://nanoai.run/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pixverse AI",
+   "url": "https://pixverseai.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Nana Banana.Pro",
+   "url": "https://nanabanana.pro/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "4o Image Generation",
+   "url": "https://4oimagegen.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fluxx AI",
+   "url": "https://www.veme.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "FramePack AI",
+   "url": "https://framepack.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Waifu2x",
+   "url": "https://www.waifu2x.net/index.html",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Luma Photon",
+   "url": "https://lumaphoton.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "BG Remover",
+   "url": "https://bgremover.stockphotos.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Image to Image.tech",
+   "url": "https://imagetoimage.tech/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Image Editor Online",
+   "url": "https://imageeditor.online/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PixiFixi",
+   "url": "https://pixifixi.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Dreamega AI | Image Effects",
+   "url": "https://www.dreamega.ai/image/template",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Anime Ai Art Generator",
+   "url": "https://www.animeaigen.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SoulGen",
+   "url": "https://www.soulgen.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "IMGN",
+   "url": "https://imagine-ai.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "XJoy AI",
+   "url": "https://www.xjoy.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Durbun",
+   "url": "https://durbun.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Public Prompts",
+   "url": "https://www.publicprompts.art/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pheeds Prompt Silo",
+   "url": "https://pheeds.com/PromptSilo.php",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Disney AI Poster",
+   "url": "https://disneyaiposter.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "IconWizardAI",
+   "url": "https://www.iconwizardai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Unstock",
+   "url": "https://unstock.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "KitchenGPT",
+   "url": "https://kitchengpt.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Facetopia",
+   "url": "https://facetopia.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AIGF",
+   "url": "https://www.aigf.art/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Room Genius",
+   "url": "https://www.tryroomgenius.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "T-shirt Designs Mockup Generator",
+   "url": "https://www.tshirtdesigns.com/batchmockup/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "IMAGIX",
+   "url": "https://www.imagix.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "IconCraft",
+   "url": "https://www.iconcraft.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Photospells",
+   "url": "https://photospells.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Diffusion Logo Studio",
+   "url": "https://eblem.ai/?utm_source=gradientinsight&utm_content=logo-subdomain",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ELBO Art",
+   "url": "https://www.puppetry.com/studio/puppet-generator",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Trazo",
+   "url": "https://trazo.design/en/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Zipx",
+   "url": "https://www.zipx.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Mirrorthink",
+   "url": "https://vicena.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PaperClip",
+   "url": "https://www.paperclipapp.xyz/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Papers GPT",
+   "url": "https://jessezhang.org/llmdemo",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Advacheck",
+   "url": "https://advacheck.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Paperade",
+   "url": "https://paperade.co/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SuggestAI",
+   "url": "https://suggest-ai.vercel.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Byterat",
+   "url": "https://www.ohm.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pocket Hansei",
+   "url": "https://hansei.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Adalo",
+   "url": "https://www.adalo.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "AITrustList",
+   "url": "https://aitrustlist.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Anima",
+   "url": "https://www.animaapp.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Averroes.ai",
+   "url": "https://averroes.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Base44",
+   "url": "https://base44.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "BrewPage",
+   "url": "https://brewpage.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Bubble",
+   "url": "https://bubble.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Carnegie Learning",
+   "url": "https://www.carnegielearning.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Chatbase",
+   "url": "https://www.chatbase.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Chatfuel",
+   "url": "https://chatfuel.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ChatGPT Search",
+   "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "CiteMe",
+   "url": "https://citeme.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "CitePod",
+   "url": "https://citepod.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ClipReap",
+   "url": "https://freeaiclipper.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Clout",
+   "url": "https://www.tryclout.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Cognii",
+   "url": "https://www.cognii.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Continue.dev",
+   "url": "https://continue.dev/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Coursera",
+   "url": "https://www.coursera.org/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Coze",
+   "url": "https://www.coze.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "CrakSEO Search Console MCP",
+   "url": "https://docs.crakseo.com/mcp-servers/search-console",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Cutora AI",
+   "url": "https://usecutora.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "cv.cm/v",
+   "url": "https://cv.cm/en/v/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DALL-E",
+   "url": "https://openai.com/index/dall-e-3/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Deep Research",
+   "url": "https://openai.com/index/introducing-deep-research/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Deno Deploy",
+   "url": "https://deno.com/deploy",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DESIGN:OS Studio",
+   "url": "https://jangtrinh.github.io/design-os-studio/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DisconfirmAI",
+   "url": "https://disconfirmai.com/en",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "DreamStudio",
+   "url": "https://brandstudio.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Durofy",
+   "url": "https://durofy.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "EarlyLore",
+   "url": "https://earlylore.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "EditableImage",
+   "url": "https://editableimage.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Effect Video",
+   "url": "https://effect.video/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Elispeak",
+   "url": "https://app.elispeak.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Exa",
+   "url": "https://exa.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Face++",
+   "url": "https://www.faceplusplus.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "FalcoScan",
+   "url": "https://falcoscan.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fliki",
+   "url": "https://fliki.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "FlutterFlow",
+   "url": "https://flutterflow.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "FLUX",
+   "url": "https://bfl.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fotor AI",
+   "url": "https://www.fotor.com/ai-image-generator/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Google AI Overview",
+   "url": "https://ai.google/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Google AppSheet",
+   "url": "https://about.appsheet.com/home/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "HoneyVid",
+   "url": "https://honeyvid.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "HyperFrames Studio",
+   "url": "https://hyperframes.studio/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Imagera",
+   "url": "https://imagera.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Intercom Fin",
+   "url": "https://www.intercom.com/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Jasper Art",
+   "url": "https://www.jasper.ai/image/pipelines",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Jules",
+   "url": "https://jules.google/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Karaoke Captions",
+   "url": "https://karaokecaptions.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Keenable",
+   "url": "https://keenable.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Kid Story",
+   "url": "https://aikidstory.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Launch Automation Redesign",
+   "url": "https://launchautomation.ai/redesign",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "LibreAI",
+   "url": "https://libreaihub.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Magic Hour",
+   "url": "https://magichour.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Make (Integromat)",
+   "url": "https://www.make.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "MediaPipe",
+   "url": "https://mediapipe.dev/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "MiniMax Hailuo",
+   "url": "https://agent.minimax.cn/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Mockup Photos",
+   "url": "https://canvy.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "NightCafe",
+   "url": "https://creator.nightcafe.studio/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Nujan",
+   "url": "https://nujan.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "OutSystems Agent Workbench",
+   "url": "https://www.outsystems.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Papers with Code",
+   "url": "https://huggingface.co/papers/trending",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PawMambo",
+   "url": "https://pawmambo.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Penpot",
+   "url": "https://penpot.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Photomath",
+   "url": "https://photomath.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "PixGT",
+   "url": "https://www.pixgt.cn/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pixwit",
+   "url": "https://pixwit.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Prisma",
+   "url": "https://prisma-ai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ProRemover",
+   "url": "https://proremover.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pyramidal Flow",
+   "url": "https://pyramid-flow.github.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Qodo",
+   "url": "https://www.qodo.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Railway",
+   "url": "https://railway.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "RankedAITool",
+   "url": "https://rankedaitool.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Rasa",
+   "url": "https://rasa.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Roboflow",
+   "url": "https://roboflow.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "RoomLab.app",
+   "url": "https://roomlab.app/en",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "RoomMaker AI",
+   "url": "https://roommakerai.org/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ScanRead.ai",
+   "url": "https://scanread.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Scientific Figure",
+   "url": "https://scientificfigure.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Seedream 5.5",
+   "url": "https://seedream5-5.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "shortshort",
+   "url": "https://www.shortshort.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Simplified AI",
+   "url": "https://simplified.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Slashspace",
+   "url": "https://www.slashspace.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Socratic by Google",
+   "url": "https://search.google/ways-to-search/lens/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SonarQube",
+   "url": "https://www.sonarsource.com/products/sonarqube/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Spline",
+   "url": "https://spline.design/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SpriteCanvas",
+   "url": "https://spritecanvas.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Stable Diffusion",
+   "url": "https://stability.ai/stable-image",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Steve AI",
+   "url": "https://www.steve.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "StudyArena",
+   "url": "https://studyarena.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Stunna",
+   "url": "https://stunna-app.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Supabase AI",
+   "url": "https://supabase.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Synthesis",
+   "url": "https://www.synthesis.com/tutor",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Tabnine",
+   "url": "https://docs.tabnine.com/main",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Unsora",
+   "url": "https://tryunsora.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Vidney",
+   "url": "https://vidney.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Visla",
+   "url": "https://www.visla.us/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Visual Maker AI",
+   "url": "https://visualmakerai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Voiceflow",
+   "url": "https://www.voiceflow.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "voxelyo",
+   "url": "https://voxelyo.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Wan 3.5",
+   "url": "https://happy-wan.video/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Wedding AI",
+   "url": "https://weddingai.studio/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Darknet YOLO",
+   "url": "https://pjreddie.com/darknet/yolo/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "YumCut",
+   "url": "https://yumcut.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ZOOOP",
+   "url": "https://zooop.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "GPTExcel",
+   "url": "https://gptexcel.uk/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Ajelix",
+   "url": "https://ajelix.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Formula Bot",
+   "url": "https://betteranalyst.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Rows",
+   "url": "https://rows.com/product",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Arcwise AI",
+   "url": "https://arcwise.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Vercel v0",
+   "url": "https://v0.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Framer",
+   "url": "https://www.framer.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Relume",
+   "url": "https://www.relume.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Windsurf",
+   "url": "https://devin.ai/desktop",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Jimdo AI",
+   "url": "https://www.jimdo.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Durable",
+   "url": "https://durable.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "10Web",
+   "url": "https://10web.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Hostinger AI",
+   "url": "https://www.hostinger.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Hocoos",
+   "url": "https://hocoos.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pictory",
+   "url": "https://pictory.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "OpusClip",
+   "url": "https://www.opus.pro/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Veed.io",
+   "url": "https://www.veed.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Lumen5",
+   "url": "https://lumen5.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Animoto",
+   "url": "https://animoto.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Wisecut",
+   "url": "https://wisecut.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Submagic",
+   "url": "https://www.submagic.co/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Munch",
+   "url": "https://www.munchstudio.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Vizard",
+   "url": "https://vizard.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Pika",
+   "url": "https://pika.art/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Kling",
+   "url": "https://kling.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Sora",
+   "url": "https://sora.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Gling",
+   "url": "https://www.gling.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Canva",
+   "url": "https://www.canva.com/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Brandmark",
+   "url": "https://brandmark.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Freepik AI",
+   "url": "https://www.freepik.com/",
+   "reason": "curl 403; platform fetcher blocks the domain by policy — no successful fetch"
+  },
+  {
+   "name": "Playground AI",
+   "url": "https://playgroundai.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Recraft",
+   "url": "https://www.recraft.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "VistaCreate",
+   "url": "https://create.vista.com/",
+   "reason": "curl http 403"
+  },
+  {
+   "name": "Pixlr",
+   "url": "https://pixlr.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fotor",
+   "url": "https://www.fotor.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Fontjoy",
+   "url": "https://fontjoy.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Coolors",
+   "url": "https://coolors.co/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Placeit",
+   "url": "https://placeit.net/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Designs.ai",
+   "url": "https://designs.ai/en",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Stockimg AI",
+   "url": "https://stockimg.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Flair AI",
+   "url": "https://flair.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Claid.ai",
+   "url": "https://claid.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Let's Enhance",
+   "url": "https://letsenhance.io/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Elicit",
+   "url": "https://elicit.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Consensus",
+   "url": "https://consensus.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Scite",
+   "url": "https://scite.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Connected Papers",
+   "url": "https://www.connectedpapers.com/index.html",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Litmaps",
+   "url": "https://www.litmaps.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Research Rabbit",
+   "url": "https://www.researchrabbit.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "You.com",
+   "url": "https://you.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Jenni AI",
+   "url": "https://jenni.ai/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Paperpal",
+   "url": "https://paperpal.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Afforai",
+   "url": "https://logically.app/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Inciteful",
+   "url": "https://incitefulmed.com/academic/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "OpenRead",
+   "url": "https://www.openread.academy/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "ChatPDF",
+   "url": "https://www.chatpdf.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "Unriddle",
+   "url": "https://anara.com/",
+   "reason": "curl http 0"
+  },
+  {
+   "name": "SciSummary",
+   "url": "https://scisummary.com/",
+   "reason": "curl http 0"
+  }
+ ],
+ "curl_200": 388,
+ "browser_verified": 28
+}

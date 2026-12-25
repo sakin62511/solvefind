@@ -98,7 +98,41 @@ def assign_sub(cat, text):
     return best
 
 tools, seen = {}, set()
+
+# Tools removed by verification (SF-10/SF-12: dead, parked, junk or
+# repurposed destinations). A re-run of merge.py must NEVER resurrect
+# them — verify_curl.py removes dead tools from tools.json, and this
+# blocklist stops the merge from putting them back. Keyed by registrable
+# host; checked against the URL's host in add_tool() and in the flagship
+# loop (which writes directly to tools and bypasses add_tool).
+# NOT blocked: formulabot.com / excelformulabot.com — Formula Bot is a
+# legitimate tool (its URL redirects to betteranalyst.com); deduping it
+# belongs in the verify step, not here.
+BLOCKED_HOSTS = {
+    'tablesmith.io', 'excelformulabot.me', 'calcleads.com', 'ninjavid.com',
+    'imgtovideoai.com', 'slaw.ai', 'arro.co', 'cognitivemill.com',
+    'klipmeapp.com', 'reportpdf.com', 'chatgpt-phantom.vercel.app',
+    'aifacefy.com', 'scribblediffusion.com', 'codewp.ai', 'askrobi.com',
+    'paperbrain.study', 'sqlbuddy.herokuapp.com', 'chatgpt-i18n.vercel.app',
+    'askexcel.cc', 'excelwhisper.com',
+}
+def reg_host(url):
+    h = urlparse(url).netloc.lower()
+    if h.startswith('www.'): h = h[4:]
+    return h
+def is_blocked(url):
+    return reg_host(url) in BLOCKED_HOSTS
+
+UNVERIFIED_LIMITS = 'Pricing not verified — check the pricing page on the tool’s site before you pay.'
+def sanitize_limits(free, limits):
+    # SF-02: a tool whose pricing was never verified must never render a
+    # "free trial then paid" claim — the only honest wording is unverified.
+    if free is not True and limits and 'free trial' in limits.lower():
+        return UNVERIFIED_LIMITS
+    return limits or UNVERIFIED_LIMITS
+
 def add_tool(rec, source):
+    if is_blocked(rec['url']): return False
     k = urlkey(rec['url'])
     nk = rec['name'].strip().lower()
     if k in seen or nk in seen: return False
@@ -158,6 +192,7 @@ print('from awesome:', n1)
 # 3. flagships (win on conflict: remove any existing record with same key/name first)
 n2 = 0
 for (name, url, cat, sub, free, desc, best, limits) in FLAGSHIPS:
+    if is_blocked(url): continue
     k = urlkey(url)
     # drop a weaker record with same url or name
     for kk in [kk for kk, v in tools.items() if urlkey(v['url']) == k or v['name'].strip().lower() == name.strip().lower()]:
@@ -165,7 +200,7 @@ for (name, url, cat, sub, free, desc, best, limits) in FLAGSHIPS:
     seen.discard(k); seen.discard(name.strip().lower())
     rec = {'name': name, 'url': url, 'category': cat, 'sub': sub, 'free': free,
            'desc': desc, 'best': best,
-           'limits': limits if limits else 'Pricing not verified — check the pricing page on the tool’s site before you pay.',
+           'limits': sanitize_limits(free, limits),
            'steps': steps_for(cat, sub, name, free),
            'source': 'flagship'}
     tools[urlkey(url)] = rec

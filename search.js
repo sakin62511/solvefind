@@ -58,17 +58,36 @@ const GENERAL_TAGS = { // extra searchable tags per flagship name (lowercase)
   // says 'presentations' once, so slides/deck queries need the tag to lead.
   'canva': ['presentation','slides','deck','slide']
 };
+const ROMAN_BANGLA_MAP = {
+  // Romanised Bangla (SF-15): visitors type Bangla in Latin letters.
+  // Applied as whole-word replacement before tokenizing. Words that carry
+  // no search meaning map to '' and are dropped; 'somossha' (problem) is
+  // the one that matters — it must survive as 'problem' so a bare
+  // 'excel somossha' is recognised as an Excel problem, not gibberish.
+  'somossha': 'problem', 'somossa': 'problem', 'sommosha': 'problem',
+  'amar': 'my', 'amake': 'me', 'amader': 'our', 'tomar': 'your',
+  'kaj': 'work', 'korche': '', 'korchena': '', 'korte': 'do', 'korbo': 'do',
+  'chai': 'want', 'chaai': 'want', 'hobe': '', 'hocche': '', 'hoche': '',
+  'parchi': 'can', 'parchina': 'cannot', 'parina': 'cannot',
+  'ekta': 'a', 'kivabe': 'how', 'kothay': 'where', 'kobe': 'when',
+  'banate': 'build', 'banano': 'build', 'banabo': 'build',
+  'dite': 'give', 'thik': 'fix', 'shikhte': 'learn', 'likhte': 'write',
+  'jonno': 'for', 'theke': 'from', 'ache': '',
+  'somadhan': 'solution', 'dorkar': 'need',
+  'bhalo': 'good', 'kharap': 'bad', 'notun': 'new', 'purono': 'old',
+};
 function translateBangla(q) {
   let out = q;
   for (const [bn, en] of Object.entries(BANGLA_MAP)) out = out.split(bn).join(en ? ' ' + en + ' ' : ' ');
+  // Romanised Bangla: whole-word replacement on the lowercased query.
+  const low = out.toLowerCase();
+  out = low.replace(/\b[a-z]+\b/g, w => (w in ROMAN_BANGLA_MAP ? (ROMAN_BANGLA_MAP[w] ? ' ' + ROMAN_BANGLA_MAP[w] + ' ' : ' ') : w));
   return out;
 }
 function tokenize(q) {
   const t = translateBangla(q.toLowerCase()).replace(/[^a-z0-9\s]/g, ' ');
   return t.split(/\s+/).filter(w => w && !STOPWORDS.has(w));
 }
-const PROBLEM_WORDS = ['problem','problems','issue','issues','broken','error','errors','fix','fixing','crash','slow','not working','wrong','help'];
-const DEFAULT_SUB_ON_PROBLEM = { website: 'fix', excel: 'formula', video: 'edit', design: 'photo', research: 'search' };
 // Token/keyword match: exact, or a PREFIX match (plurals/compounds like
 // 'papers' ~ 'paper', 'summarize' ~ 'summar'). Substring-anywhere matching
 // misrouted badly: 'research' contains 'search', 'sit' matched 'site',
@@ -124,13 +143,24 @@ function detectSub(cat, tokens, raw) {
   }
   return bestScore > 0 ? best : null;
 }
-// Qualification: a tool may only appear in the Verified-5 if it genuinely
-// matches the query. Description/best-only matches do NOT qualify — that
-// weak match is what fabricated results like Remove.bg for
-// 'remove noise from audio' (S06), AskYourPDF for 'translate document'
-// (S07) and Sora for 'speech to text transcribe audio' (S12).
+// Qualification — two tiers (SF-04).
+// Tier 1 (GENUINE): the tool genuinely matches the query —
+//   (a) its category AND sub-intent match the detected ones, or
+//   (b) a query token matches its name or general tags, with the same
+//       corroboration rule as before (a bare generic verb must not drag in
+//       an unrelated tool — 'remove' alone must not qualify Remove.bg).
+// Tier 2 (FILL): only when fewer than 5 genuine tools exist, the best
+//   remaining tools from the SAME category fill the Verified-5 — and the
+//   result reports genuineCount/filledCount so the UI can say so honestly
+//   ("3 exact matches + 2 related Excel tools") instead of pretending all
+//   5 are exact matches. Fill never happens without a detected category,
+//   so S06/S07/S12 stay honestly empty.
+// Description/best-only matches are scored for ranking but never qualify
+// on their own — that weak match fabricated results like Remove.bg for
+// 'remove noise from audio' (S06).
 // A tool qualifies if ANY of:
-//  (a) its category is the query's detected category, or
+//  (a) its category is the query's detected category AND its sub-intent
+//      matches the detected sub-intent, or
 //  (b) its name contains a query token, corroborated by a topical token, or
 //  (c) one of its general tags matches a query token.
 // For (b): a bare generic verb must not drag in an unrelated tool —
@@ -144,10 +174,14 @@ function isTopical(tok) {
   return SINGLE_KW.some(k => matchToken(tok, k)) ||
     Object.values(GENERAL_TAGS).flat().some(g => g === tok);
 }
-function qualifies(t, tokens, cat) {
-  if (cat && t.category === cat) return true;
+function nameTagHelpers(t) {
   const tags = GENERAL_TAGS[t.name.toLowerCase()] || [];
-  const nameWords = t.name.toLowerCase().split(/[^a-z0-9]+/).filter(Boolean);
+  // Name words, minus TLD/domain fragments: 'Nano Banana.org' split into
+  // ['nano','banana','org'], and 'org' prefix-matched the token 'organize',
+  // which fabricated a genuine match for 'organize my notes'. A domain
+  // suffix is not a word in the tool's name.
+  const TLD_WORDS = new Set(['com', 'org', 'net', 'io', 'ai', 'co', 'me', 'tv', 'app', 'dev', 'xyz', 'online', 'site', 'info', 'blog', 'pro']);
+  const nameWords = t.name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w && !TLD_WORDS.has(w));
   // Substring matches only count when both sides are at least 3 chars and
   // share a PREFIX — a 1-2 letter name fragment ('io' in Veed.io, 'a' in
   // Make-A-Video, 'r'/'o'/'b' in R.O.B.) matched almost every query and
@@ -155,6 +189,11 @@ function qualifies(t, tokens, cat) {
   // a suffix match ('transcribe' ~ 'scribe') fabricated S12.
   const nameHas = tok => nameWords.some(w => w === tok || (w.length >= 3 && tok.length >= 3 && (w.startsWith(tok) || tok.startsWith(w))));
   const tagHas = tok => tags.some(g => g === tok);
+  return { nameHas, tagHas };
+}
+function isGenuine(t, tokens, cat, sub) {
+  if (cat && sub && t.category === cat && t.sub === sub) return true;
+  const { nameHas, tagHas } = nameTagHelpers(t);
   if (tokens.some(tagHas)) return true;
   if (tokens.some(nameHas)) {
     const topical = tokens.filter(isTopical);
@@ -163,17 +202,62 @@ function qualifies(t, tokens, cat) {
   }
   return false;
 }
+// Sub-intent choices shown when a query names a category but no sub-intent
+// (SF-14): a bare "Excel problem" must offer Formula / Clean data /
+// Charts / Automate instead of silently defaulting to Formula.
+const SUB_CHOICES = {
+  excel: [
+    { sub: 'formula', label: 'Write a formula', example: 'Excel formula problem' },
+    { sub: 'clean', label: 'Clean messy data', example: 'Clean messy data' },
+    { sub: 'dashboard', label: 'Charts & dashboards', example: 'Excel dashboard chart' },
+    { sub: 'automate', label: 'Automate repetitive work', example: 'automate repetitive Excel work' },
+  ],
+  website: [
+    { sub: 'build', label: 'Build a website', example: 'build a website' },
+    { sub: 'fix', label: 'Fix my website', example: 'fix my broken website' },
+    { sub: 'seo', label: 'SEO & ranking', example: 'website SEO ranking' },
+    { sub: 'design', label: 'Design / redesign', example: 'redesign my website' },
+  ],
+  video: [
+    { sub: 'edit', label: 'Edit a video', example: 'edit a video' },
+    { sub: 'captions', label: 'Captions & subtitles', example: 'add captions to video' },
+    { sub: 'generate', label: 'Generate a video', example: 'generate video from text' },
+    { sub: 'repurpose', label: 'Repurpose into clips', example: 'repurpose video into clips' },
+  ],
+  design: [
+    { sub: 'logo', label: 'Make a logo', example: 'make a logo' },
+    { sub: 'image', label: 'Generate an image', example: 'generate an image' },
+    { sub: 'social', label: 'Social media design', example: 'design social media post' },
+    { sub: 'photo', label: 'Edit a photo', example: 'remove background from photo' },
+  ],
+  research: [
+    { sub: 'papers', label: 'Find research papers', example: 'find research papers' },
+    { sub: 'summarize', label: 'Summarise a document', example: 'summarize a pdf' },
+    { sub: 'search', label: 'Search with sources', example: 'search for answers' },
+    { sub: 'notes', label: 'Organise my notes', example: 'organize my notes' },
+  ],
+};
 function search(query, opts = {}) {
   const tokens = tokenize(query);
   const freeOnly = !!opts.freeOnly;
   const cat = detectCategory(tokens);
   let sub = detectSub(cat, tokens, query.toLowerCase());
-  if (cat && !sub) {
-    const raw = translateBangla(query.toLowerCase());
-    if (PROBLEM_WORDS.some(w => raw.includes(w))) sub = DEFAULT_SUB_ON_PROBLEM[cat] || null;
+  // SF-14: a bare category query ("Excel problem", "video problem",
+  // "excel somossha") names no sub-intent — show the sub-intent choices
+  // instead of silently defaulting to one. (The old code defaulted Excel
+  // to Formula here; that default is gone.)
+  const CAT_NAME_WORDS = { excel: ['excel'], website: ['website', 'web', 'site'], video: ['video'], design: ['design'], research: ['research'] };
+  const bareCategory = !!cat && tokens.filter(t => !(CAT_NAME_WORDS[cat] || []).includes(t)).length === 0;
+  if (cat && !sub && bareCategory) {
+    return { query, tokens, category: cat, sub: null, ambiguous: true,
+             subChoices: SUB_CHOICES[cat], count: 0, total: 5, results: [] };
   }
   const wantsFree = query.toLowerCase().includes('free'); // 'free' is a stopword, so tokens never contain it
-  const pool = TOOLS.filter(t => !freeOnly || t.free === true);
+  // SF-01: only verified tools may appear in a Verified-5. A tool whose
+  // stored status is not 200 and which no browser fetch proved alive
+  // carries verified === false and is excluded here (it stays in the
+  // catalog file for browse views, but never badged, never in a Verified-5).
+  const pool = TOOLS.filter(t => t.verified !== false && (!freeOnly || t.free === true));
   const scored = pool.map((t, idx) => {
     let s = 0;
     if (cat && t.category === cat) s += 10;
@@ -201,14 +285,43 @@ function search(query, opts = {}) {
   // order. (The old comparator returned -1 whenever `a` was a flagship,
   // which is non-transitive and shuffled equal-score tools arbitrarily.)
   scored.sort((a, b) => b.s - a.s || ((b.t.source === 'flagship') - (a.t.source === 'flagship')) || (a.idx - b.idx));
-  // Only genuinely qualifying tools may appear — description-only matches
-  // are scored for ranking but never qualify on their own.
-  const top = scored.filter(x => qualifies(x.t, tokens, cat)).slice(0, 5);
-  return { query, tokens, category: cat, sub, count: top.length, total: 5, results: top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked })) };
+  // Tier 1 first (genuine matches), then same-category fill only when fewer
+  // than 5 genuine tools exist. Fill never runs without a detected
+  // category, so nonsense / no-match queries stay honestly empty.
+  const genuine = scored.filter(x => isGenuine(x.t, tokens, cat, sub));
+  let top = genuine.slice(0, 5);
+  let filled = [];
+  if (top.length < 5 && cat) {
+    const inTop = new Set(top.map(x => x.t.url));
+    filled = scored.filter(x => x.t.category === cat && !inTop.has(x.t.url)).slice(0, 5 - top.length);
+    top = top.concat(filled);
+  }
+  let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false }));
+  // SF-13: community votes (optional voteStore from votes.js). Votes never
+  // change WHICH 5 tools are shown — 'most-voted' only re-ranks the same 5,
+  // and the Community pick badge goes to the top-voted result when any
+  // votes exist (ties keep Best-match order).
+  const voteStore = opts.voteStore || null;
+  if (voteStore) {
+    results.forEach(r => { r.votes = voteStore.count(r.url); });
+    const voted = results.filter(r => r.votes > 0);
+    if (voted.length) {
+      const pick = voted.reduce((a, b) => (b.votes > a.votes ? b : a), voted[0]);
+      pick.communityPick = true;
+    }
+    if (opts.sort === 'most-voted') {
+      results = results.map((r, i) => ({ r, i }))
+        .sort((a, b) => b.r.votes - a.r.votes || a.i - b.i)
+        .map(x => x.r);
+    }
+  }
+  return { query, tokens, category: cat, sub, ambiguous: false, count: results.length, total: 5,
+           genuineCount: top.length - filled.length, filledCount: filled.length,
+           results };
 }
 if (require.main === module) {
   const q = process.argv.slice(2).join(' ') || 'Excel formula problem';
   const freeOnly = process.argv.includes('--free');
   console.log(JSON.stringify(search(q, { freeOnly }), null, 1));
 }
-module.exports = { search, tokenize, detectCategory, detectSub };
+module.exports = { search, tokenize, detectCategory, detectSub, isGenuine, SUB_CHOICES };
