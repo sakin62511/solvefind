@@ -242,6 +242,14 @@ const SUB_CHOICES = {
     { sub: 'notes', label: 'Organise my notes', example: 'organize my notes' },
   ],
 };
+// Shareable answer link (26 Dec 2026, "Verified-5 Live" rebuild): the
+// answer is the distributable asset — every Verified-5 gets a public URL
+// (?q=<query>) that re-runs the same search on load. Pure function, so
+// the probe suite can verify the round-trip without a browser.
+function answerLink(query, base) {
+  const b = String(base == null ? '' : base).replace(/[?#].*$/, '');
+  return (b.endsWith('/') ? b : b + '/') + '?q=' + encodeURIComponent(query);
+}
 function search(query, opts = {}) {
   const tokens = tokenize(query);
   const freeOnly = !!opts.freeOnly;
@@ -326,4 +334,4 @@ if (require.main === module) {
   const freeOnly = process.argv.includes('--free');
   console.log(JSON.stringify(search(q, { freeOnly }), null, 1));
 }
-module.exports = { search, tokenize, detectCategory, detectSub, isGenuine, SUB_CHOICES };
+module.exports = { search, tokenize, detectCategory, detectSub, isGenuine, SUB_CHOICES, answerLink };

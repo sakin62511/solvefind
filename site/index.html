@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SolveFind — Type your problem. Get the 5 verified tools that solve it.</title>
+<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, design, research — and get the 5 verified AI tools that solve it. 688 tools checked alive 26 Dec 2026. No paid placements, ever. Search in English or Bangla.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"SolveFind","description":"Type your problem. Get the 5 verified AI tools that solve it.","inLanguage":["en","bn"]}
+</script>
+<style>
+:root{
+  --paper:#FAF7F2; --ink:#16130F; --ink-soft:#3A352C; --muted:#6E6759;
+  --green:#16A34A; --green-bright:#22C55E; --amber:#9A6206; --amber-bg:#FDF0D3;
+  --hair:rgba(22,19,15,.14); --hair-strong:rgba(22,19,15,.32);
+  --card:#FFFFFF; --dark:#16130F; --dark-2:#221E17;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --bn:'Noto Sans Bengali','Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+[lang="bn"],.bn{font-family:var(--bn);line-height:1.7}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:var(--mono)}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- header: one row, never stacks into pills ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:var(--dark);color:#F5F1E8;border-bottom:1px solid rgba(245,241,232,.14)}
+.topbar-in{display:flex;align-items:center;gap:16px;min-height:56px}
+.wordmark{font-weight:800;font-size:20px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.wordmark em{font-style:normal;color:var(--green-bright)}
+.topbar .tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(245,241,232,.62);white-space:nowrap}
+.topbar nav{margin-left:auto;display:flex;align-items:center;gap:8px}
+.topbar nav a,.topbar nav button{background:transparent;border:1px solid rgba(245,241,232,.28);color:#F5F1E8;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;text-decoration:none;min-height:36px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.topbar nav a:hover,.topbar nav button:hover{border-color:#F5F1E8}
+@media(max-width:560px){ .topbar .tag{display:none} .topbar nav a.lbl span{display:none} }
+
+/* ---------- hero: ink-black band ---------- */
+.hero{background:var(--dark);color:#F5F1E8;padding:64px 0 0;position:relative}
+.hero .eyebrow{color:var(--green-bright)}
+.hero h1{font-size:clamp(2.7rem,7.4vw,5.5rem);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance;margin:18px 0 10px;max-width:16ch}
+.hero h1 .g{color:var(--green-bright)}
+.hero .sub{font-size:clamp(1rem,2vw,1.2rem);color:rgba(245,241,232,.78);max-width:56ch;line-height:1.55}
+.hero .sub b{color:#F5F1E8}
+.hero .sub .strike{text-decoration:line-through;text-decoration-thickness:2px;text-underline-offset:3px}
+
+/* search pill — the hero object */
+.searchzone{margin-top:34px}
+.pill{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 8px 8px 24px;min-height:64px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.pill input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:var(--sans);font-size:18px;font-weight:500;color:var(--ink)}
+.pill input::placeholder{color:#8A8375}
+.pill input.bn-mode{font-family:var(--bn)}
+.pill .go{flex:none;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:0 22px;min-height:48px;min-width:48px;display:inline-flex;align-items:center;gap:8px}
+.pill .go:hover{background:#000}
+.pill .go .arr{transition:transform .2s ease}
+.pill .go:hover .arr{transform:translateX(3px)}
+.pill .clear{flex:none;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;width:44px;height:44px;border-radius:50%}
+.pill .clear:hover{color:var(--ink);background:rgba(22,19,15,.06)}
+.searchmeta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.searchmeta .hint{font-family:var(--mono);font-size:12px;color:rgba(245,241,232,.62)}
+.searchmeta .hint kbd{border:1px solid rgba(245,241,232,.35);border-radius:4px;padding:1px 6px;font-family:var(--mono);font-size:11px}
+.free-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(245,241,232,.35);border-radius:999px;background:transparent;color:#F5F1E8;font-size:13px;font-weight:600;padding:8px 14px;min-height:40px}
+.free-toggle[aria-pressed="true"]{background:var(--green-bright);border-color:var(--green-bright);color:#0B1F12}
+.free-toggle .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55}
+.free-toggle[aria-pressed="true"] .dot{opacity:1}
+
+/* live suggestions */
+.suggest{position:relative}
+.suggest ul{position:absolute;left:0;right:0;top:8px;z-index:60;background:#fff;color:var(--ink);border:1px solid var(--hair-strong);border-radius:14px;list-style:none;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.suggest li button{display:flex;width:100%;text-align:left;gap:10px;background:#fff;border:0;border-bottom:1px solid var(--hair);padding:13px 18px;font-size:15px;min-height:48px;align-items:center}
+.suggest li:last-child button{border-bottom:0}
+.suggest li button:hover,.suggest li button:focus-visible{background:var(--paper)}
+.suggest .sg-cat{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);flex:none}
+
+/* example chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips button{border:1px solid rgba(245,241,232,.32);background:transparent;color:#F5F1E8;border-radius:999px;padding:9px 15px;font-size:14px;min-height:40px}
+.chips button:hover{border-color:#F5F1E8;background:rgba(245,241,232,.08)}
+
+/* trust strip — loud mono numbers */
+.trust{margin-top:44px;border-top:1px solid rgba(245,241,232,.16);padding:26px 0 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust .stat b{display:block;font-family:var(--mono);font-weight:600;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1;letter-spacing:-.02em;color:#F5F1E8}
+.trust .stat b .g{color:var(--green-bright)}
+.trust .stat b.small{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:0;white-space:nowrap}
+.trust .stat span{display:block;margin-top:8px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,241,232,.62)}
+.trust .stat span.src{display:block;margin-top:3px;letter-spacing:.04em;text-transform:none;color:rgba(245,241,232,.42);font-size:11px}
+@media(max-width:720px){ .trust{grid-template-columns:repeat(2,1fr)} }
+
+/* ---------- live demo / results ---------- */
+.demo{background:var(--paper);padding:34px 0 8px}
+.demo-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
+.demo-head h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.demo-head h2 .q{font-weight:800}
+.demo-head h2 .g{color:var(--green)}
+.demo-head .live{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);border:1px solid var(--green);border-radius:999px;padding:5px 10px;display:inline-flex;align-items:center;gap:6px}
+.demo-head .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.crumb{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.crumb b{color:var(--ink)}
+.results-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.results-bar .count{font-size:14px;color:var(--ink-soft)}
+.results-bar .count b{font-weight:700}
+.sortseg{display:inline-flex;border:1px solid var(--hair-strong);border-radius:999px;overflow:hidden}
+.sortseg button{border:0;background:#fff;padding:9px 14px;font-size:13px;font-weight:600;min-height:40px;color:var(--ink-soft)}
+.sortseg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.copybtn{margin-left:auto;border:1px solid var(--ink);background:#fff;border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;gap:7px}
+.copybtn:hover{background:var(--ink);color:#fff}
+.copybtn.copied{background:var(--green);border-color:var(--green);color:#fff}
+.pricechips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pricechips button{border:1px solid var(--hair-strong);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;min-height:40px}
+.pricechips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+/* Verified-5 rows */
+.rows{list-style:none;margin-top:16px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:64px 1fr auto;gap:18px;padding:22px 4px;border-bottom:1px solid var(--hair);background:transparent;align-items:start}
+.row .rank{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--muted);padding-top:4px}
+.row .rank b{display:block;font-size:30px;line-height:1;color:var(--ink);letter-spacing:-.02em}
+.row h3{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.row h3 button{border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.row h3 button:hover{text-decoration-color:var(--ink)}
+.row .why{font-size:15px;color:var(--ink-soft);margin-top:6px;max-width:62ch}
+.row .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+.badge{display:inline-flex;align-items:center;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700;min-height:28px}
+.badge.free{background:var(--ink);color:#fff}
+.badge.paid{background:#fff;border:1px solid var(--hair-strong);color:var(--ink-soft)}
+.badge.unverified{background:var(--amber-bg);border:1px dashed var(--amber);color:var(--amber)}
+.badge.alive{background:#fff;border:1px solid var(--green);color:var(--green)}
+.badge.pick{background:var(--green);color:#fff}
+.row .actions{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.visit{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--ink);background:var(--ink);color:#fff;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:700;text-decoration:none;min-height:44px;white-space:nowrap}
+.visit:hover{background:#000}
+.visit .arr{transition:transform .2s ease}
+.visit:hover .arr{transform:translate(2px,-2px)}
+.vote{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--hair-strong);background:#fff;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700;min-height:44px}
+.vote[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.vote small{font-weight:500;color:var(--muted)}
+.vote[aria-pressed="true"] small{color:rgba(255,255,255,.75)}
+.savebtn{border:0;background:transparent;font-size:13px;font-weight:600;color:var(--muted);padding:8px 6px;min-height:36px;text-decoration:underline;text-underline-offset:3px}
+.savebtn:hover{color:var(--ink)}
+.steps{margin-top:12px}
+.steps summary{cursor:pointer;font-size:14px;font-weight:700;list-style:none;display:inline-flex;align-items:center;gap:6px;min-height:44px}
+.steps summary::-webkit-details-marker{display:none}
+.steps summary .arr{transition:transform .2s ease}
+.steps[open ] summary .arr{transform:rotate(90deg)}
+.steps ol{margin:8px 0 4px 20px;font-size:14.5px;color:var(--ink-soft)}
+.steps ol li{margin:4px 0}
+.row .limits{font-size:13.5px;color:var(--muted);margin-top:8px}
+/* #1 is visually distinct — solid ink row */
+.row.first{background:var(--ink);color:#F5F1E8;margin:0 -20px;padding:26px 20px;border-bottom-color:var(--ink)}
+.row.first .rank b,.row.first h3{color:#fff}
+.row.first .rank{color:rgba(245,241,232,.6)}
+.row.first .why{color:rgba(245,241,232,.82)}
+.row.first .badge.free{background:#fff;color:var(--ink)}
+.row.first .badge.alive{background:transparent;color:var(--green-bright);border-color:var(--green-bright)}
+.row.first .badge.paid{background:transparent;border-color:rgba(245,241,232,.5);color:rgba(245,241,232,.85)}
+.row.first .badge.unverified{background:transparent;color:#F5C66B;border-color:#F5C66B}
+.row.first .visit{background:#fff;color:var(--ink);border-color:#fff}
+.row.first .vote{background:transparent;border-color:rgba(245,241,232,.45);color:#F5F1E8}
+.row.first .vote small{color:rgba(245,241,232,.65)}
+.row.first .vote[aria-pressed="true"]{background:var(--green-bright);border-color:var(--green-bright);color:#0B1F12}
+.row.first .savebtn{color:rgba(245,241,232,.7)}
+.row.first .steps ol{color:rgba(245,241,232,.8)}
+.row.first .limits{color:rgba(245,241,232,.6)}
+.row.first .toplabel{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-bright);display:block;margin-bottom:6px}
+@media(max-width:640px){
+  .row{grid-template-columns:44px 1fr;gap:12px}
+  .row .actions{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}
+  .row.first{margin:0 -20px}
+}
+
+/* why these 5 */
+.whybox{margin-top:22px;border:1px solid var(--ink);border-radius:4px;padding:20px 22px;background:#fff}
+.whybox h3{font-size:17px;font-weight:800;letter-spacing:-.01em}
+.whybox p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;max-width:70ch}
+.whybox .nopay{margin-top:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.whybox .nopay b{color:var(--green)}
+
+/* empty state */
+.empty{border:1px dashed var(--hair-strong);border-radius:4px;padding:34px 24px;text-align:center;margin-top:16px;background:#fff}
+.empty h3{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.empty p{color:var(--ink-soft);margin-top:8px;max-width:52ch;margin-left:auto;margin-right:auto}
+
+/* category cards */
+.catgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+.catcard{border:1px solid var(--hair-strong);background:#fff;border-radius:4px;padding:18px 16px;text-align:left;min-height:120px;display:flex;flex-direction:column;gap:6px}
+.catcard:hover{border-color:var(--ink)}
+.catcard b{font-size:16px;font-weight:700;letter-spacing:-.01em}
+.catcard span{font-size:13.5px;color:var(--muted);line-height:1.45}
+.catcard .n{margin-top:auto;font-family:var(--mono);font-size:11.5px;color:var(--green);letter-spacing:.06em}
+@media(max-width:820px){ .catgrid{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:420px){ .catgrid{grid-template-columns:1fr} }
+
+/* sections */
+section.block{padding:56px 0 8px}
+.sec-head{display:flex;align-items:baseline;gap:14px;border-top:2px solid var(--ink);padding-top:16px}
+.sec-head .num{font-family:var(--mono);font-size:13px;font-weight:600;color:var(--green)}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.sec-head p{margin-left:auto;font-size:14px;color:var(--muted);max-width:34ch;text-align:right}
+@media(max-width:720px){ .sec-head{flex-wrap:wrap} .sec-head p{margin-left:0;text-align:left;max-width:none} }
+
+/* niche bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}
+.bento .tile{border:1px solid var(--hair-strong);background:#fff;border-radius:4px;padding:18px;min-height:132px;display:flex;flex-direction:column;gap:8px;text-align:left}
+.bento .tile:hover{border-color:var(--ink)}
+.bento .tile.wide{grid-column:span 2}
+.bento .tile .cat{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--green)}
+.bento .tile b{font-size:16.5px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.bento .tile span{font-size:13.5px;color:var(--muted);line-height:1.45}
+@media(max-width:820px){ .bento{grid-template-columns:repeat(2,1fr)} .bento .tile.wide{grid-column:span 2} }
+@media(max-width:420px){ .bento{grid-template-columns:1fr} .bento .tile.wide{grid-column:span 1} }
+
+/* methodology */
+.method{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.method article{border:1px solid var(--hair-strong);background:#fff;border-radius:4px;padding:20px}
+.method h3{font-size:16.5px;font-weight:700}
+.method p{font-size:14.5px;color:var(--ink-soft);margin-top:8px}
+.method .mono{font-size:11.5px;color:var(--muted);display:block;margin-top:12px;letter-spacing:.06em}
+@media(max-width:820px){ .method{grid-template-columns:1fr} }
+.logline{margin-top:16px;font-family:var(--mono);font-size:12.5px;color:var(--muted);border:1px solid var(--hair);background:#fff;border-radius:4px;padding:14px 16px;line-height:1.8}
+
+/* leaderboard — quiet, lower on the page, honest when empty */
+.board{margin-top:22px;border:1px solid var(--hair-strong);background:#fff;border-radius:4px;padding:20px 22px}
+.board ol{list-style:none;margin-top:12px}
+.board li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:15px}
+.board li:last-child{border-bottom:0}
+.board .quiet{color:var(--muted);font-size:14.5px;margin-top:8px}
+
+/* saved view */
+.savedlist{margin-top:16px}
+.savedlist .row{border-top:0}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:flex-end;justify-content:center}
+.modal.open{display:flex}
+.modal .scrim{position:absolute;inset:0;background:rgba(22,19,15,.55)}
+.modal .sheet{position:relative;background:var(--paper);width:100%;max-width:680px;max-height:88vh;overflow:auto;border-radius:12px 12px 0 0;padding:28px 26px 32px}
+.modal h2{font-size:26px;font-weight:800;letter-spacing:-.02em;line-height:1.15;padding-right:40px}
+.modal .x{position:absolute;top:16px;right:16px;border:1px solid var(--hair-strong);background:#fff;border-radius:50%;width:44px;height:44px;font-size:20px}
+.modal .body p{margin-top:12px;font-size:15px;color:var(--ink-soft)}
+.modal .body h4{margin-top:20px;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-family:var(--mono)}
+.modal .body ol{margin:8px 0 0 20px;font-size:15px;color:var(--ink-soft)}
+.modal .body ol li{margin:5px 0}
+
+footer{margin-top:64px;border-top:2px solid var(--ink);padding:28px 0 44px;font-size:13.5px;color:var(--muted)}
+footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px}
+footer b{color:var(--ink)}
+footer p{margin-top:8px;max-width:56ch}
+footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:720px){ footer .cols{grid-template-columns:1fr} }
+
+/* motion: masked rise, ≤250ms, reduced-motion respected */
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.rise{animation:rise .25s ease both}
+.fadein{animation:fadein .25s ease both}
+.demo-swap{animation:fadein .25s ease both}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
+  html{scroll-behavior:auto}
+}
+.loading{padding:40px 0;text-align:center;color:var(--muted);font-family:var(--mono);font-size:13px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="./">Solve<em>Find</em></a>
+    <span class="tag">Verified-5 · No paid placements — ever</span>
+    <nav>
+      <button type="button" id="savedBtn" aria-pressed="false">★ Saved <span id="savedCount">(0)</span></button>
+      <a class="lbl" href="#methodology"><span>How we verify</span><span aria-hidden="true"> ↗</span></a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ HERO: ink-black band ============ -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow rise">Type your problem — get the verified 5</p>
+    <h1 class="rise">Don&rsquo;t pick from 100.<br>Get the <span class="g">5 verified answers.</span></h1>
+    <p class="sub rise">Other directories hand you <span class="strike">a hundred tools</span> and tell you to pick by votes. SolveFind checks every tool is <b>actually alive</b>, then gives you just five — ranked, with the steps to solve it.</p>
+
+    <div class="searchzone">
+      <form id="searchForm" role="search" autocomplete="off">
+        <div class="pill">
+          <input id="q" type="search" enterkeyhint="search" autofocus
+                 placeholder="Type your problem… e.g. Excel formula problem"
+                 aria-label="Type your problem">
+          <button type="button" class="clear" id="clearBtn" aria-label="Clear search" hidden>×</button>
+          <button type="submit" class="go">Find my 5 <span class="arr" aria-hidden="true">→</span></button>
+        </div>
+        <div class="suggest" id="suggestBox" hidden><ul id="suggestList" role="listbox"></ul></div>
+      </form>
+      <div class="searchmeta">
+        <button type="button" class="free-toggle" id="freeToggle" aria-pressed="false"><span class="dot"></span>Actually free only — no card</button>
+        <span class="hint">Press <kbd>/</kbd> to search · <span class="bn">বাংলায় লিখলেও চলবে</span> — Bangla works too</span>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+
+    <!-- trust strip: oversized mono numbers, each labelled with its source -->
+    <div class="trust" id="trustStrip" aria-label="Verification numbers">
+      <div class="stat"><b><span class="count" data-count="688">0</span></b><span>Verified alive</span><span class="src">Source: curl liveness check, 26 Dec 2026</span></div>
+      <div class="stat"><b><span class="count" data-count="79">0</span></b><span>Actually free</span><span class="src">Source: hand-checked free tier, no card</span></div>
+      <div class="stat"><b class="small">26 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 692 tools</span></div>
+      <div class="stat"><b><span class="count" data-count="0">0</span></b><span>Paid placements</span><span class="src">Source: SolveFind policy — ever</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LIVE DEMO / RESULTS: a real Verified-5, peeking above the fold ============ -->
+<main class="wrap">
+<section class="demo" id="demo" aria-live="polite">
+  <div class="demo-head">
+    <span class="live" id="demoBadge">Live demo</span>
+    <h2 id="demoTitle"><span class="q">&ldquo;Excel formula problem?&rdquo;</span> <span class="g">→ 5 verified answers.</span></h2>
+  </div>
+  <p class="crumb" id="crumb"></p>
+  <div id="resultsArea"><p class="loading">LOADING VERIFIED CATALOG…</p></div>
+</section>
+
+<!-- ============ 01 · NICHES ============ -->
+<section class="block" id="niches">
+  <div class="sec-head"><span class="num">01</span><h2>Twenty problems, already solved.</h2><p>Pick a problem — get its Verified 5 in one tap. Every niche below is a real search.</p></div>
+  <div class="bento" id="bento"></div>
+</section>
+
+<!-- ============ 02 · WHY THESE 5 ============ -->
+<section class="block" id="why">
+  <div class="sec-head"><span class="num">02</span><h2>Why these 5 — and only 5.</h2><p>Five is a decision. A hundred is a chore.</p></div>
+  <div class="whybox">
+    <h3>Relevance first. No featured slots. No bought votes.</h3>
+    <p>Every answer is ranked by how well the tool matches your problem — same category, same job, alive link, checked 26 Dec 2026. Other directories sell the top slots to whoever pays; their &ldquo;featured&rdquo; picks can be tools that don&rsquo;t even do your job. SolveFind has no featured slots to sell. Votes come only from real visitors, one per tool per browser, and they re-order the five — they never choose which five appear.</p>
+    <p class="nopay"><b>No paid placements — ever.</b> · 0 ads · 0 sponsored rows</p>
+  </div>
+</section>
+
+<!-- ============ 03 · METHODOLOGY ============ -->
+<section class="block" id="methodology">
+  <div class="sec-head"><span class="num">03</span><h2>How we verify. In the open.</h2><p>The method is the product. Here it is, all of it.</p></div>
+  <div class="method">
+    <article><h3>1 · Alive, by a real check</h3><p>Every catalog link is curled with browser-grade headers and followed to its final URL. A 200 at a real destination is alive. A redirect to a parked, for-sale or unrelated page is not alive — those tools were removed, not listed.</p><span class="mono">METHOD: CURL + BROWSER FETCH · 26 DEC 2026</span></article>
+    <article><h3>2 · Qualified, not keyword-matched</h3><p>A tool only appears if it genuinely matches: its category and job match your problem, or its name matches. A word in a description alone never qualifies a tool — that is how other lists fabricate answers.</p><span class="mono">RULE: CATEGORY / NAME / TAG ONLY</span></article>
+    <article><h3>3 · Pricing, stated honestly</h3><p>&ldquo;Actually free&rdquo; means a free tier with no card, checked by hand. Anything else is labelled Paid, or &ldquo;Pricing not verified&rdquo; — never dressed up as a free trial.</p><span class="mono">FREE = TRUE IN THE DATA, OR IT ISN&rsquo;T FREE</span></article>
+  </div>
+  <p class="logline" id="verifyLog">Verification log — last run 26 Dec 2026 · 692 tools checked · 688 verified alive · 4 kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · 79 actually free · 5 paid-only · 608 pricing not verified · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
+</section>
+
+<!-- ============ 04 · MOST VOTED (quiet — only when votes exist) ============ -->
+<section class="block" id="community">
+  <div class="sec-head"><span class="num">04</span><h2>Most voted by visitors.</h2><p>One vote per tool per browser. Votes re-order the five — they never pick them.</p></div>
+  <div class="board" id="board"></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <span class="mono">SOLVEFIND</span>
+      <p><b>Type your problem. Get the 5 verified tools that solve it.</b> Listings show name + public link only. No logos, no copied descriptions — every description is an original one-liner written for SolveFind.</p>
+      <p>Data: open AI-tools datasets (Hugging Face everyinfra/global-16k-ai-tools-directory-dataset, awesome-ai-tools CC0) + hand-verified flagship tools. solvefind.ai is our future home — the site currently runs on free hosting.</p>
+    </div>
+    <div>
+      <span class="mono">HONESTY</span>
+      <p>No paid placements — ever.<br>No invented votes, tools or scores.<br>Not affiliated with any listed tool.</p>
+    </div>
+    <div>
+      <span class="mono">SEARCH</span>
+      <p>English, Bangla script, and romanised Bangla — <span class="bn">এক্সেল সমস্যা</span>, excel somossha, it all works.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="scrim" id="modalScrim"></div>
+  <div class="sheet">
+    <button type="button" class="x" id="modalClose" aria-label="Close">×</button>
+    <div class="body" id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+"use strict";
+/* =====================================================================
+   SolveFind — "Verified-5 Live" rebuild (26 Dec 2026).
+   Search + qualify logic is ported verbatim from search.js (repo);
+   votes logic from votes.js. Catalog data is NOT in this file: it loads
+   window.SOLVEFIND_TOOLS if the build inlined it, otherwise it fetches
+   tools.json + votes.json (relative first, then the public repo raw URL).
+   ===================================================================== */
+const REPO_RAW = "https://raw.githubusercontent.com/sakin62511/solvefind/main/";
+const $ = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- search engine (port of search.js — same constants, same rules) ---------- */
+let TOOLS = [];
+const BANGLA_MAP = {'এক্সেল':'excel','স্প্রেডশিট':'spreadsheet','ফর্মুলা':'formula','ফরমুলা':'formula','ওয়েবসাইট':'website','সাইট':'website','ভিডিও':'video','এডিট':'edit','এডিটিং':'edit','ডিজাইন':'design','গ্রাফিক':'graphic','গবেষণা':'research','রিসার্চ':'research','সমস্যা':'problem','সাহায্য':'','ছবি':'image','লোগো':'logo','ক্যাপশন':'captions','পেপার':'paper','চার্ট':'chart','ড্যাশবোর্ড':'dashboard','সারাংশ':'summarize','তৈরি':'generate','বানাতে':'build','বানানো':'build','ঠিক':'fix','তথ্য':'data','অনুসন্ধান':'search','লেখা':'writing','কোড':'code','প্রম্পট':'prompt','সাবটাইটেল':'subtitles','থাম্বনেইল':'thumbnail','ব্যাখ্যা':'explain','পিডিএফ':'pdf','ব্যাকগ্রাউন্ড':'background','সরানো':'remove','সোশ্যাল':'social','পোস্ট':'post'};
+const STOPWORDS = new Set(['problem','problems','issue','issues','ai','tool','tools','best','help','please','my','the','a','an','for','to','with','how','i','need','want','can','you','me','any','good','top','free','somossha']);
+const CAT_KW = {excel:['excel','spreadsheet','sheets','formula','csv','workbook','pivot','data','chart','dashboard'],website:['website','web','webpage','wordpress','webflow','html','landing','site','seo'],video:['video','reels','shorts','captions','subtitle','clip','youtube','tiktok'],design:['design','logo','image','photo','graphic','brand','illustration','poster','thumbnail','background','presentation','slides','deck'],research:['research','paper','academic','citation','scholar','survey','literature','study','pdf','note','summar','search']};
+const SUB_KW = {'excel|formula':['formula','vlookup','sumif'],'excel|clean':['clean','csv','duplicat','messy','organise','organize'],'excel|dashboard':['dashboard','chart','visualization','report','forecast'],'excel|automate':['automat','workflow','repetitiv','sync'],'website|build':['build','builder','create','launch','no-code','no code'],'website|fix':['fix','debug','error','bug','broken','troubleshoot'],'website|seo':['seo','rank','keyword'],'website|design':['design','redesign','mockup','ui','ux'],'video|edit':['edit','cut','trim'],'video|captions':['caption','subtitle','transcript','transcribe','speech','audio'],'video|generate':['generat','text to video','avatar'],'video|repurpose':['repurpose','clip','viral','podcast'],'design|logo':['logo','brand'],'design|image':['image','illustration','art','generat'],'design|social':['social','instagram','post','thumbnail','poster','presentation','slides','deck','slide'],'design|photo':['photo','background','enhanc','upscale'],'research|papers':['paper','literature','citation','academic','scholar'],'research|summarize':['summar','explain','pdf','document'],'research|search':['search','answer','question','evidence'],'research|notes':['note','organis','organize','knowledge']};
+const GENERAL_TAGS = {'chatgpt':['prompt','chatbot','writing','code','chat','assistant','general'],'claude':['prompt','chatbot','writing','code','chat','assistant','general'],'gemini':['prompt','chatbot','writing','code','chat','assistant','general'],'perplexity':['prompt','search','answer','chat','general'],'you.com':['prompt','search','answer','chat','general'],'copilot':['prompt','code'],'notebooklm':['prompt','notes','pdf'],'canva':['presentation','slides','deck','slide']};
+const ROMAN_BANGLA_MAP = {'somossha':'problem','somossa':'problem','sommosha':'problem','amar':'my','amake':'me','amader':'our','tomar':'your','kaj':'work','korche':'','korchena':'','korte':'do','korbo':'do','chai':'want','chaai':'want','hobe':'','hocche':'','hoche':'','parchi':'can','parchina':'cannot','parina':'cannot','ekta':'a','kivabe':'how','kothay':'where','kobe':'when','banate':'build','banano':'build','banabo':'build','dite':'give','thik':'fix','shikhte':'learn','likhte':'write','jonno':'for','theke':'from','ache':'','somadhan':'solution','dorkar':'need','bhalo':'good','kharap':'bad','notun':'new','purono':'old'};
+function translateBangla(q){let out=q;for(const [bn,en] of Object.entries(BANGLA_MAP))out=out.split(bn).join(en?' '+en+' ':' ');const low=out.toLowerCase();out=low.replace(/\b[a-z]+\b/g,w=>(w in ROMAN_BANGLA_MAP?(ROMAN_BANGLA_MAP[w]?' '+ROMAN_BANGLA_MAP[w]+' ':' '):w));return out;}
+function tokenize(q){const t=translateBangla(q.toLowerCase()).replace(/[^a-z0-9\s]/g,' ');return t.split(/\s+/).filter(w=>w&&!STOPWORDS.has(w));}
+function matchToken(tok,kw){if(tok===kw)return true;if(kw.length>=3&&tok.startsWith(kw))return true;if(tok.length>=4&&kw.startsWith(tok))return true;return false;}
+function detectCategory(tokens){let best=null,bestScore=0;for(const [cat,kws] of Object.entries(CAT_KW)){let s=0;for(const tok of tokens)if(kws.some(k=>matchToken(tok,k)))s++;if(s>bestScore){bestScore=s;best=cat;}}return bestScore>0?best:null;}
+function detectSub(cat,tokens,raw){if(!cat)return null;const CAT_NAME_WORDS={excel:['excel'],website:['website','web','site'],video:['video'],design:['design'],research:['research']};const nameWords=new Set(CAT_NAME_WORDS[cat]||[]);const subTokens=tokens.filter(t=>!nameWords.has(t));let best=null,bestScore=0,bestKwLen=0;for(const [key,kws] of Object.entries(SUB_KW)){const [c,sub]=key.split('|');if(c!==cat)continue;let s=0,maxLen=0;for(const tok of subTokens){for(const k of kws){if(k.includes(' '))continue;if(tok===k){s+=2;if(k.length>maxLen)maxLen=k.length;}else if(matchToken(tok,k)){s+=1;if(k.length>maxLen)maxLen=k.length;}}}for(const k of kws)if(k.includes(' ')&&raw.includes(k)){s+=2;if(k.length>maxLen)maxLen=k.length;}if(s>bestScore||(s===bestScore&&s>0&&maxLen>bestKwLen)){bestScore=s;best=sub;bestKwLen=maxLen;}}return bestScore>0?best:null;}
+const SINGLE_KW=[...Object.values(CAT_KW).flat(),...Object.values(SUB_KW).flat()].filter(k=>!k.includes(' '));
+function isTopical(tok){return SINGLE_KW.some(k=>matchToken(tok,k))||Object.values(GENERAL_TAGS).flat().some(g=>g===tok);}
+function nameTagHelpers(t){const tags=GENERAL_TAGS[t.name.toLowerCase()]||[];const TLD_WORDS=new Set(['com','org','net','io','ai','co','me','tv','app','dev','xyz','online','site','info','blog','pro']);const nameWords=t.name.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w&&!TLD_WORDS.has(w));const nameHas=tok=>nameWords.some(w=>w===tok||(w.length>=3&&tok.length>=3&&(w.startsWith(tok)||tok.startsWith(w))));const tagHas=tok=>tags.some(g=>g===tok);return{nameHas,tagHas};}
+function isGenuine(t,tokens,cat,sub){if(cat&&sub&&t.category===cat&&t.sub===sub)return true;const{nameHas,tagHas}=nameTagHelpers(t);if(tokens.some(tagHas))return true;if(tokens.some(nameHas)){const topical=tokens.filter(isTopical);if(topical.length===0)return true;if(topical.some(tok=>nameHas(tok)||tagHas(tok)))return true;}return false;}
+const PROBLEM_WORDS=['problem','problems','issue','issues','broken','error','errors','fix','fixing','crash','slow','not working','wrong','help'];
+const DEFAULT_SUB_ON_PROBLEM={website:'fix',excel:'formula',video:'edit',design:'photo',research:'search'};
+const SUB_CHOICES={excel:[{sub:'formula',label:'Write a formula',example:'Excel formula problem'},{sub:'clean',label:'Clean messy data',example:'Clean messy data'},{sub:'dashboard',label:'Charts & dashboards',example:'Excel dashboard chart'},{sub:'automate',label:'Automate repetitive work',example:'automate repetitive Excel work'}],website:[{sub:'build',label:'Build a website',example:'build a website'},{sub:'fix',label:'Fix my website',example:'fix my broken website'},{sub:'seo',label:'SEO & ranking',example:'website SEO ranking'},{sub:'design',label:'Design / redesign',example:'redesign my website'}],video:[{sub:'edit',label:'Edit a video',example:'edit a video'},{sub:'captions',label:'Captions & subtitles',example:'add captions to video'},{sub:'generate',label:'Generate a video',example:'generate video from text'},{sub:'repurpose',label:'Repurpose into clips',example:'repurpose video into clips'}],design:[{sub:'logo',label:'Make a logo',example:'make a logo'},{sub:'image',label:'Generate an image',example:'generate an image'},{sub:'social',label:'Social media design',example:'design social media post'},{sub:'photo',label:'Edit a photo',example:'remove background from photo'}],research:[{sub:'papers',label:'Find research papers',example:'find research papers'},{sub:'summarize',label:'Summarise a document',example:'summarize a pdf'},{sub:'search',label:'Search with sources',example:'search for answers'},{sub:'notes',label:'Organise my notes',example:'organize my notes'}]};
+function search(query,opts){opts=opts||{};const tokens=tokenize(query);const freeOnly=!!opts.freeOnly;const cat=detectCategory(tokens);let sub=detectSub(cat,tokens,query.toLowerCase());if(cat&&!sub){const raw=translateBangla(query.toLowerCase());if(PROBLEM_WORDS.some(w=>raw.includes(w)))sub=DEFAULT_SUB_ON_PROBLEM[cat]||null;}const wantsFree=query.toLowerCase().includes('free');const pool=TOOLS.filter(t=>t.verified!==false&&(!freeOnly||t.free===true));const scored=pool.map((t,idx)=>{let s=0;if(cat&&t.category===cat)s+=10;if(sub&&t.sub===sub)s+=8;const hay=(t.desc+' '+t.best).toLowerCase();const tags=GENERAL_TAGS[t.name.toLowerCase()]||[];for(const tok of tokens){if(t.name.toLowerCase().includes(tok))s+=2;if(hay.includes(tok))s+=1;if(tags.some(g=>g===tok||g.includes(tok)||tok.includes(g)))s+=2;}const base=s;if(base>0&&t.source==='flagship')s+=5;if(wantsFree&&t.free===true)s+=1;return{t,s,idx};});scored.sort((a,b)=>b.s-a.s||((b.t.source==='flagship')-(a.t.source==='flagship'))||(a.idx-b.idx));const genuine=scored.filter(x=>isGenuine(x.t,tokens,cat,sub));let top=genuine.slice(0,5);let filled=[];if(top.length<5&&cat){const inTop=new Set(top.map(x=>x.t.url));filled=scored.filter(x=>x.t.category===cat&&!inTop.has(x.t.url)).slice(0,5-top.length);top=top.concat(filled);}let results=top.map(x=>({name:x.t.name,url:x.t.url,category:x.t.category,sub:x.t.sub,free:x.t.free,score:x.s,desc:x.t.desc,best:x.t.best,limits:x.t.limits,steps:x.t.steps||[],checked:x.t.checked,http:x.t.http,verified:x.t.verified!==false}));const voteStore=opts.voteStore||null;if(voteStore){results.forEach(r=>{r.votes=voteStore.count(r.url);});const voted=results.filter(r=>r.votes>0);if(voted.length){const pick=voted.reduce((a,b)=>(b.votes>a.votes?b:a),voted[0]);pick.communityPick=true;}if(opts.sort==='most-voted'){results=results.map((r,i)=>({r,i})).sort((a,b)=>b.r.votes-a.r.votes||a.i-b.i).map(x=>x.r);}}return{query,tokens,category:cat,sub,ambiguous:false,count:results.length,total:5,genuineCount:top.length-filled.length,filledCount:filled.length,results};}
+/* Shareable answer link: the answer IS the distributable asset. */
+function answerLink(query,base){const b=String(base==null?location.href:base).replace(/[?#].*$/,"").replace(/\/$/,"");return b+"?q="+encodeURIComponent(query);}
+
+/* ---------- votes (port of votes.js) ---------- */
+const STORAGE_KEY='solvefind-votes-v1';
+function baseFromVotesJson(tools,votesJson){const base={};const arr=(votesJson&&votesJson.tools)||[];arr.forEach((n,i)=>{if(tools[i]&&n)base[tools[i].url]=n;});return base;}
+function defaultStorage(){if(typeof localStorage!=='undefined'){return{get(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');}catch(e){return[];}},set(urls){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(urls));}catch(e){}};}let mem=[];return{get:()=>mem.slice(),set:urls=>{mem=urls.slice();}};}
+function createVoteStore(baseByUrl,storage){const base=baseByUrl||{};const store=storage||defaultStorage();let voted=new Set(store.get().filter(u=>typeof u==='string'));function save(){store.set([...voted]);}return{count(url){return(base[url]||0)+(voted.has(url)?1:0);},hasVoted(url){return voted.has(url);},toggle(url){if(voted.has(url))voted.delete(url);else voted.add(url);save();return this.count(url);},votedUrls(){return[...voted];},totalVotes(){return Object.values(base).reduce((a,b)=>a+b,0)+voted.size;}};}
+function communityPick(results,voteStore){let pick=null,best=0;for(const r of results){const v=voteStore.count(r.url);if(v>best){best=v;pick=r;}}return pick;}
+function sortMostVoted(results,voteStore){return results.map((r,i)=>({r,i})).sort((a,b)=>voteStore.count(b.r.url)-voteStore.count(a.r.url)||a.i-b.i).map(x=>x.r);}
+function leaderboard(tools,voteStore,n){n=n||10;return tools.map(t=>({name:t.name,url:t.url,category:t.category,votes:voteStore.count(t.url)})).filter(x=>x.votes>0).sort((a,b)=>b.votes-a.votes||a.name.localeCompare(b.name)).slice(0,n);}
+</script>
+<script>
+"use strict";
+/* ---------- app state ---------- */
+const SAVE_KEY='solvefind-saves-v1';
+let voteStore=createVoteStore({});
+let saved=new Set();
+try{saved=new Set(JSON.parse(localStorage.getItem(SAVE_KEY)||'[]'));}catch(e){saved=new Set();}
+function persistSaves(){try{localStorage.setItem(SAVE_KEY,JSON.stringify([...saved]));}catch(e){}}
+let state={query:'',result:null,sort:'best',price:'all',freeOnly:false,savedView:false,demo:true};
+const CATS={excel:{name:'Excel & spreadsheets',blurb:'Formulas, cleaning, charts, automation.',n:38},website:{name:'Website development',blurb:'Build, fix, rank and redesign.',n:145},video:{name:'Video editing',blurb:'Edit, captions, generate, repurpose.',n:233},design:{name:'Graphic design',blurb:'Logos, images, social, photos.',n:190},research:{name:'Research',blurb:'Papers, summaries, search, notes.',n:86}};
+const EXAMPLES=['Excel formula problem','এক্সেল ফর্মুলা সমস্যা','website problem','amar excel formula kaj korche na','make a logo','ভিডিও এডিট','summarize a pdf','remove background from photo'];
+const NICHE_TILES=[
+ {cat:'excel',wide:true,q:'Excel formula problem',t:'Excel formulas',d:'Write the formula — VLOOKUP, IF, XLOOKUP — without guessing the syntax.'},
+ {cat:'website',q:'build a website',t:'Build a website',d:'A site up today, no code needed.'},
+ {cat:'video',q:'edit a video',t:'Edit a video',d:'Cut, trim and polish in minutes.'},
+ {cat:'design',q:'make a logo',t:'Make a logo',d:'A mark that looks like a brand.'},
+ {cat:'research',q:'find research papers',t:'Find research papers',d:'Real papers, with sources attached.'},
+ {cat:'excel',q:'Clean messy data',t:'Clean messy data',d:'Duplicates, mess, fixed.'},
+ {cat:'website',q:'website SEO ranking',t:'SEO & ranking',d:'Get found instead of buried.'},
+ {cat:'video',q:'add captions to video',t:'Captions & subtitles',d:'Every word on screen.'},
+ {cat:'design',q:'remove background from photo',t:'Edit a photo',d:'Background gone in one click.'},
+ {cat:'research',q:'summarize a pdf',t:'Summarise a document',d:'The whole PDF, in a page.'},
+ {cat:'excel',q:'Excel dashboard chart',t:'Charts & dashboards',d:'Numbers you can actually read.'},
+ {cat:'website',q:'fix my broken website',t:'Fix my website',d:'Broken page, working fix.'},
+ {cat:'video',q:'generate video from text',t:'Generate a video',d:'Type it. Watch it.'},
+ {cat:'design',q:'design social media post',t:'Social media design',d:'Posts that stop the scroll.'},
+ {cat:'research',q:'organize my notes',t:'Organise my notes',d:'Notes that find themselves.'},
+ {cat:'excel',q:'automate repetitive Excel work',t:'Automate Excel work',d:'The boring part, done by AI.'},
+ {cat:'website',q:'redesign my website',t:'Redesign my website',d:'Same site, new first impression.'},
+ {cat:'video',q:'repurpose video into clips',t:'Repurpose into clips',d:'One video, a week of clips.'},
+ {cat:'design',q:'generate an image',t:'Generate an image',d:'The picture in your head, made.'},
+ {cat:'research',q:'search for answers',t:'Search with sources',d:'Answers you can check.'}
+];
+const qInput=$('#q'),resultsArea=$('#resultsArea'),demoBadge=$('#demoBadge'),demoTitle=$('#demoTitle'),crumbEl=$('#crumb');
+
+/* ---------- data load ---------- */
+async function fetchJson(urls){for(const u of urls){try{const r=await fetch(u);if(r.ok)return await r.json();}catch(e){}}return null;}
+async function loadData(){
+  if(window.SOLVEFIND_TOOLS&&Array.isArray(window.SOLVEFIND_TOOLS)){TOOLS=window.SOLVEFIND_TOOLS;}
+  else{TOOLS=await fetchJson(['tools.json',REPO_RAW+'tools.json'])||[];}
+  let votes=null;
+  if(window.SOLVEFIND_VOTES)votes=window.SOLVEFIND_VOTES;
+  else votes=await fetchJson(['votes.json',REPO_RAW+'votes.json']);
+  voteStore=createVoteStore(baseFromVotesJson(TOOLS,votes));
+  if(!TOOLS.length){resultsArea.innerHTML='<div class="empty"><h3>Catalog could not load</h3><p>The verified tool list failed to load. Check your connection and reload — no results are shown rather than invented ones.</p><p style="margin-top:14px"><button type="button" class="copybtn" onclick="location.reload()">↻ Reload</button></p></div>';return false;}
+  return true;
+}
+
+/* ---------- rendering ---------- */
+function badgeFor(t){
+  if(t.free===true)return '<span class="badge free">Free — actually free, no card</span>';
+  if(t.free===false)return '<span class="badge paid">Paid</span>';
+  return '<span class="badge unverified">Pricing not verified</span>';
+}
+function rowHtml(t,i){
+  const voted=voteStore.hasVoted(t.url),vc=voteStore.count(t.url),isSaved=saved.has(t.url);
+  const steps=(t.steps||[]).map(s=>'<li>'+esc(s)+'</li>').join('');
+  return '<li class="row'+(i===0?' first':'')+'">'
+    +(i===0?'<div class="rank"><span class="toplabel">01 · Best match</span><b>01</b></div>':'<div class="rank"><b>0'+(i+1)+'</b></div>')
+    +'<div><h3><button type="button" data-detail="'+esc(t.url)+'">'+esc(t.name)+'</button></h3>'
+    +(t.communityPick?'<div style="margin-top:6px"><span class="badge pick">★ Community pick</span></div>':'')
+    +'<p class="why">'+esc(t.desc||'')+'</p>'
+    +'<p class="why" style="color:var(--muted);font-size:14px">Best for: '+esc(t.best||'')+'</p>'
+    +'<div class="meta">'+badgeFor(t)
+    +'<span class="badge alive">✓ Verified alive — checked '+esc(t.checked||'26 Dec 2026')+'</span>'
+    +'<span class="mono" style="font-size:11.5px;color:var(--muted)">'+esc(t.category)+' → '+esc(t.sub)+'</span></div>'
+    +(t.limits?'<p class="limits">Watch out: '+esc(t.limits)+'</p>':'')
+    +(steps?'<details class="steps"><summary>How to solve it <span class="arr">›</span></summary><ol>'+steps+'</ol></details>':'')
+    +'</div>'
+    +'<div class="actions">'
+    +'<a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a>'
+    +'<button type="button" class="vote" data-vote="'+esc(t.url)+'" aria-pressed="'+voted+'" aria-label="Vote for '+esc(t.name)+'">▲ <span>'+vc+'</span> <small>'+(vc===0?'be the first':(vc===1?'vote':'votes'))+'</small></button>'
+    +'<button type="button" class="savebtn" data-save="'+esc(t.url)+'">'+(isSaved?'★ Saved':'☆ Save')+'</button>'
+    +'</div></li>';
+}
+function honestyLine(r){
+  if(r.count===0)return '';
+  if(state.price!=='all'){
+    const label={free:'Actually free',paid:'Paid',unverified:'Pricing not verified'}[state.price];
+    return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.</p>';
+  }
+  if(r.filledCount>0)return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</p>';
+  return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</p>';
+}
+function renderResults(r,mode){
+  const area=resultsArea;
+  if(!r||r.count===0){
+    area.innerHTML='<div class="empty"><h3>No verified match for that yet</h3><p>Nothing in the verified catalog genuinely solves that problem — so we show nothing rather than invent an answer. Try one of the five problem areas below.</p></div>'
+      +'<div class="catgrid">'+Object.entries(CATS).map(([k,c])=>'<button type="button" class="catcard" data-cat="'+k+'"><b>'+esc(c.name)+'</b><span>'+esc(c.blurb)+'</span><span class="n">'+c.n+' TOOLS · VERIFIED</span></button>').join('')+'</div>';
+    return;
+  }
+  const chips=[['all','All'],['free','Actually free'],['paid','Paid'],['unverified','Pricing not verified']].map(([k,l])=>'<button type="button" data-price="'+k+'" aria-pressed="'+(state.price===k)+'">'+l+'</button>').join('');
+  area.innerHTML='<div class="results-bar"><span class="count"><b>'+r.count+' of 5</b> verified tools for &ldquo;'+esc(state.query)+'&rdquo;</span>'
+    +'<span class="sortseg" role="group" aria-label="Sort results"><button type="button" data-sort="best" aria-pressed="'+(state.sort==='best')+'">Best match</button><button type="button" data-sort="most-voted" aria-pressed="'+(state.sort==='most-voted')+'">Most voted</button></span>'
+    +'<button type="button" class="copybtn" id="copyAnswer">⧉ Copy answer link</button></div>'
+    +'<div class="pricechips">'+chips+'</div>'
+    +honestyLine(r)
+    +'<ol class="rows demo-swap">'+r.results.map(rowHtml).join('')+'</ol>'
+    +'<div class="whybox"><h3>Why these 5?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match')+'. '+(r.filledCount>0?(r.filledCount+' slot'+(r.filledCount===1?' is':'s are')+' a related tool from the same category, marked above — the catalog has fewer than 5 exact matches for this problem.'):'All five are exact matches.')+' Every link was checked alive on 26 Dec 2026. No tool paid to be here — there is no paid slot to buy.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>';
+  const cb=$('#copyAnswer');
+  if(cb)cb.addEventListener('click',()=>copyAnswerLink(cb));
+}
+function renderBoard(){
+  const lb=leaderboard(TOOLS,voteStore,10);
+  const el=$('#board');
+  if(!lb.length){el.innerHTML='<p class="quiet">No community votes yet — vote ▲ on any result above and the leaderboard starts here. Votes are honest: they start at zero and only real visitors add to them.</p>';return;}
+  el.innerHTML='<ol>'+lb.map((x,i)=>'<li><span><b>'+(i+1)+'.</b> '+esc(x.name)+' <span class="mono" style="font-size:11.5px;color:var(--muted)">'+esc(x.category).toUpperCase()+'</span></span><b>'+x.votes+' vote'+(x.votes===1?'':'s')+'</b></li>').join('')+'</ol>';
+}
+function renderSaved(){
+  const items=TOOLS.filter(t=>saved.has(t.url));
+  resultsArea.innerHTML='<div class="results-bar"><span class="count"><b>'+items.length+'</b> saved tool'+(items.length===1?'':'s')+'</span><button type="button" class="copybtn" id="backBtn">← Back to results</button></div>'
+    +(items.length?'<ol class="rows">'+items.map((t,i)=>rowHtml(Object.assign({},t,{votes:voteStore.count(t.url)}),i)).join('')+'</ol>'
+    :'<div class="empty"><h3>Nothing saved yet</h3><p>Tap ☆ Save on any tool in a Verified-5 and it waits here for you.</p></div>');
+  const b=$('#backBtn');if(b)b.addEventListener('click',()=>{state.savedView=false;$('#savedBtn').setAttribute('aria-pressed','false');runSearch(state.query||'Excel formula problem',{demo:state.demo});});
+}
+function updateSavedCount(){$('#savedCount').textContent='('+saved.size+')';}
+
+/* ---------- search flow ---------- */
+function currentOpts(){return{voteStore,sort:state.sort,freeOnly:state.freeOnly||state.price==='free'};}
+function applyPriceFilter(r){
+  if(state.price==='all')return r;
+  const keep=r.results.filter(t=>state.price==='free'?t.free===true:state.price==='paid'?t.free===false:t.free!==true&&t.free!==false);
+  return Object.assign({},r,{results:keep,count:keep.length});
+}
+function runSearch(query,opts){
+  opts=opts||{};
+  state.query=query;state.demo=!!opts.demo;
+  const r=search(query,currentOpts());
+  const shown=applyPriceFilter(r);
+  demoBadge.textContent=state.demo?'Live demo':'Your answer';
+  demoTitle.innerHTML='<span class="q">&ldquo;'+esc(query)+'&rdquo;</span> <span class="g">→ 5 verified answers.</span>';
+  crumbEl.innerHTML=r.category?('DETECTED INTENT — <b>'+esc(r.category.toUpperCase())+'</b>'+(r.sub?' → <b>'+esc(r.sub.toUpperCase())+'</b>':'')):'';
+  renderResults(shown,state.demo?'demo':'search');
+  try{history.replaceState(null,'',answerLink(query,location.href));}catch(e){}
+  renderBoard();
+}
+async function copyAnswerLink(btn){
+  const link=answerLink(state.query,location.href);
+  let ok=false;
+  try{await navigator.clipboard.writeText(link);ok=true;}
+  catch(e){try{const ta=document.createElement('textarea');ta.value=link;document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove();}catch(e2){}}
+  if(btn){btn.textContent=ok?'✓ Copied — share it anywhere':'Copy failed — long-press the address bar';btn.classList.add('copied');setTimeout(()=>{btn.textContent='⧉ Copy answer link';btn.classList.remove('copied');},2200);}
+}
+
+/* ---------- events ---------- */
+document.addEventListener('click',e=>{
+  const v=e.target.closest('[data-vote]');
+  if(v){const url=v.getAttribute('data-vote');voteStore.toggle(url);runSearch(state.query||'Excel formula problem',{demo:state.demo});return;}
+  const s=e.target.closest('[data-save]');
+  if(s){const url=s.getAttribute('data-save');if(saved.has(url))saved.delete(url);else saved.add(url);persistSaves();updateSavedCount();if(state.savedView)renderSaved();else runSearch(state.query||'Excel formula problem',{demo:state.demo});return;}
+  const d=e.target.closest('[data-detail]');
+  if(d){openModal(d.getAttribute('data-detail'));return;}
+  const c=e.target.closest('[data-cat]');
+  if(c){const k=c.getAttribute('data-cat');qInput.value=CATS[k].name.split(' ')[0]+' problem';runSearch(CATS[k].name.split(' ')[0]+' problem',{});$('#demo').scrollIntoView({behavior:reduceMotion?'auto':'smooth'});return;}
+  const sg=e.target.closest('[data-suggest]');
+  if(sg){qInput.value=sg.getAttribute('data-suggest');hideSuggest();runSearch(qInput.value,{});return;}
+  const tile=e.target.closest('[data-niche]');
+  if(tile){qInput.value=tile.getAttribute('data-niche');runSearch(qInput.value,{});$('#demo').scrollIntoView({behavior:reduceMotion?'auto':'smooth'});return;}
+  const sort=e.target.closest('[data-sort]');
+  if(sort){state.sort=sort.getAttribute('data-sort');runSearch(state.query||'Excel formula problem',{demo:state.demo});return;}
+  const pr=e.target.closest('[data-price]');
+  if(pr){state.price=pr.getAttribute('data-price');runSearch(state.query||'Excel formula problem',{demo:state.demo});return;}
+});
+$('#searchForm').addEventListener('submit',e=>{e.preventDefault();stopTyping();const v=qInput.value.trim();if(!v)return;hideSuggest();runSearch(v,{});});
+qInput.addEventListener('input',()=>{
+  stopTyping();
+  $('#clearBtn').hidden=!qInput.value;
+  qInput.classList.toggle('bn-mode',/[\u0980-\u09FF]/.test(qInput.value));
+  showSuggest(qInput.value.trim());
+});
+$('#clearBtn').addEventListener('click',()=>{qInput.value='';$('#clearBtn').hidden=true;qInput.focus();runSearch('Excel formula problem',{demo:true});});
+qInput.addEventListener('focus',()=>{stopTyping();});
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&document.activeElement!==qInput){e.preventDefault();qInput.focus();}
+  if(e.key==='Escape'){hideSuggest();if(document.activeElement===qInput)qInput.blur();}
+});
+$('#freeToggle').addEventListener('click',()=>{
+  state.freeOnly=!state.freeOnly;
+  $('#freeToggle').setAttribute('aria-pressed',String(state.freeOnly));
+  runSearch(state.query||'Excel formula problem',{demo:state.demo});
+});
+$('#savedBtn').addEventListener('click',()=>{
+  state.savedView=!state.savedView;
+  $('#savedBtn').setAttribute('aria-pressed',String(state.savedView));
+  if(state.savedView){renderSaved();$('#demo').scrollIntoView({behavior:reduceMotion?'auto':'smooth'});}
+  else runSearch(state.query||'Excel formula problem',{demo:state.demo});
+});
+function showSuggest(val){
+  const box=$('#suggestBox'),list=$('#suggestList');
+  if(!val||val.length<2){hideSuggest();return;}
+  const pool=[...EXAMPLES,...NICHE_TILES.map(t=>t.q)];
+  const hits=pool.filter((x,i)=>pool.indexOf(x)===i).filter(x=>x.toLowerCase().includes(val.toLowerCase())&&x.toLowerCase()!==val.toLowerCase()).slice(0,6);
+  if(!hits.length){hideSuggest();return;}
+  list.innerHTML=hits.map(h=>'<li><button type="button" data-suggest="'+esc(h)+'"><span class="sg-cat">Problem</span>'+esc(h)+'</button></li>').join('');
+  box.hidden=false;
+}
+function hideSuggest(){$('#suggestBox').hidden=true;}
+
+/* ---------- modal ---------- */
+function openModal(url){
+  const t=TOOLS.find(x=>x.url===url);if(!t)return;
+  const steps=(t.steps||[]).map(s=>'<li>'+esc(s)+'</li>').join('');
+  $('#modalBody').innerHTML='<p class="eyebrow" style="color:var(--green)">'+esc(t.category)+' → '+esc(t.sub)+' · Verified alive</p>'
+    +'<h2 id="modalTitle">'+esc(t.name)+'</h2>'
+    +'<div class="meta" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">'+badgeFor(t)+'<span class="badge alive">✓ Verified alive — checked '+esc(t.checked||'26 Dec 2026')+'</span></div>'
+    +'<p>'+esc(t.desc||'')+'</p>'
+    +'<p><b>Best for:</b> '+esc(t.best||'')+'</p>'
+    +(t.limits?'<p><b>Watch out:</b> '+esc(t.limits)+'</p>':'')
+    +(steps?'<h4>How to solve it</h4><ol>'+steps+'</ol>':'')
+    +'<h4>Verification</h4><p>Last checked '+esc(t.checked||'26 Dec 2026')+' · HTTP '+(t.http||'200')+' · method: automated link check. This proves the link is alive; it does not claim the tool&rsquo;s features were tested.</p>'
+    +'<p style="margin-top:18px"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a></p>';
+  $('#modal').classList.add('open');
+}
+$('#modalClose').addEventListener('click',()=>$('#modal').classList.remove('open'));
+$('#modalScrim').addEventListener('click',()=>$('#modal').classList.remove('open'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('#modal').classList.remove('open');});
+
+/* ---------- chips + bento ---------- */
+$('#chips').innerHTML=EXAMPLES.slice(0,5).map(x=>'<button type="button" data-niche="'+esc(x)+'">'+esc(x)+'</button>').join('');
+$('#bento').innerHTML=NICHE_TILES.map(t=>'<button type="button" class="tile'+(t.wide?' wide':'')+'" data-niche="'+esc(t.q)+'"><span class="cat">'+esc(t.cat)+' · Verified-5</span><b>'+esc(t.t)+'</b><span>'+esc(t.d)+'</span></button>').join('');
+
+/* ---------- count-up trust strip ---------- */
+function countUp(){
+  $$('.count').forEach(el=>{
+    const target=parseInt(el.getAttribute('data-count'),10);
+    if(Number.isNaN(target))return;
+    if(reduceMotion){el.textContent=target;return;}
+    const start=performance.now(),dur=900;
+    (function tick(now){const p=Math.min(1,(now-start)/dur);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);})(start);
+  });
+}
+
+/* ---------- live-typed demo ---------- */
+let typingTimer=null,typingOn=false;
+function stopTyping(){typingOn=false;if(typingTimer){clearTimeout(typingTimer);typingTimer=null;}}
+function typeDemo(){
+  if(reduceMotion||!TOOLS.length)return;
+  typingOn=true;let ex=0;
+  const runExample=()=>{
+    if(!typingOn)return;
+    const text=EXAMPLES[ex%EXAMPLES.length];let i=0;qInput.value='';
+    const typeChar=()=>{
+      if(!typingOn)return;
+      if(i<=text.length){qInput.value=text.slice(0,i);qInput.classList.toggle('bn-mode',/[\u0980-\u09FF]/.test(qInput.value));i++;typingTimer=setTimeout(typeChar,45);}
+      else{typingTimer=setTimeout(()=>{if(!typingOn)return;runSearch(text,{demo:true});ex++;typingTimer=setTimeout(runExample,2800);},700);}
+    };
+    typeChar();
+  };
+  runExample();
+}
+
+/* ---------- boot ---------- */
+(async function(){
+  updateSavedCount();
+  const ok=await loadData();
+  countUp();
+  renderBoard();
+  if(!ok)return;
+  const params=new URLSearchParams(location.search);
+  const deep=params.get('q');
+  if(deep){qInput.value=deep;runSearch(deep,{});}
+  else{runSearch('Excel formula problem',{demo:true});typeDemo();}
+})();
+</script>
+</body>
+</html>

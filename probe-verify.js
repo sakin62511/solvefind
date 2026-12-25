@@ -4,6 +4,7 @@
 // fabricated Verified-5 cases). Niche problems = the 20 problems on the
 // site (4 sub-intents x 5 categories) — each must return exactly 5.
 const { search } = require('./search.js');
+const { answerLink } = require('./search.js');
 
 let pass = 0, fail = 0;
 function check(id, query, want) {
@@ -247,6 +248,25 @@ function checkData(id, ok, detail) {
   } else {
     checkData('SF11a', false, 'verify-results.json missing (verify run has not finished)');
   }
+}
+
+// --- "Verified-5 Live" rebuild (26 Dec 2026): hero demo + share loop ---
+// The hero demo is the REAL Excel-formula Verified-5, not a mock: its #1
+// must be GPTExcel (also the consensus pick on TAAFT's Excel task page).
+check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] === 'GPTExcel');
+// The answer link must round-trip: build it, parse ?q= back out, and the
+// same query must return the identical Verified-5.
+{
+  const link = answerLink('Excel formula problem', 'https://solvefind.example/');
+  const back = decodeURIComponent(new URL(link).searchParams.get('q'));
+  const same = search(back).results.map(x => x.name).join('|') === search('Excel formula problem').results.map(x => x.name).join('|');
+  checkData('LINK1', link === 'https://solvefind.example/?q=Excel%20formula%20problem' && back === 'Excel formula problem' && same,
+    `answer link round-trip: ${link} -> q=${JSON.stringify(back)}, identical Verified-5=${same}`);
+  const bnLink = answerLink('এক্সেল সমস্যা', 'https://solvefind.example/');
+  const bnBack = decodeURIComponent(new URL(bnLink).searchParams.get('q'));
+  const bnSame = search(bnBack).results.map(x => x.name).join('|') === search('এক্সেল সমস্যা').results.map(x => x.name).join('|');
+  checkData('LINK2', bnBack === 'এক্সেল সমস্যা' && bnSame,
+    `Bangla answer link round-trip: ${bnLink} -> identical Verified-5=${bnSame}`);
 }
 
 console.log(`\n${pass} passed, ${fail} failed`);

@@ -170,9 +170,13 @@ still mediocre or worse), tarikultanvir.com GEO guide.
   blocklist, tiered qualification) + public verification-log summary (last run date,
   counts). "Why these 5?" explainer box above results (detected intent + genuine/fill
   counts, already in the data).
-- Pricing badges (monochrome, never implying featured/sponsored): solid green "Free"
-  pill only when free===true ("Actually free — no card"); neutral outline "Paid";
-  amber dashed "Pricing not verified" pill. No "Free trial" language. Filters above
+- Pricing badges (monochrome, never implying featured/sponsored): solid INK "Free"
+  pill only when free===true ("Actually free — no card") — green is reserved for the
+  alive indicator ONLY, so the Free badge is ink, not green (this resolves a
+  contradiction in the first draft, which said both "green only for alive" and
+  "solid green Free pill"; the app audit 26 Dec caught the green Free pill and it
+  was fixed to ink on both surfaces); neutral outline "Paid"; amber dashed
+  "Pricing not verified" pill. No "Free trial" language. Filters above
   results: All / Actually free / Paid / Pricing not verified. Do NOT invent Freemium,
   no-sign-up, open-source or app-type filters — the data has no such fields.
 - Votes: show "0 votes — be the first" rather than hiding empty votes; note in the UI
