@@ -18,8 +18,8 @@ const BANGLA_MAP = {
 };
 const STOPWORDS = new Set(['problem','problems','issue','issues','ai','tool','tools','best','help','please','my','the','a','an','for','to','with','how','i','need','want','can','you','me','any','good','top','free','somossha']);
 const CAT_KW = {
-  excel: ['excel','spreadsheet','sheets','formula','csv','workbook','pivot'],
-  website: ['website','web','webpage','wordpress','webflow','html','landing','site'],
+  excel: ['excel','spreadsheet','sheets','formula','csv','workbook','pivot','data','chart','dashboard'],
+  website: ['website','web','webpage','wordpress','webflow','html','landing','site','seo'],
   video: ['video','reels','shorts','captions','subtitle','clip','youtube','tiktok'],
   design: ['design','logo','image','photo','graphic','brand','illustration','poster','thumbnail','background','presentation','slides','deck'],
   research: ['research','paper','academic','citation','scholar','survey','literature','study','pdf','note','summar','search']

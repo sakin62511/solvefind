@@ -85,6 +85,20 @@ const NICHE = [
 ];
 for (const [id, q, cat, sub] of NICHE) check(id, q, nSub(5, cat, sub));
 
+// --- Site niche-label wordings (found by the Space rebuild audit) ---
+// 'Clean messy data' and 'SEO & ranking' returned 0; 'Charts & dashboards'
+// returned only 1 (ExcelDashboard AI via name match). The labels use words
+// that were sub-keywords only, never category keywords.
+// (Qualification is category-wide by design, so the 3 genuine sub tools
+// lead and the category's next-best tools fill the remaining slots —
+// exactly the site's fill behaviour. The audit failure was 0 results;
+// the fix is that the genuine tools are now returned first.)
+check('LBL1', 'Clean messy data', (r) => r.count === 5 && r.category === 'excel' && r.sub === 'clean' && ['SheetAI', 'Arcwise AI', 'AskCSV'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
+check('LBL2', 'SEO & ranking', (r) => r.count === 5 && r.category === 'website' && r.sub === 'seo' && ['CrakSEO Search Console MCP', 'PageGenie', 'LogNorm'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
+check('LBL3', 'Charts & dashboards', (r) => r.count === 5 && r.category === 'excel' && r.sub === 'dashboard' && r.results.every(x => x.category === 'excel' && x.sub === 'dashboard'));
+// Guard: the 'data' mapping must not hijack non-Excel clean queries.
+check('GRD1', 'clean up video', (r) => r.count === 5 && r.category === 'video');
+
 // --- Nonsense / robustness ---
 check('X01', 'asdfghjkl', empty);
 check('X02', '   ', empty);
