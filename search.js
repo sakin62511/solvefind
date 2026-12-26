@@ -364,7 +364,11 @@ function search(query, opts = {}) {
     top = deduped;
   }
   const genuineCount = top.filter(x => genuineUrls.has(x.t.url)).length;
-  let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false }));
+  // P1-6: per-result genuine flag so the comparison view can mark filled
+  // ("related") slots without guessing from position — under Most-voted
+  // sort the fill rows move. Additive only: no change to results, count,
+  // genuineCount, filledCount, or ranking. (Live port mirrors this.)
+  let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: genuineUrls.has(x.t.url) }));
   // SF-13: community votes (optional voteStore from votes.js). Votes never
   // change WHICH 5 tools are shown — 'most-voted' only re-ranks the same 5,
   // and the Community pick badge goes to the top-voted result when any

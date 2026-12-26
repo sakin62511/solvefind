@@ -452,5 +452,42 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
      until HubSpot's pricing page is readable).
 */
 
+// --- P1-6 comparison view: per-result genuine flag (additive only) ---
+// Every result carries genuine:true/false; the count of genuine:true
+// equals genuineCount, the rest are the filledCount "related" slots, and
+// the flag changes no ranking, count, or genuine/filled counts.
+{
+  const r1 = search('Clean messy data');
+  checkData('P16a', r1.count === 5 && r1.genuineCount === 3 && r1.filledCount === 2 &&
+    r1.results.filter(x => x.genuine === true).length === 3 &&
+    r1.results.filter(x => x.genuine === false).length === 2 &&
+    r1.results.slice(0, 3).every(x => x.genuine === true) &&
+    r1.results.slice(3).every(x => x.genuine === false),
+    `'Clean messy data': genuine flags 3 true / 2 false, genuine first — ${r1.results.map(x => x.name + ':' + (x.genuine ? 'exact' : 'related')).join(', ')}`);
+  const r2 = search('make a logo');
+  checkData('P16b', r2.count === 5 && r2.genuineCount === 5 && r2.filledCount === 0 &&
+    r2.results.every(x => x.genuine === true),
+    `'make a logo': all 5 genuine — ${r2.results.map(x => x.name).join(', ')}`);
+  const r3 = search('automate repetitive Excel work');
+  checkData('P16c', r3.count === 5 && r3.genuineCount === 4 && r3.filledCount === 1 &&
+    r3.results.filter(x => x.genuine === true).length === 4 &&
+    r3.results.filter(x => x.genuine === false).length === 1,
+    `'automate repetitive Excel work': genuine flags 4 true / 1 false`);
+  // Most-voted re-ranking keeps the flag on the tool (it travels with the
+  // result object, so a fill row is still marked "related" after it moves).
+  const store16 = createVoteStore(baseFromVotesJson(TOOLS, VOTES));
+  const r4 = search('Clean messy data', { voteStore: store16 });
+  store16.toggle(r4.results[4].url); // vote the last (fill) tool
+  const r5 = search('Clean messy data', { voteStore: store16, sort: 'most-voted' });
+  const votedFill = r5.results[0];
+  checkData('P16d', r5.count === 5 && votedFill.genuine === false && votedFill.url === r4.results[4].url &&
+    r5.results.filter(x => x.genuine === true).length === 3 &&
+    r5.results.filter(x => x.genuine === false).length === 2,
+    `most-voted: voted fill tool moves to #1 and is STILL genuine:false — ${votedFill.name}`);
+  // Empty results carry no flag-bearing rows.
+  checkData('P16e', search('asdfghjkl').results.length === 0,
+    `empty query: no results, no flags`);
+}
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
