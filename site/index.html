@@ -46,16 +46,16 @@ button{font-family:inherit;cursor:pointer}
 @media(max-width:560px){ .topbar .tag{display:none} .topbar nav a.lbl .verify-full{display:none} .topbar nav a.lbl .verify-short{display:inline} .pill .go span.txt{display:none} .pill .go{padding:0 16px} .chips .chip-extra{display:none} }
 
 /* ---------- hero: ink-black band ---------- */
-.hero{background:var(--dark);color:#F5F1E8;padding:44px 0 0;position:relative}
+.hero{background:var(--dark);color:#F5F1E8;padding:24px 0 0;position:relative}
 .hero .eyebrow{color:var(--green-bright)}
-.hero h1{font-size:clamp(2.3rem,6.4vw,4.6rem);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance;margin:18px 0 10px;max-width:16ch}
+.hero h1{font-size:clamp(2.1rem,5.6vw,3.9rem);line-height:.98;letter-spacing:-.035em;font-weight:800;text-wrap:balance;margin:12px 0 6px;max-width:16ch}
 .hero h1 .g{color:var(--green-bright)}
 .hero .sub{font-size:clamp(1rem,2vw,1.2rem);color:rgba(245,241,232,.78);max-width:56ch;line-height:1.55}
 .hero .sub b{color:#F5F1E8}
 .hero .sub .strike{text-decoration:line-through;text-decoration-thickness:2px;text-underline-offset:3px}
 
 /* search pill — the hero object */
-.searchzone{margin-top:34px}
+.searchzone{margin-top:22px}
 .pill{display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:8px 8px 8px 24px;min-height:64px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
 .pill input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:var(--sans);font-size:18px;font-weight:500;color:var(--ink)}
 .pill input::placeholder{color:#8A8375}
@@ -66,7 +66,7 @@ button{font-family:inherit;cursor:pointer}
 .pill .go:hover .arr{transform:translateX(3px)}
 .pill .clear{flex:none;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;width:44px;height:44px;border-radius:50%}
 .pill .clear:hover{color:var(--ink);background:rgba(22,19,15,.06)}
-.searchmeta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.searchmeta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px}
 .searchmeta .hint{font-family:var(--mono);font-size:12px;color:rgba(245,241,232,.62)}
 .searchmeta .hint kbd{border:1px solid rgba(245,241,232,.35);border-radius:4px;padding:1px 6px;font-family:var(--mono);font-size:11px}
 .free-toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(245,241,232,.35);border-radius:999px;background:transparent;color:#F5F1E8;font-size:13px;font-weight:600;padding:8px 14px;min-height:44px}
@@ -83,30 +83,30 @@ button{font-family:inherit;cursor:pointer}
 .suggest .sg-cat{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);flex:none}
 
 /* example chips */
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chips button{border:1px solid rgba(245,241,232,.32);background:transparent;color:#F5F1E8;border-radius:999px;padding:9px 15px;font-size:14px;min-height:44px}
 .chips button:hover{border-color:#F5F1E8;background:rgba(245,241,232,.08)}
 
 /* trust strip — loud mono numbers */
-.trust{margin-top:44px;border-top:1px solid rgba(245,241,232,.16);padding:26px 0 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust{margin-top:16px;border-top:1px solid rgba(245,241,232,.16);padding:14px 0 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .trust .stat b{display:block;font-family:var(--mono);font-weight:600;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1;letter-spacing:-.02em;color:#F5F1E8}
 .trust .stat b .g{color:var(--green-bright)}
 .trust .stat b.small{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:0;white-space:nowrap}
-.trust .stat>span{display:block;margin-top:8px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,241,232,.62)}
-.trust .stat>span.src{display:block;margin-top:3px;letter-spacing:.04em;text-transform:none;color:rgba(245,241,232,.62);font-size:11px}
+.trust .stat>span{display:block;margin-top:6px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(245,241,232,.62)}
+.trust .stat>span.src{display:block;margin-top:2px;letter-spacing:.04em;text-transform:none;color:rgba(245,241,232,.62);font-size:11px}
 @media(max-width:720px){ .trust{grid-template-columns:repeat(2,1fr)} }
 
 /* ---------- live demo / results ---------- */
-.demo{background:var(--paper);padding:34px 0 8px}
+.demo{background:var(--paper);padding:8px 0 8px}
 .demo-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
 .demo-head h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
 .demo-head h2 .q{font-weight:800}
 .demo-head h2 .g{color:var(--green)}
 .demo-head .live{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-deep);border:1px solid var(--green-deep);border-radius:999px;padding:5px 10px;display:inline-flex;align-items:center;gap:6px}
 .demo-head .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-deep)}
-.crumb{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.crumb{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px}
 .crumb b{color:var(--ink)}
-.results-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.results-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
 .results-bar .count{font-size:14px;color:var(--ink-soft)}
 .results-bar .count b{font-weight:700}
 .sortseg{display:inline-flex;border:1px solid var(--hair-strong);border-radius:999px;overflow:hidden}
@@ -115,7 +115,7 @@ button{font-family:inherit;cursor:pointer}
 .copybtn{margin-left:auto;border:1px solid var(--ink);background:#fff;border-radius:999px;padding:9px 16px;font-size:13px;font-weight:700;min-height:44px;display:inline-flex;align-items:center;gap:7px}
 .copybtn:hover{background:var(--ink);color:#fff}
 .copybtn.copied{background:var(--green-deep);border-color:var(--green-deep);color:#fff}
-.pricechips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pricechips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .pricechips button{border:1px solid var(--hair-strong);background:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;min-height:44px}
 .pricechips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 
@@ -520,10 +520,10 @@ function honestyLine(r){
   if(r.count===0)return '';
   if(state.price!=='all'){
     const label=PRICE_LABELS[state.price];
-    return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.</p>';
+    return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.</p>';
   }
-  if(r.filledCount>0)return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</p>';
-  return '<p class="count" style="margin-top:10px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</p>';
+  if(r.filledCount>0)return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</p>';
+  return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</p>';
 }
 function renderResults(r,mode){
   const area=resultsArea;
