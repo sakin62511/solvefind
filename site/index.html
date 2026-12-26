@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolveFind — Type your problem. Get the 5 verified tools that solve it.</title>
-<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, design, research — and get the 5 verified AI tools that solve it. 35,111 tools listed, 688 verified alive, 34,419 not yet verified, 26 Dec 2026. No paid placements, ever. Search in English or Bangla.">
+<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, design, research — and get the 5 verified AI tools that solve it. 35,111 tools listed, 687 verified alive, 34,424 not yet verified, 26 Dec 2026. No paid placements, ever. Search in English or Bangla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
@@ -330,7 +330,7 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <!-- trust strip: oversized mono numbers, each labelled with its source -->
     <div class="trust" id="trustStrip" aria-label="Verification numbers">
       <div class="stat"><b><span class="count" data-count="35111">0</span></b><span>Tools listed</span><span class="src">Source: catalog, 26 Dec 2026</span></div>
-      <div class="stat"><b><span class="count" data-count="688">0</span></b><span>Verified alive</span><span class="src">Source: curl check, 26 Dec 2026</span></div>
+      <div class="stat"><b><span class="count" data-count="687">0</span></b><span>Verified alive</span><span class="src">Source: curl check, 26 Dec 2026</span></div>
       <div class="stat"><b><span class="count" data-count="79">0</span></b><span>Actually free</span><span class="src">Source: hand-checked, no card</span></div>
       <div class="stat"><b class="small">26 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 692 tools checked</span></div>
       <div class="stat"><b><span class="count" data-count="0">0</span></b><span>Paid placements</span><span class="src">Source: SolveFind policy — ever</span></div>
@@ -372,7 +372,7 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <article><h3>2 · Qualified, not keyword-matched</h3><p>A tool only appears if it genuinely matches: its category and job match your problem, or its name matches. A word in a description alone never qualifies a tool — that is how other lists fabricate answers.</p><span class="mono">RULE: CATEGORY / NAME / TAG ONLY</span></article>
     <article><h3>3 · Pricing, stated honestly</h3><p>&ldquo;Actually free&rdquo; means a free tier with no card, checked by hand. Anything else is labelled Paid, or &ldquo;Pricing not verified&rdquo; — never dressed up as a free trial.</p><span class="mono">FREE = TRUE IN THE DATA, OR IT ISN&rsquo;T FREE</span></article>
   </div>
-  <p class="logline" id="verifyLog">Verification log — last run 26 Dec 2026 · 35,111 tools listed · 688 verified alive · 34,419 not yet verified, being checked in daily batches · 79 actually free · 5 paid-only · 608 pricing not verified · 4 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
+  <p class="logline" id="verifyLog">Verification log — last run 26 Dec 2026 · 35,111 tools listed · 687 verified alive · 34,424 not yet verified, being checked in daily batches · 79 actually free · 5 paid-only · 608 pricing not verified · 5 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 1 dead site) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
 </section>
 
 <!-- ============ 04 · MOST VOTED (quiet — only when votes exist) ============ -->
@@ -779,12 +779,14 @@ $('#bento').innerHTML=NICHE_TILES.map(t=>'<button type="button" class="tile'+(t.
 
 /* ---------- trust stats: computed from the catalog, never hardcoded ---------- */
 /* Total = every tool listed (verified 692 + extended catalog once it merges).
-   Verified alive = verified!==false (688 — the 4 checked-but-failed tools
+   Verified alive = verified!==false (687 — the 5 checked-and-failed tools
    stay excluded because the inlined records win the merge). The free /
    paid / pricing split is counted across the 692 tools checked on
-   26 Dec 2026 (79 / 5 / 608); among the 688 verified-alive alone it is
-   78 / 4 / 606 — the difference is Freepik AI, free but bot-blocked and
-   never badged. Pending = verified===false AND not checked on 26 Dec 2026 (34,419 not yet verified — the 4 checked-but-failed tools are excluded: they were checked and failed, not pending). */
+   26 Dec 2026 (79 / 5 / 608); among the 687 verified-alive alone it is
+   78 / 4 / 605 — the difference is Freepik AI, free but bot-blocked and
+   never badged. Pending = verified===false (34,424 not yet verified = 34,419
+   never checked + the 5 checked-and-failed, disclosed in the logline below:
+   4 bot-blocked / login-gated, 1 dead site). */
 function refreshTrustStats(){
   const total=TOOLS.length;
   const alive=TOOLS.filter(t=>t.verified!==false);
@@ -792,13 +794,13 @@ function refreshTrustStats(){
   const freeN=checked.filter(t=>t.free===true).length;
   const paidN=checked.filter(t=>t.free===false).length;
   const unverN=checked.filter(t=>t.free!==true&&t.free!==false).length;
-  const pending=TOOLS.filter(t=>t.verified===false&&t.checked!=='2026-12-26').length;
+  const pending=TOOLS.filter(t=>t.verified===false).length;
   const counts=$$('#trustStrip .count');
   if(counts[0])counts[0].setAttribute('data-count',String(total));
   if(counts[1])counts[1].setAttribute('data-count',String(alive.length));
   if(counts[2])counts[2].setAttribute('data-count',String(freeN));
   const log=$('#verifyLog');
-  if(log)log.textContent='Verification log — last run 26 Dec 2026 · '+total.toLocaleString('en-US')+' tools listed · '+alive.length+' verified alive · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+freeN+' actually free · '+paidN+' paid-only · '+unverN+' pricing not verified · 4 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
+  if(log)log.textContent='Verification log — last run 26 Dec 2026 · '+total.toLocaleString('en-US')+' tools listed · '+alive.length+' verified alive · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+freeN+' actually free · '+paidN+' paid-only · '+unverN+' pricing not verified · 5 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 1 dead site) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
 }
 
 /* ---------- count-up trust strip ---------- */
