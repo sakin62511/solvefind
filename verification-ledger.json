@@ -1,0 +1,333 @@
+{
+ "blockedNotDead": {
+  "count": 14,
+  "entries": [
+   {
+    "appDemotionJustified": "No — not as a death verdict. The site is a live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call, not evidence of death. Website keep-verified rests on the 02:22 browser-fetch evidence.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (1,919 bytes route A, 550 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Julius AI",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://julius.ai/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Julius AI page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (3,226 bytes route A; 1,857 bytes retry). Route B returned curl code 000 / 0 bytes (transient connection failure, not a site verdict); the retry reproduced the 403 challenge page.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA) + third retry (Linux Chrome UA)",
+    "httpStatus": 403,
+    "name": "Lovable",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://lovable.dev/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Lovable builder page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — and the demotion has now been reversed: migration 0013 re-promoted Wix AI on the app after this re-check proved it alive by plain curl on two routes. The original demotion was a curl-only call contradicted by evidence.",
+    "bodyVerdict": "ok — HTTP 200, 2,742,905 bytes on BOTH routes, real Wix homepage ('Wix.com - The platform trusted by millions of businesses', generator 'Wix.com Website Builder'). The app's reported 'empty reply' was NOT reproduced.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 200,
+    "name": "Wix AI",
+    "state": "ok",
+    "surface": "verified on website (733 set); re-promoted on app (migration 0013, 26 Dec 2026)",
+    "url": "https://www.wix.com/",
+    "websiteStored": "http 200 via curl, checked 2026-12-26"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (3,203 bytes route A, 5,456 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Replit",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://replit.com/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Replit homepage returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (3,286 bytes route A, 4,657 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Midjourney",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://www.midjourney.com/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Midjourney about page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (3,319 bytes route A, 5,331 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Leonardo AI",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://leonardo.ai/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Leonardo.Ai platform page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (2,284 bytes route A, 5,412 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Looka",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://looka.com/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Looka logo page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. The product was sunset by its vendor into Canva's background remover (verified redirect); the successor destination answers but bot-walls curl. Demotion was a conservative curl-only call. Note: as a standalone product Remove.bg no longer exists at its own domain — the listing's value now rests on the Canva successor URL, which is what the stored URL already carries.",
+    "bodyVerdict": "blocked — destination (Canva) bot-walls curl: HTTP 403 with a 97,178-byte Canva page body. The tool itself is NOT a link error: the redirect chain is the vendor's own sunset redirect (see redirectChain).",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA): redirect chain inspected hop-by-hop (HEAD, no follow) + followed GET on both the original URL and the stored Canva URL",
+    "httpStatus": 403,
+    "name": "Remove.bg",
+    "redirectChain": "https://www.remove.bg/ returns HTTP 301 (Cloudflare) with Location: https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting — utm_campaign=remove_bg_sunsetting confirms this is Remove.bg's own vendor sunset redirect to Canva's background remover, not a SolveFind link error. The stored URL in tools.json already points at the Canva successor.",
+    "state": "blocked",
+    "storedUrl": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
+    "surface": "verified on website (687 set, under the Canva successor URL); demoted on app (migration 0011)",
+    "url": "https://www.remove.bg/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (5,471 bytes route A, 5,431 bytes route B), no site content",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 403,
+    "name": "Scholarcy",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://www.scholarcy.com/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Scholarcy summarizer page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind Cloudflare; curl cannot pass the wall. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — Cloudflare 'Just a moment...' challenge page (5,477 bytes route A, 5,440 bytes route B), no site content. Consequence: Claude is gone from the app's Excel Verified-5 on curl evidence alone, while the website keeps it verified on the 02:22 browser-fetch ('Claude plans/sign-in page returned').",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA); independent browser-fetch third route attempted — tool failed (local browser-service error), no result",
+    "httpStatus": 403,
+    "name": "Claude",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://claude.ai",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('Claude plans/sign-in page returned', browser_verified.json)"
+   },
+   {
+    "appDemotionJustified": "No — not as a death verdict. Live product behind AWS WAF; curl gets the challenge page. Demotion was a conservative curl-only call.",
+    "bodyVerdict": "blocked — HTTP 202 with a 2,005-byte AWS WAF challenge page (window.awsWafCookieDomainList, gokuProps captcha payload), identical on both routes. The 202 is a WAF challenge, not a live page and not an error — the site answers but demands a browser challenge.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl route A (Chrome UA) + curl route B (Firefox UA)",
+    "httpStatus": 202,
+    "name": "SciSpace",
+    "state": "blocked",
+    "surface": "verified on website (687 set); demoted on app (migration 0011)",
+    "url": "https://scispace.com/",
+    "websiteStored": "http 200 via browser-fetch, checked 2026-12-26 02:22 +06:00 ('SciSpace research platform page returned', browser_verified.json)"
+   },
+   {
+    "bodyVerdict": "blocked — stored http=403 in tools.json; browser fetch also failed. Member of checkedAndFailed (see above). Not re-checked in this run; listed here so the blocked-not-dead total (14) is complete across both surfaces.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl (stored)",
+    "httpStatus": 403,
+    "name": "Sora",
+    "state": "blocked",
+    "surface": "demoted on website AND app (verified=false)",
+    "url": "https://sora.com/"
+   },
+   {
+    "bodyVerdict": "blocked — stored http=403 in tools.json; platform fetcher blocks the domain by policy. Member of checkedAndFailed (see above). Not re-checked in this run.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl (stored)",
+    "httpStatus": 403,
+    "name": "Freepik AI",
+    "state": "blocked",
+    "surface": "demoted on website AND app (verified=false)",
+    "url": "https://www.freepik.com/"
+   },
+   {
+    "bodyVerdict": "blocked — 403 via curl and via browser fetch. Member of checkedAndFailed (see above). Not re-checked in this run.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl + browser fetch (stored)",
+    "httpStatus": 403,
+    "name": "LansiAI",
+    "state": "blocked",
+    "surface": "demoted on website AND app (verified=false)",
+    "url": "https://lansiai.com/"
+   },
+   {
+    "bodyVerdict": "blocked — 303 login-gated; browser fetch redirect loop. Login gate, not a dead site. Member of checkedAndFailed (see above). Not re-checked in this run.",
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl + browser fetch (stored)",
+    "httpStatus": 303,
+    "name": "YouTube to Chatbot",
+    "state": "blocked",
+    "surface": "demoted on website AND app (verified=false)",
+    "url": "https://youtube-to-chatbot.streamlit.app/-/login?payload=MTc5ODIyNDExMHwzUEpMZHhqQ1p5ZFA1b1lEcUZNeFlGSWQ4M2dGZF9Md0xyeXRHMUZTalh3bDVjWFdxYUluTm1oRFFLbk9Ha2gzQXZ6VWgxVXRZVVBLemdlRnRuSll1STJ6RjV0ZTdSLXFXZHBSeUpXd2ZvWGVyd0dxWXJWZ2huSmU2QmdZendwWTZZLWpyWG1WNWdGWGkyd3F4eHhCT3ZIZjNlTFJEOHJBSG5lNGc5WUp2S0s1d1QzZGZmcGhDYW9BX0JuRkNlRHpuMkhDZF9vdkpKWjgza21veEdHN2dkZmlSSy1XbTlLcDloQWNSVnJ3UzhhQTl5SzZLUnJIRzg1RHJzZFNyTFV4Z01PRGhSWG5DcmtacGxGeldZWWw3RG1wRjh5dDVOZW51OFlYTVU1TE1QQ29ibkpGOHdHcGwxbGVsWGg1U2xSRzdWTk1jYWpIQkJqQ2JDRVFBSWZ6VVpJVXp2OG9pUUtRRXFKSi00dW5kVFFFd0NGMS11eGs2Z1hNOXB3ZFRTZG5xRHI2endaUzdKeWxxYXo0VmcxRXZ0Rk4zVmt3RmlGenc3ZThlc0xlSUxfMjc2VVc2ekNPdDBNcHpSdXp1TXZUT1FacmF4ZU1aby1mY2dUd213Mm55SkJjbWhYR3MtRHFFZGdJS2NLXzAzZ1hBMjdwVjNKWnZSNEZRY0xEd2U3WFMtSTJaVFM2UUNZczJyRXRUelkzcjBuZHljQ2VQSTg9fOBEwybfKAeLSKI3BAxcbei6_FheHk2pJtaY7rObtiEi"
+   }
+  ],
+  "recheckRun": {
+   "routeA": "curl GET, Chrome 131 on macOS user agent, browser-grade Accept/Accept-Language headers, follow redirects, body inspected",
+   "routeB": "curl GET, Firefox 133 on Windows user agent, follow redirects, body inspected; Lovable retried a third time (Linux Chrome UA) after a transient connection failure (curl code 000, 0 bytes) on route B",
+   "routeC": "browser-fetch (independent third route) ATTEMPTED for claude.ai — the fetch tool itself failed with a local browser-service error; no result obtained. NOT retried. See unresolved.",
+   "runDate": "2026-12-26",
+   "runWindowDhaka": "2026-12-26 ~21:34-21:40 +06:00"
+  },
+  "summary": "14 tools answer with a bot wall or login gate (401/403/429/202-challenge) and are therefore blocked, NOT dead. 4 are the blocked members of checkedAndFailed above; 10 are members of the 10 still-demoted app tools. The entries array holds 15 items: the 14 blocked plus Wix AI (state ok, included because it was one of the 11 — its app demotion was contradicted by this re-check and reversed by migration 0013). A blocked read leaves the old check date in place so staleness stays visible; only 'broken' (404/410/repeated 5xx after retries) counts as dead."
+ },
+ "changelog": [
+  {
+   "change": "P0-1 coverage expansion: 46 tools promoted to verified (website 687 -> 733, app 676 -> 722 before migration 0013); total unique tools 35,111 -> 35,107 (4 stale extended rows deduped); not yet verified 34,424 -> 34,374; checked in last 30 days 692 -> 738.",
+   "date": "2026-12-26"
+  },
+  {
+   "change": "Migration 0013 re-promoted Wix AI on the app (curl HTTP 200, real homepage, both routes) — app verified-alive 722 -> 723; website/app difference 11 -> 10.",
+   "date": "2026-12-26"
+  }
+ ],
+ "checkedAndFailed": {
+  "blocked": 4,
+  "count": 5,
+  "dead": 1,
+  "entries": [
+   {
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl",
+    "evidence": "Stored http=403 in tools.json; browser fetch also failed (browser_verified.json unverified section).",
+    "httpStatus": 403,
+    "name": "Sora",
+    "state": "blocked",
+    "url": "https://sora.com/"
+   },
+   {
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl",
+    "evidence": "Stored http=403 in tools.json; platform fetcher blocks the domain by policy — no successful fetch (browser_verified.json unverified section).",
+    "httpStatus": 403,
+    "name": "Freepik AI",
+    "state": "blocked",
+    "url": "https://www.freepik.com/"
+   },
+   {
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl + browser fetch",
+    "evidence": "Stored http=403 in tools.json; 403 via curl and via browser fetch (browser_verified.json unverified section).",
+    "httpStatus": 403,
+    "name": "LansiAI",
+    "state": "blocked",
+    "url": "https://lansiai.com/"
+   },
+   {
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl + browser fetch",
+    "evidence": "Stored http=303 in tools.json; curl 303 login-gated, browser fetch redirect loop (browser_verified.json unverified section).",
+    "httpStatus": 303,
+    "name": "YouTube to Chatbot",
+    "state": "blocked",
+    "url": "https://youtube-to-chatbot.streamlit.app/-/login?payload=MTc5ODIyNDExMHwzUEpMZHhqQ1p5ZFA1b1lEcUZNeFlGSWQ4M2dGZF9Md0xyeXRHMUZTalh3bDVjWFdxYUluTm1oRFFLbk9Ha2gzQXZ6VWgxVXRZVVBLemdlRnRuSll1STJ6RjV0ZTdSLXFXZHBSeUpXd2ZvWGVyd0dxWXJWZ2huSmU2QmdZendwWTZZLWpyWG1WNWdGWGkyd3F4eHhCT3ZIZjNlTFJEOHJBSG5lNGc5WUp2S0s1d1QzZGZmcGhDYW9BX0JuRkNlRHpuMkhDZF9vdkpKWjgza21veEdHN2dkZmlSSy1XbTlLcDloQWNSVnJ3UzhhQTl5SzZLUnJIRzg1RHJzZFNyTFV4Z01PRGhSWG5DcmtacGxGeldZWWw3RG1wRjh5dDVOZW51OFlYTVU1TE1QQ29ibkpGOHdHcGwxbGVsWGg1U2xSRzdWTk1jYWpIQkJqQ2JDRVFBSWZ6VVpJVXp2OG9pUUtRRXFKSi00dW5kVFFFd0NGMS11eGs2Z1hNOXB3ZFRTZG5xRHI2endaUzdKeWxxYXo0VmcxRXZ0Rk4zVmt3RmlGenc3ZThlc0xlSUxfMjc2VVc2ekNPdDBNcHpSdXp1TXZUT1FacmF4ZU1aby1mY2dUd213Mm55SkJjbWhYR3MtRHFFZGdJS2NLXzAzZ1hBMjdwVjNKWnZSNEZRY0xEd2U3WFMtSTJaVFM2UUNZczJyRXRUelkzcjBuZHljQ2VQSTg9fOBEwybfKAeLSKI3BAxcbei6_FheHk2pJtaY7rObtiEi"
+   },
+   {
+    "checkDate": "2026-12-26",
+    "checkMethod": "curl + browser fetch",
+    "evidence": "HTTP 200 body is only the Cafe24 service-expired redirect script; browser fetch shows unrelated Korean debt-rehabilitation spam. Dead — see deadRemoved.entries[0]. Re-confirmed dead 2026-12-26 ~21:40 Dhaka.",
+    "httpStatus": 200,
+    "name": "Excelformularizer",
+    "state": "broken",
+    "url": "https://excelformularizer.com/"
+   }
+  ],
+  "summary": "4 blocked / login-gated, 1 dead. Kept in the catalog, never badged, never in a Verified-5. These are the website-side demotions already in tools.json (verified=false, checked 2026-12-26). They do NOT overlap with the 11 app-demoted tools — different sets."
+ },
+ "checkedLast30Days": 738,
+ "checkedLast30DaysBasis": "tools.json, 738 records, all with checked=2026-12-26 (692-tool verification run 26 Dec 2026 + 46 P0-1 promotions verified alive 26 Dec 2026). tools-extended.json carries the same 738 checked rows plus 34,536 never-checked rows.",
+ "dataQualityNotes": [
+  "tools-extended.json (35,274 raw rows) still carries verified=true for the 4 blocked members of the 5 (Sora, Freepik AI, LansiAI, YouTube to Chatbot), giving it 737 verified vs the canonical 733 in tools.json. It is stale on those 4 rows, not a live-surface disagreement: the website trust strip reads the deduped 35,107 / 733. Sync the 4 flags to tools.json at the next build.",
+  "tools-extended.json has 35,274 rows vs 35,107 unique tools — 167 duplicate rows. The published total (35,107) is the deduped count.",
+  "tools.json http values: 734x 200, 3x 403, 1x 303 (Excelformularizer's dead hosting still returns HTTP 200 — body inspection, not status alone, is what proves it dead). verified_via: curl 697, browser-fetch 37, curl+browser-fetch 4.",
+  "App count 723 verified via migration 0013 (Wix AI re-promoted) + catalogVersion action (version 12); previously 676 was parent-reported from migration 0011."
+ ],
+ "deadRemoved": {
+  "count": 1,
+  "entries": [
+   {
+    "category": "excel",
+    "dateDemoted": "2026-12-26",
+    "demotedOn": [
+     "website",
+     "app"
+    ],
+    "name": "Excelformularizer",
+    "reason": "Site dead — HTTP 200 body is only a Cafe24 service-expired redirect script (hostinfo.cafe24.com/serviceExpire/expiration.html); browser fetch shows the domain now serves unrelated Korean debt-rehabilitation spam, no Excel tool.",
+    "reconfirmed": "2026-12-26 ~21:40 Dhaka — curl re-check: HTTP 200, 452-byte body, still only the Cafe24 service-expired redirect script. Still dead.",
+    "url": "https://excelformularizer.com/"
+   }
+  ]
+ },
+ "generatedBy": "Beat-TAAFT Phase 2, P0-2 — blocked-vs-dead reconciliation re-check (second route, curl + body inspection)",
+ "generatedDate": "2026-12-26",
+ "lastRun": {
+  "checkedThisRun": 13,
+  "kind": "second-route re-check of the 11 app-demoted tools (curl, two user agents, body inspected) + Remove.bg redirect-chain check + Excelformularizer dead re-confirmation",
+  "newlyBlocked": 0,
+  "newlyDead": 0,
+  "newlyVerified": 0,
+  "pending": [
+   "Browser re-check of the 9 browser-fetch-only tools (next browser-fetch run) — curl cannot pass their bot walls, so the 26 Dec 02:22 browser-fetch evidence is the live proof until re-confirmed",
+   "tools-extended.json sync: 4 stale verified=true flags (see dataQualityNotes)"
+  ],
+  "runDate": "2026-12-26",
+  "runWindowDhaka": "2026-12-26 ~21:34-21:40 +06:00"
+ },
+ "lastSweepDate": "2026-12-26",
+ "ledgerVersion": 2,
+ "notYetVerified": 34374,
+ "notYetVerifiedBasis": "35,107 unique tools - 733 verified alive = 34,374. These are labelled 'Not yet verified' and are never in a Verified-5.",
+ "note": "Evidence + ledger data only. No tool was demoted or promoted by this file. Website and app counts are stated separately and reconciled; they must never be silently merged.",
+ "reconciliationSummary": {
+  "appVerified": 723,
+  "claudeNote": "Claude is the highest-profile divergence: gone from the app's Excel Verified-5 on curl-403 evidence, kept on the website on the 26 Dec 02:22 browser-fetch that returned its plans/sign-in page. Both are records of their own method; neither proves the other wrong. A fresh browser re-check is the only way to settle it — pending.",
+  "differenceExplained": "10 tools, all named in verifiedAlive.differenceTools. All 10 blocked-not-dead by bot wall (curl 403 / SciSpace 202 / Remove.bg destination 403). 0 dead. (Wix AI, the 11th, was re-promoted on the app by migration 0013 after two-route curl proved it alive.)",
+  "fiveVsEleven": "The spec's '5 checked-and-failed' (Sora, Freepik AI, LansiAI, YouTube to Chatbot, Excelformularizer) and the '10 app-demoted' are DISJOINT sets — no overlap. Across both surfaces the full failed/blocked picture is 16 tools: 1 dead (Excelformularizer), 14 blocked / login-gated, 1 alive (Wix AI — app demotion contradicted by re-check, re-promoted by migration 0013). The 5 stay exactly as the spec discloses them (4 blocked, 1 dead); the 10 are a separate, app-only demotion whose justification this ledger tests tool by tool.",
+  "websiteVerified": 733
+ },
+ "statesLegend": {
+  "blocked": "401 / 403 / 429 (bot protection) or a WAF/login challenge page. NOT dead. Re-check from a second route, pace per host; a blocked read leaves the old date in place so staleness is visible.",
+  "broken": "404 / 410 / repeated 5xx after retries. Only this state counts as dead.",
+  "never-checked": "No check yet; labelled 'Not yet verified', never in a Verified-5.",
+  "ok": "2xx/3xx at a real destination with body inspected (not parked/expired/unrelated)."
+ },
+ "totalUniqueTools": 35107,
+ "unresolved": [
+  "Third-route (browser-fetch) re-check for claude.ai could not run: the fetch tool failed with a local browser-service error (exit code 1), not a result about claude.ai. Not retried per instruction. The 02:22 browser-fetch evidence for all 9 browser-fetch-only tools therefore stands unre-confirmed by an independent browser route today.",
+  "Whether Remove.bg's listing should keep the Remove.bg name while its stored URL is Canva's background remover (vendor sunset) — the redirect is verified vendor-owned; the naming/presentation call is open."
+ ],
+ "verifiedAlive": {
+  "app": 723,
+  "difference": 10,
+  "differenceTools": [
+   "Julius AI",
+   "Lovable",
+   "Replit",
+   "Midjourney",
+   "Leonardo AI",
+   "Looka",
+   "Remove.bg",
+   "Scholarcy",
+   "Claude",
+   "SciSpace"
+  ],
+  "reconciliation": "The website keeps 10 of the former 11 verified (733) because its stored evidence for 9 of them is a real browser fetch that returned the live page on 26 Dec 2026 02:22 +06:00 (browser_verified.json). The app demoted all 11 (676 = 687 - 11) via migration 0011 after its live curl re-checks returned bot walls, then re-promoted Wix AI via migration 0013 after two-route curl re-checks returned HTTP 200 with the real homepage (723 = 722 + 1). The two surfaces used different check methods on the same live sites and got different answers: curl is bot-walled, a real browser fetch is not. Neither count is wrong as a record of its own method; the counts differ because the methods differ. This ledger's second-route re-check (26 Dec 2026 ~21:34-21:40 Dhaka) reproduces the app's curl result for 9 of the former 11 (8x 403 Cloudflare 'Just a moment...' challenge, SciSpace 202 AWS WAF challenge, Remove.bg destination 403) and contradicts it for 1 (Wix AI: HTTP 200, 2.7 MB real homepage, on both curl routes) — Wix has since been re-promoted on the app. None of the 10 is dead: all 10 are blocked-not-dead. The app's demotion was a conservative curl-only call, not a death verdict; the website's keep-verified rests on the 02:22 browser-fetch evidence, which this re-check neither confirms nor refutes (curl cannot see past the bot wall). The honest public line is: website 733 verified (9 of them browser-fetch-only among the former 11), app 723 verified (10 demoted on curl evidence, Wix re-promoted on curl-alive evidence), 0 of the 10 dead.",
+  "website": 733
+ }
+}
