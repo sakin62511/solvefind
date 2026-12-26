@@ -524,9 +524,10 @@
   "source": "dataset",
   "checked": "2026-12-26",
   "http": 200,
-  "checked_at": "2026-12-26T02:43:38+06:00",
-  "verified": true,
-  "verified_via": "curl"
+  "checked_at": "2026-12-26T20:18:03+06:00",
+  "verified": false,
+  "verified_via": "curl+browser-fetch",
+  "demoted": "2026-12-26: site dead — HTTP 200 body is only a Cafe24 service-expired redirect script (hostinfo.cafe24.com/serviceExpire/expiration.html); browser fetch shows the domain now serves unrelated Korean debt-rehabilitation (대구개인회생) spam, no Excel tool. Demoted to verified:false on website + app."
  },
  {
   "name": "ParallelGPT",
