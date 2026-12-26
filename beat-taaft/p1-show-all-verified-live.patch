@@ -1,0 +1,231 @@
+--- index.html (live, 2026-12-26 post-P1-6 v26)
++++ index.html (P1-7 Show all verified matches)
+@@ -221,6 +221,13 @@
+ .compare-table tr.cmp-first .badge.unverified{background:transparent;color:#F5C66B;border-color:#F5C66B}
+ .compare-table tr.cmp-first .badge.related{background:transparent;border-color:rgba(245,241,232,.5);color:rgba(245,241,232,.85)}
+ .compare-table tr.cmp-first .cmp-tool button:hover{text-decoration-color:#F5F1E8}
++
++/* Show all verified matches (P1-7) — expands the Verified-5 to the full
++   genuine list in the same card style, capped at 20 rendered. The
++   button reuses the .compare-toggle pill; the list never widens the
++   page because it is the same .rows list as the Verified-5. */
++.showall-row{margin-top:14px}
++.showall-count{font-family:var(--mono);font-size:12px;color:var(--muted);margin:12px 0 0}
+ @media(max-width:640px){
+   .row{grid-template-columns:44px 1fr;gap:12px}
+   .row .actions{grid-column:2;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start}
+@@ -664,6 +671,14 @@
+    paid is excluded from the Paid chip. The card still shows, claim
+    downgraded — staleness is visible, never silent. */
+ const PRICING_FRESH_DAYS=7;
++/* P1-7: the answer size is a parameter, default 5 — if the owner picks
++   10, only this changes (the answer becomes the Verified-10, the
++   show-all button appears only when genuine > 10, the expansion still
++   renders up to 20 — capping the expansion at the answer size would
++   make the button a no-op). The render cap is a guard, not the answer
++   size, and does not change with the 5-vs-10 decision. */
++const VERIFIED_COUNT=5;
++const EXPANDED_RENDER_CAP=20;
+ function pricingReadMs(t){
+   const m=String((t&&t.pricingCheckedAt)||'').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+   return m?Date.UTC(+m[1],+m[2]-1,+m[3]):null;
+@@ -731,30 +746,30 @@
+      any other sub. Intent searches keep their job-based genuine test
+      (their fill below is already same-sub only). */
+   const genuine=scored.filter(x=>(intent?intent.test(x.t):isGenuine(x.t,tokens,cat,sub))&&(!freeOnly||intent||!cat||!sub||(x.t.category===cat&&x.t.sub===sub)));
+-  let top=genuine.slice(0,5);
++  let top=genuine.slice(0,VERIFIED_COUNT);
+   /* Related-tool filling never pads an intent search with neighbouring
+      jobs — that is how wrong answers got labelled "exact matches". The one
+      exception: an intent with its own sub (PDF tools -> research|pdf) may
+      fill from that same sub only, and those slots are counted as related,
+      not exact (only 3 verified tools genuinely compress a PDF, so the
+      compress answer is 3 exact + 2 related PDF tools, labelled as such). */
+-  if(!intent&&top.length<5&&cat){
++  if(!intent&&top.length<VERIFIED_COUNT&&cat){
+     const inTop=new Set(top.map(x=>x.t.url));
+     /* With the Actually-Free filter on, related fill stays inside the same
+        job: a free-CRM answer is the free CRM tools, not free resume
+        builders from the neighbouring business sub. */
+-    top=top.concat(scored.filter(x=>x.t.category===cat&&(!freeOnly||!sub||x.t.sub===sub)&&!inTop.has(x.t.url)).slice(0,5-top.length));
+-  }
+-  if(intent&&top.length<5&&intent.category&&intent.sub){
++    top=top.concat(scored.filter(x=>x.t.category===cat&&(!freeOnly||!sub||x.t.sub===sub)&&!inTop.has(x.t.url)).slice(0,VERIFIED_COUNT-top.length));
++  }
++  if(intent&&top.length<VERIFIED_COUNT&&intent.category&&intent.sub){
+     const inTop=new Set(top.map(x=>x.t.url));
+-    top=top.concat(scored.filter(x=>x.t.category===intent.category&&x.t.sub===intent.sub&&!inTop.has(x.t.url)).slice(0,5-top.length));
++    top=top.concat(scored.filter(x=>x.t.category===intent.category&&x.t.sub===intent.sub&&!inTop.has(x.t.url)).slice(0,VERIFIED_COUNT-top.length));
+   }
+   /* Stale-free tools this problem would otherwise match: hidden from the
+      free filter until re-read, and counted in the open on the honesty
+      line rather than silently dropped. */
+   const staleHidden=freeOnly?TOOLS.filter(t=>t.verified!==false&&isStaleFree(t)&&(intent?intent.test(t):isGenuine(t,tokens,cat,sub))).length:0;
+   if(genuine.length===0){
+-    return{query,tokens,category:cat,sub,intent:intent?intent.label:null,ambiguous:false,count:0,total:5,genuineCount:0,filledCount:0,staleHidden,results:[]};
++    return{query,tokens,category:cat,sub,intent:intent?intent.label:null,ambiguous:false,count:0,total:VERIFIED_COUNT,genuineCount:0,filledCount:0,staleHidden,results:[],allGenuine:[]};
+   }
+   const genuineUrls=new Set(genuine.map(x=>x.t.url));
+   {
+@@ -766,16 +781,27 @@
+       if(seenHosts.has(h))continue;
+       seenHosts.add(h);deduped.push(x);
+     }
+-    if(deduped.length<5&&cat){
++    if(deduped.length<VERIFIED_COUNT&&cat){
+       const usedUrls=new Set(deduped.map(x=>x.t.url));
+       for(const x of scored){
+-        if(deduped.length>=5)break;
++        if(deduped.length>=VERIFIED_COUNT)break;
+         if(x.t.category!==cat||((intent||freeOnly)&&sub&&x.t.sub!==sub)||usedUrls.has(x.t.url)||seenHosts.has(hostOf(x.t.url)))continue;
+         usedUrls.add(x.t.url);seenHosts.add(hostOf(x.t.url));deduped.push(x);
+       }
+     }
+     top=deduped;
+   }
++  /* P1-7: the full deduped genuine list in rank order — the "Show all
++     verified matches" expansion. Same host rule as S-P11, WITHOUT fill
++     backfill and WITHOUT the S-P11 backfill tools (those are fill, not
++     genuine). allGenuine is never re-sorted by votes. */
++  const genuineDeduped=[];
++  {
++    const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return u;}};
++    const seenHosts=new Set();
++    for(const x of genuine){const h=hostOf(x.t.url);if(seenHosts.has(h))continue;seenHosts.add(h);genuineDeduped.push(x);}
++  }
++  const allGenuine=genuineDeduped.map(x=>({name:x.t.name,url:x.t.url,category:x.t.category,sub:x.t.sub,free:x.t.free,pricingCheckedAt:x.t.pricingCheckedAt||null,pricingUrl:x.t.pricingUrl||null,score:x.s,desc:x.t.desc,best:x.t.best,limits:x.t.limits,steps:x.t.steps||[],checked:x.t.checked,checked_at:x.t.checked_at,verified_via:x.t.verified_via,http:x.t.http,verified:x.t.verified!==false,genuine:true}));
+   const genuineCount=top.filter(x=>genuineUrls.has(x.t.url)).length;
+   let results=top.map(x=>({name:x.t.name,url:x.t.url,category:x.t.category,sub:x.t.sub,free:x.t.free,pricingCheckedAt:x.t.pricingCheckedAt||null,pricingUrl:x.t.pricingUrl||null,score:x.s,desc:x.t.desc,best:x.t.best,limits:x.t.limits,steps:x.t.steps||[],checked:x.t.checked,checked_at:x.t.checked_at,verified_via:x.t.verified_via,http:x.t.http,verified:x.t.verified!==false,genuine:genuineUrls.has(x.t.url)}));
+   const voteStore=opts.voteStore||null;
+@@ -792,7 +818,7 @@
+       results=results.map((r,i)=>({r,i})).sort((a,b)=>wilsonOf(b.r.url)-wilsonOf(a.r.url)||a.i-b.i).map(x=>x.r);
+     }
+   }
+-  return{query,tokens,category:cat,sub,intent:intent?intent.label:null,ambiguous:false,count:results.length,total:5,genuineCount,filledCount:top.length-genuineCount,staleHidden,results};
++  return{query,tokens,category:cat,sub,intent:intent?intent.label:null,ambiguous:false,count:results.length,total:VERIFIED_COUNT,genuineCount,filledCount:top.length-genuineCount,staleHidden,results,allGenuine};
+ }
+ 
+ /* ---------- votes (port of votes.js) ---------- */
+@@ -839,7 +865,7 @@
+ let saved=new Set();
+ try{saved=new Set(JSON.parse(localStorage.getItem(SAVE_KEY)||'[]'));}catch(e){saved=new Set();}
+ function persistSaves(){try{localStorage.setItem(SAVE_KEY,JSON.stringify([...saved]));}catch(e){}}
+-let state={query:'',result:null,sort:'best',price:'all',freeOnly:false,compareOpen:false,savedView:false,demo:true};
++let state={query:'',result:null,sort:'best',price:'all',freeOnly:false,compareOpen:false,showAllOpen:false,savedView:false,demo:true};
+ const CATS={excel:{name:'Excel & spreadsheets',blurb:'Formulas, cleaning, charts, automation.',n:38},website:{name:'Website development',blurb:'Build, fix, rank and redesign.',n:145},video:{name:'Video editing',blurb:'Edit, captions, generate, repurpose.',n:233},design:{name:'Graphic design',blurb:'Logos, images, social, photos.',n:197},research:{name:'Research',blurb:'Papers, summaries, search, notes.',n:92},travel:{name:'Travel & trip planning',blurb:'Itineraries, flights, hotels — one plan.',n:6},language:{name:'Language learning',blurb:'Lessons, tutors, speaking practice.',n:7},business:{name:'Business tools',blurb:'CRM and resumes that get work done.',n:13},email:{name:'Email automation',blurb:'Newsletters and journeys that send themselves.',n:7}};
+ const EXAMPLES=['Excel formula problem','এক্সেল ফর্মুলা সমস্যা','website problem','amar excel formula kaj korche na','make a logo','ভিডিও এডিট','summarise a pdf','remove background from photo'];
+ const NICHE_TILES=[
+@@ -1179,7 +1205,7 @@
+   const voted=voteStore.hasVoted(t.url),vc=voteStore.count(t.url),isSaved=saved.has(t.url);
+   const steps=stepsFor(t).map(s=>'<li>'+esc(s)+'</li>').join('');
+   return '<li class="row'+(i===0?' first':'')+'">'
+-    +'<div class="rank"><b>0'+(i+1)+'</b></div>'
++    +'<div class="rank"><b>'+String(i+1).padStart(2,'0')+'</b></div>'
+     +'<div>'+(i===0?'<span class="toplabel">01 · Best match</span>':'')+'<h3><button type="button" data-detail="'+esc(t.url)+'">'+esc(t.name)+'</button></h3>'
+     +(t.communityPick?'<div style="margin-top:6px"><span class="badge pick">★ Community pick</span></div>':'')
+     +'<p class="why">'+esc(t.desc||'')+'</p>'
+@@ -1210,11 +1236,11 @@
+     const hidden=(state.price==='free'&&r.staleHidden>0)
+       ?' '+r.staleHidden+' tool'+(r.staleHidden===1?'':'s')+' hidden from the free filter — '+(r.staleHidden===1?'its':'their')+' free check is overdue.'
+       :'';
+-    return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.'+hidden+'</span>';
+-  }
+-  if(r.filledCount>0)return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</span>';
+-  if(r.count<5)return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact match'+(r.count===1?'':'es')+'. Only '+r.count+' verified tool'+(r.count===1?'':'s')+' genuinely do'+(r.count===1?'es':'')+' this, so no filler is added.</span>';
+-  return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</span>';
++    return '<span class="honesty">Showing <b>'+r.count+' of '+r.total+'</b> verified tools — filtered to '+label+'.'+hidden+'</span>';
++  }
++  if(r.filledCount>0)return '<span class="honesty">Showing <b>'+r.count+' of '+r.total+'</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</span>';
++  if(r.count<VERIFIED_COUNT)return '<span class="honesty">Showing <b>'+r.count+' of '+r.total+'</b> verified tools — '+r.count+' exact match'+(r.count===1?'':'es')+'. Only '+r.count+' verified tool'+(r.count===1?'':'s')+' genuinely do'+(r.count===1?'es':'')+' this, so no filler is added.</span>';
++  return '<span class="honesty">Showing <b>'+r.count+' of '+r.total+'</b> verified tools — '+r.count+' exact matches.</span>';
+ }
+ /* ---------- Compare all 5 (P1-6) ----------
+    A table view of the rows already on screen — same order, same badges,
+@@ -1239,6 +1265,32 @@
+     +'</td><td>'+badgeFor(t)+'</td><td class="cmp-best">'+esc((t.best||'').replace(/^best for\s+/i,''))+'</td><td class="cmp-verified">\u2713 checked '+esc(checkedLabel(t))+'</td></tr>').join('')
+     +'</tbody></table></div>';
+ }
++/* ---------- Show all verified matches (P1-7) ----------
++   The Verified-5 stays the answer; a visitor who wants more expands to
++   every genuine verified match, in best-match rank order, same card
++   style (rowHtml with the rank continuing 06, 07, ...). Pure view
++   state: toggling flips state.showAllOpen and re-renders
++   renderResults(state.result); it never re-runs search(), never changes
++   the URL, never fetches. The button lives only in renderResults()
++   when r.count > 0 — never in the empty state, never in the Saved view.
++   The expanded list is genuine ONLY — never fill, never unverified,
++   never invented to reach a round number. At most EXPANDED_RENDER_CAP
++   (20) genuine matches render in total; beyond that a count line says
++   so. A second collapse affordance sits at the bottom of the list. */
++function showAllHtml(r){
++  const all=r.allGenuine||[];
++  if(all.length<=VERIFIED_COUNT)return ''; /* nothing to expand */
++  const open=state.showAllOpen;
++  const label=open?('Show only the Verified '+VERIFIED_COUNT):('Show all verified matches ('+all.length+')');
++  let html='<div class="showall-row"><button type="button" class="compare-toggle" data-showall-toggle aria-expanded="'+open+'" aria-controls="showAllList">'+label+'</button></div>';
++  if(open){
++    const extra=all.slice(VERIFIED_COUNT,EXPANDED_RENDER_CAP);
++    html+='<div id="showAllList"><ol class="rows">'+extra.map((t,i)=>rowHtml(t,VERIFIED_COUNT+i)).join('')+'</ol>'
++      +(all.length>EXPANDED_RENDER_CAP?'<p class="showall-count">Showing '+EXPANDED_RENDER_CAP+' of '+all.length+' verified matches</p>':'')
++      +'<div class="showall-row"><button type="button" class="compare-toggle" data-showall-toggle aria-expanded="true" aria-controls="showAllList">Show only the Verified '+VERIFIED_COUNT+' \u2191</button></div></div>';
++  }
++  return html;
++}
+ function renderResults(r,mode){
+   const area=resultsArea;
+   if(!r||r.count===0){
+@@ -1251,7 +1303,7 @@
+     return;
+   }
+   const chips=[['all','All'],['free','Actually free'],['paid','Paid'],['unverified','Pricing not verified']].map(([k,l])=>'<button type="button" class="pricechip" data-price="'+k+'" aria-pressed="'+(state.price===k)+'">'+l+'</button>').join('');
+-  area.innerHTML='<div class="toolbar"><span class="count"><b>'+r.count+' of 5</b> verified tools for &ldquo;'+esc(state.query)+'&rdquo;</span>'
++  area.innerHTML='<div class="toolbar"><span class="count"><b>'+r.count+' of '+r.total+'</b> verified tools for &ldquo;'+esc(state.query)+'&rdquo;</span>'
+     +'<span class="sortseg" role="group" aria-label="Sort results"><button type="button" data-sort="best" aria-pressed="'+(state.sort==='best')+'">Best match</button><button type="button" data-sort="most-voted" aria-pressed="'+(state.sort==='most-voted')+'">Most voted</button></span>'
+     +'<button type="button" class="copybtn" id="copyAnswer">⧉ Copy answer list</button>'
+     +chips
+@@ -1259,7 +1311,8 @@
+     +crumbHtml(r)+'</div>'
+     +'<ol class="rows demo-swap">'+r.results.map(rowHtml).join('')+'</ol>'
+     +compareHtml(r)
+-    +'<div class="whybox"><h3>Why these '+(r.count===5?'5':r.count)+'?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.intent?('intent <b>'+esc(r.intent)+'</b>'):(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match'))+'. '+(r.filledCount>0?(r.filledCount+' slot'+(r.filledCount===1?' is':'s are')+' a related tool from the same category, marked above — the catalog has fewer than 5 exact matches for this problem.'):(r.count===5?'All five are exact matches.':'All '+r.count+' shown are exact matches — fewer than five verified tools genuinely do this, so the list stops there instead of padding.'))+' Each card shows the date, time and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. Most voted ranks by Wilson score, so one vote can&rsquo;t crown a tool.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>'
++    +'<div class="whybox"><h3>Why these '+(r.count===VERIFIED_COUNT?VERIFIED_COUNT:r.count)+'?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.intent?('intent <b>'+esc(r.intent)+'</b>'):(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match'))+'. '+(r.filledCount>0?(r.filledCount+' slot'+(r.filledCount===1?' is':'s are')+' a related tool from the same category, marked above — the catalog has fewer than 5 exact matches for this problem.'):(r.count===VERIFIED_COUNT?'All five are exact matches.':'All '+r.count+' shown are exact matches — fewer than five verified tools genuinely do this, so the list stops there instead of padding.'))+' Each card shows the date, time and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. Most voted ranks by Wilson score, so one vote can&rsquo;t crown a tool.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>'
++    +showAllHtml(r)
+     +moreToolsHtml(state.query);
+   const cb=$('#copyAnswer');
+   if(cb)cb.addEventListener('click',()=>copyAnswerList(cb));
+@@ -1342,19 +1395,22 @@
+ function currentOpts(){return{voteStore,sort:state.sort,freeOnly:state.freeOnly};}
+ function applyPriceFilter(r){
+   if(state.price==='all')return r;
+-  const keep=r.results.filter(t=>state.price==='free'?isFreshFree(t):state.price==='paid'?isFreshPaid(t):t.free!==true&&t.free!==false);
+-  return Object.assign({},r,{results:keep,count:keep.length});
++  const keepRule=t=>state.price==='free'?isFreshFree(t):state.price==='paid'?isFreshPaid(t):t.free!==true&&t.free!==false;
++  const keep=r.results.filter(keepRule);
++  const keepGenuine=(r.allGenuine||[]).filter(keepRule);
++  return Object.assign({},r,{results:keep,count:keep.length,allGenuine:keepGenuine});
+ }
+ function runSearch(query,opts){
+   opts=opts||{};
+-  if(query!==state.query){state.price='all';state.freeOnly=false;state.compareOpen=false;$('#freeToggle').setAttribute('aria-pressed','false');}
++  if(query!==state.query){state.price='all';state.freeOnly=false;state.compareOpen=false;state.showAllOpen=false;$('#freeToggle').setAttribute('aria-pressed','false');}
+   state.query=query;state.demo=!!opts.demo;
+   const r=search(query,currentOpts());
+   const shown=applyPriceFilter(r);
+   state.result=shown; /* P1-6: last shown answer — the compare toggle re-renders from this, never re-runs search() */
++  if(state.showAllOpen&&(!shown.allGenuine||shown.allGenuine.length<=VERIFIED_COUNT))state.showAllOpen=false; /* P1-7: auto-collapse when a filter leaves <= VERIFIED_COUNT genuine */
+   demoBadge.textContent=state.demo?'Live demo':'Your answer';
+   const shownN=shown.count;
+-  demoTitle.innerHTML='<span class="q">&ldquo;'+esc(query)+'&rdquo;</span> <span class="g">→ '+(shownN===5&&state.price==='all'?'5 verified answers.':shownN+' verified answer'+(shownN===1?'':'s')+'.')+'</span>';
++  demoTitle.innerHTML='<span class="q">&ldquo;'+esc(query)+'&rdquo;</span> <span class="g">→ '+(shownN===VERIFIED_COUNT&&state.price==='all'?VERIFIED_COUNT+' verified answers.':shownN+' verified answer'+(shownN===1?'':'s')+'.')+'</span>';
+   renderResults(shown,state.demo?'demo':'search');
+   /* Only a real user search goes in the URL. The demo query must not:
+      a ?q= left behind would pre-fill the search bar on the next load. */
+@@ -1424,6 +1480,8 @@
+   if(pr){state.price=pr.getAttribute('data-price');state.freeOnly=(state.price==='free');runSearch(state.query||'Excel formula problem',{demo:state.demo});return;}
+   const cmp=e.target.closest('[data-compare-toggle]');
+   if(cmp){state.compareOpen=!state.compareOpen;if(state.result)renderResults(state.result,state.demo?'demo':'search');return;}
++  const sa=e.target.closest('[data-showall-toggle]');
++  if(sa){state.showAllOpen=!state.showAllOpen;if(state.result)renderResults(state.result,state.demo?'demo':'search');return;}
+ });
+ $('#searchForm').addEventListener('submit',e=>{
+   e.preventDefault();stopTyping();
