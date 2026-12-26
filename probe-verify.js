@@ -33,7 +33,11 @@ check('S08', 'make a presentation', (r, names) => r.count === 5 && r.category ==
 check('S09', 'remove background from photo', (r) => allSub('design', 'photo')(r) && r.results.some(x => x.name === 'Remove.bg'));
 check('S10', 'find research papers', nSub(5, 'research', 'papers'));
 check('S11', 'automate repetitive Excel work', nSub(5, 'excel', 'automate'));
-check('S12', 'speech to text transcribe audio', empty); // no transcription tools in catalog — stay honest-empty
+// S12 (updated 26 Dec 2026 fix round, S-P6): caption tools DO exist in the
+// catalog (20 video|captions tools), so a speech-to-text query now returns
+// them instead of staying empty. The old "no transcription tools" claim
+// was wrong — 'speech'/'transcribe'/'transcript' are video keywords now.
+check('S12', 'speech to text transcribe audio', nSub(5, 'video', 'captions'));
 // S08 variants
 check('S08b', 'make slides for a talk', (r, names) => r.count === 5 && r.category === 'design' && r.sub === 'social' && names[0] === 'Canva');
 check('S08c', 'create a deck', (r, names) => r.count === 5 && r.category === 'design' && r.sub === 'social' && names[0] === 'Canva');
@@ -41,10 +45,10 @@ check('S08c', 'create a deck', (r, names) => r.count === 5 && r.category === 'de
 check('S04b', 'ask questions from a pdf', (r) => r.count === 5 && r.category === 'research');
 // mapping fires only with a video token — 'transcribe my video' routes to captions
 check('S12b', 'transcribe my video', nSub(5, 'video', 'captions'));
-// SF-07 (26 Dec 2026): 'audio' no longer qualifies caption tools — a noise
-// problem must not return a caption Verified-5. The sub-intent stays
-// undetected (honest same-category fill); real speech-to-text still routes.
-check('NOISE1', 'remove noise from video audio', (r) => r.count === 5 && r.category === 'video' && r.sub === null);
+// NOISE1 (updated 26 Dec 2026 fix round, S-P4/S-P5): a noise-removal query
+// is not a captions problem and nothing in the catalog does noise work, so
+// it is honestly empty now — the old same-category fill is gone.
+check('NOISE1', 'remove noise from video audio', empty);
 check('NOISE2', 'speech to text from my video', nSub(5, 'video', 'captions'));
 // pure name lookup still works
 check('NAME1', 'canva', (r, names) => r.count >= 1 && names[0] === 'Canva');
@@ -139,13 +143,14 @@ for (const [id, q] of [
 // but the first slots must be the genuine ones and the result must SAY how
 // many are genuine vs filled.
 check('SF04a', 'Clean messy data', (r) => r.count === 5 && r.genuineCount === 3 && r.filledCount === 2);
-check('SF04b', 'automate repetitive Excel work', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0 &&
+check('SF04b', 'automate repetitive Excel work', (r) => r.count === 5 && r.genuineCount === 4 && r.filledCount === 1 &&
   ['Coefficient', 'Numerous.ai'].every(n => r.results.slice(0, 2).map(x => x.name).includes(n)));
-// Note on SF04b: only 2 excel|automate tools exist, but the other 3 slots
-// are genuine too — AI Excel Translator / Excel Master / Excelformularizer
-// are Excel tools whose NAMES contain the topical token 'excel', so they
-// qualify by the name path, not by category fill. The 2 automate tools
-// still lead (sub-intent bonus).
+// Note on SF04b (updated 26 Dec 2026 fix round, S-P9): only 2 excel|automate
+// tools exist. The other slots used to qualify by the name path because
+// 'excelformularizer'.startsWith('excel') counted as a name match — S-P9
+// dropped that branch, so Excelformularizer is no longer genuine here and
+// GPTExcel fills the 5th slot instead (genuine 4 + fill 1). The 2 automate
+// tools still lead (sub-intent bonus).
 check('SF04c', 'SEO & ranking', (r) => r.count === 5 && r.genuineCount === 3 && r.filledCount === 2);
 check('SF04d', 'organize my notes', (r) => r.count === 5 && r.genuineCount >= 2 && r.genuineCount <= 3 && r.filledCount === 5 - r.genuineCount);
 check('SF04e', 'make a logo', (r) => r.count === 5 && r.genuineCount === 5 && r.filledCount === 0);
@@ -182,8 +187,12 @@ function checkData(id, ok, detail) {
   checkData('SF19a', r1.count >= 1 && r1.results.every(x => x.free === true),
     `freeOnly Excel formula: n=${r1.count}, all free=${r1.results.every(x => x.free === true)}`);
   const r2 = search('make a logo', { freeOnly: true });
-  checkData('SF19b', r2.count >= 1 && r2.results.every(x => x.free === true),
-    `freeOnly logo: n=${r2.count}, all free=${r2.results.every(x => x.free === true)}`);
+  // SF19b (updated 26 Dec 2026 fix round, S-P4): no actually-free logo tool
+  // exists in the catalog (every design|logo tool is free=null or paid), so
+  // a free-only logo search is now honestly empty instead of 5 same-category
+  // fill tools. The site's empty state names the pricing filter (F7).
+  checkData('SF19b', r2.count === 0 && r2.results.length === 0,
+    `freeOnly logo: n=${r2.count} (honest empty — no actually-free logo tool exists)`);
 }
 // No unverified (free !== true) tool may claim a free tier anywhere.
 {
@@ -263,6 +272,28 @@ function checkData(id, ok, detail) {
     checkData('SF11a', false, 'verify-results.json missing (verify run has not finished)');
   }
 }
+
+// --- Website fix round (26 Dec 2026): S-P3/P4/P5/P6/P9/P10/P11 ---
+// Bare-category queries rank purely by score (S-P10); 'data' no longer
+// routes to Excel (S-P4); noise queries stay honestly empty (S-P5);
+// 'canva' returns Canva only (S-P9); bare 'website' has no Deepfakes Web
+// (S-P3); one hostname per Verified-5 (S-P11).
+check('FIX-excel-bare', 'Excel', (r, names) => r.count === 5 && names[0] === 'GPTExcel');
+check('FIX-excel-bn', 'এক্সেল সমস্যা', (r, names) => r.count === 5 && names[0] === 'GPTExcel');
+check('FIX-excel-roman', 'excel somossa', (r, names) => r.count === 5 && names[0] === 'GPTExcel');
+check('FIX-research-bare', 'research', (r, names) => r.count === 5 && names[0] === 'Perplexity');
+check('FIX-website-bare', 'website', (r, names) => r.count === 5 && names[0] === 'Vercel v0' && !names.includes('Deepfakes Web'));
+check('FIX-canva-only', 'canva', (r, names) => r.count === 1 && names[0] === 'Canva');
+check('FIX-speech', 'speech to text', (r) => r.count === 5 && r.category === 'video' && r.sub === 'captions');
+check('FIX-data', 'data', empty);
+check('FIX-data-recovery', 'data recovery', empty);
+check('FIX-noise-video', 'remove noise from video audio', empty);
+check('FIX-noise-bn', 'অডিও থেকে নয়েজ সরানো', empty);
+check('FIX-dedup', 'website problem', (r) => {
+  const hosts = r.results.map(x => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return x.url; } });
+  return r.count === 5 && new Set(hosts).size === hosts.length;
+});
+check('FIX-clean-still-excel', 'Clean messy data', (r) => r.count === 5 && r.category === 'excel' && r.sub === 'clean');
 
 // --- "Verified-5 Live" rebuild (26 Dec 2026): hero demo + share loop ---
 // The hero demo is the REAL Excel-formula Verified-5, not a mock: its #1

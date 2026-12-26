@@ -9,7 +9,7 @@ const BANGLA_MAP = {
   'ওয়েবসাইট':'website','সাইট':'website','ভিডিও':'video','এডিট':'edit','এডিটিং':'edit',
   'ডিজাইন':'design','গ্রাফিক':'graphic','গবেষণা':'research','রিসার্চ':'research',
   'সমস্যা':'problem','সাহায্য':'','ছবি':'image','লোগো':'logo','ক্যাপশন':'captions',
-  'পেপার':'paper','চার্ট':'chart','ড্যাশবোর্ড':'dashboard','সারাংশ':'summarize',
+  'পেপার':'paper','চার্ট':'chart','ড্যাশবোর্ড':'dashboard','সারাংশ':'summarise',
   'তৈরি':'generate','বানাতে':'build','বানানো':'build','ঠিক':'fix','তথ্য':'data',
   'অনুসন্ধান':'search','লেখা':'writing','কোড':'code','প্রম্পট':'prompt',
   'সাবটাইটেল':'subtitles','থাম্বনেইল':'thumbnail','ব্যাখ্যা':'explain',
@@ -26,9 +26,9 @@ const BANGLA_MAP = {
 };
 const STOPWORDS = new Set(['problem','problems','issue','issues','ai','tool','tools','best','help','please','my','the','a','an','for','to','with','how','i','need','want','can','you','me','any','good','top','free','somossha']);
 const CAT_KW = {
-  excel: ['excel','spreadsheet','sheets','formula','csv','workbook','pivot','data','chart','dashboard'],
+  excel: ['excel','spreadsheet','sheets','formula','csv','workbook','pivot','messy','chart','dashboard'],
   website: ['website','web','webpage','wordpress','webflow','html','landing','site','seo'],
-  video: ['video','reels','shorts','captions','subtitle','clip','youtube','tiktok'],
+  video: ['video','reels','shorts','captions','subtitle','clip','youtube','tiktok','speech','transcribe','transcript'],
   design: ['design','logo','image','photo','graphic','brand','illustration','poster','thumbnail','background','presentation','slides','deck'],
   research: ['research','paper','academic','citation','scholar','survey','literature','study','pdf','note','summar','search']
 };
@@ -69,6 +69,10 @@ const GENERAL_TAGS = { // extra searchable tags per flagship name (lowercase)
   // says 'presentations' once, so slides/deck queries need the tag to lead.
   'canva': ['presentation','slides','deck','slide']
 };
+// Perf P3: hoisted module constants — the per-search Set + flattened tag
+// list used to be rebuilt inside nameTagHelpers/isTopical on every call.
+const TLD_WORDS = new Set(['com', 'org', 'net', 'io', 'ai', 'co', 'me', 'tv', 'app', 'dev', 'xyz', 'online', 'site', 'info', 'blog', 'pro', 'web']);
+const GENERAL_TAG_VALUES = Object.values(GENERAL_TAGS).flat();
 const ROMAN_BANGLA_MAP = {
   // Romanised Bangla (SF-15): visitors type Bangla in Latin letters.
   // Applied as whole-word replacement before tokenizing. Words that carry
@@ -190,26 +194,35 @@ function detectSub(cat, tokens, raw) {
 const SINGLE_KW = [...Object.values(CAT_KW).flat(), ...Object.values(SUB_KW).flat()].filter(k => !k.includes(' '));
 function isTopical(tok) {
   return SINGLE_KW.some(k => matchToken(tok, k)) ||
-    Object.values(GENERAL_TAGS).flat().some(g => g === tok);
+    GENERAL_TAG_VALUES.some(g => g === tok);
 }
 function nameTagHelpers(t) {
   const tags = GENERAL_TAGS[t.name.toLowerCase()] || [];
   // Name words, minus TLD/domain fragments: 'Nano Banana.org' split into
   // ['nano','banana','org'], and 'org' prefix-matched the token 'organize',
   // which fabricated a genuine match for 'organize my notes'. A domain
-  // suffix is not a word in the tool's name.
-  const TLD_WORDS = new Set(['com', 'org', 'net', 'io', 'ai', 'co', 'me', 'tv', 'app', 'dev', 'xyz', 'online', 'site', 'info', 'blog', 'pro']);
+  // suffix is not a word in the tool's name. 'web' is excluded too (S-P3):
+  // the 3-letter token 'web' used to match 'website' in 'Deepfakes Web'.
   const nameWords = t.name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w && !TLD_WORDS.has(w));
-  // Substring matches only count when both sides are at least 3 chars and
-  // share a PREFIX — a 1-2 letter name fragment ('io' in Veed.io, 'a' in
-  // Make-A-Video, 'r'/'o'/'b' in R.O.B.) matched almost every query and
-  // fabricated results for nonsense queries like 'asdfghjkl' (X01), and
-  // a suffix match ('transcribe' ~ 'scribe') fabricated S12.
-  const nameHas = tok => nameWords.some(w => w === tok || (w.length >= 3 && tok.length >= 3 && (w.startsWith(tok) || tok.startsWith(w))));
+  // S-P9: a name word only matches exactly, or as a PREFIX of the token
+  // (token starts with the name word) — both sides at least 4 chars.
+  // The old w.startsWith(tok) branch let 'canva' match 'canvas' in
+  // 'Content Canvas' (a false positive) and let 'web' match 'website'.
+  const nameHas = tok => nameWords.some(w => w === tok || (w.length >= 4 && tok.length >= 4 && tok.startsWith(w)));
   const tagHas = tok => tags.some(g => g === tok);
   return { nameHas, tagHas };
 }
 function isGenuine(t, tokens, cat, sub) {
+  // S-P5: a noise-removal query is never a genuine match for a tool that
+  // does not itself do noise work. No noise tool exists in the catalog
+  // today, so this yields the honest empty state; it self-heals if one
+  // is ever catalogued. Checked FIRST so the S-P10 bare-category rule
+  // below cannot resurrect noise queries as video tools.
+  if (tokens.some(tok => tok.includes('noise')) && !(((t.desc || '') + ' ' + (t.best || '')).toLowerCase().includes('noise'))) return false;
+  // S-P10: bare category query (no sub-intent) — category match alone is
+  // genuine. The fill tier disappears for bare queries; ranking is purely
+  // by score (GPTExcel #1 for bare 'Excel', Perplexity #1 for 'research').
+  if (cat && !sub && t.category === cat) return true;
   if (cat && sub && t.category === cat && t.sub === sub) return true;
   const { nameHas, tagHas } = nameTagHelpers(t);
   if (tokens.some(tagHas)) return true;
@@ -324,6 +337,33 @@ function search(query, opts = {}) {
     filled = scored.filter(x => x.t.category === cat && !inTop.has(x.t.url)).slice(0, 5 - top.length);
     top = top.concat(filled);
   }
+  // S-P4: no genuine tool at all means no answer — never present 5 fill
+  // tools as a Verified-5 for a problem nothing genuinely solves
+  // ('data' / 'data recovery' used to return 5 Excel fill tools).
+  if (genuine.length === 0) {
+    return { query, tokens, category: cat, sub, ambiguous: false, count: 0, total: 5,
+             genuineCount: 0, filledCount: 0, results: [] };
+  }
+  // S-P11: one Verified-5, one hostname — drop later duplicates of a host
+  // already used (www. normalised), backfilling from the same category so
+  // the five stay five ('website problem' had github.com twice).
+  const genuineUrls = new Set(genuine.map(x => x.t.url));
+  {
+    const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
+    const seenHosts = new Set();
+    const deduped = [];
+    for (const x of top) { const h = hostOf(x.t.url); if (seenHosts.has(h)) continue; seenHosts.add(h); deduped.push(x); }
+    if (deduped.length < 5 && cat) {
+      const usedUrls = new Set(deduped.map(x => x.t.url));
+      for (const x of scored) {
+        if (deduped.length >= 5) break;
+        if (x.t.category !== cat || usedUrls.has(x.t.url) || seenHosts.has(hostOf(x.t.url))) continue;
+        usedUrls.add(x.t.url); seenHosts.add(hostOf(x.t.url)); deduped.push(x);
+      }
+    }
+    top = deduped;
+  }
+  const genuineCount = top.filter(x => genuineUrls.has(x.t.url)).length;
   let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false }));
   // SF-13: community votes (optional voteStore from votes.js). Votes never
   // change WHICH 5 tools are shown — 'most-voted' only re-ranks the same 5,
@@ -344,7 +384,7 @@ function search(query, opts = {}) {
     }
   }
   return { query, tokens, category: cat, sub, ambiguous: false, count: results.length, total: 5,
-           genuineCount: top.length - filled.length, filledCount: filled.length,
+           genuineCount, filledCount: top.length - genuineCount,
            results };
 }
 if (require.main === module) {
