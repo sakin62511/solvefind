@@ -2904,14 +2904,6 @@
   "method": "curl+browser-fetch",
   "reason": "curl 403; platform fetcher blocks the domain by policy — no successful fetch"
  },
- "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting": {
-  "alive": true,
-  "code": 200,
-  "final": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
-  "checked_at": "2026-12-26T02:22:00+06:00",
-  "method": "browser-fetch",
-  "note": "remove.bg redirects to this Canva background-remover page; real Canva page returned by browser fetch"
- },
  "https://www.kittl.com:443/": {
   "alive": true,
   "code": 200,
@@ -4882,6 +4874,336 @@
   "code": 200,
   "final": "https://scientificfigure.com/",
   "checked_at": "2026-12-26T02:57:43+06:00",
+  "method": "curl"
+ },
+ "https://removebg.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl",
+  "note": "removebg.com redirects to Canva background remover (vendor sunset redirect); destination browser-verified alive 2026-12-26."
+ },
+ "https://layla.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://layla.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://tripplanner.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://tripplanner.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://aitinerary.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.aitinerary.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://hertripplanner.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://hertripplanner.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://tripetta.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://tripetta.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://explra.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://explra.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://memrise.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.memrise.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://mondly.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.mondly.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://hellotalk.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.hellotalk.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://preply.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://preply.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://langotalk.org": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.langotalk.org/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://lingolooper.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.lingolooper.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://lingvist.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://lingvist.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://hubspot.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.hubspot.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://close.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://close.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://pipedrive.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.pipedrive.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://salesforce.com/platform": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.salesforce.com/platform/?bc=OTH",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://attio.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://attio.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://engagebay.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.engagebay.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://streak.com/ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.streak.com/ai",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://mailchimp.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://mailchimp.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://activecampaign.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.activecampaign.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://mailerlite.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.mailerlite.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://getresponse.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.getresponse.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://klaviyo.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.klaviyo.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://omnisend.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.omnisend.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://mailmodo.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.mailmodo.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://erase.bg": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.erase.bg/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://slazzer.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.slazzer.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://clippingmagic.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://clippingmagic.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://photoscissors.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://photoscissors.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://removal.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://removal.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://clipdrop.co": {
+  "alive": true,
+  "code": 200,
+  "final": "https://clipdrop.co/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://pixian.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://pixian.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://resume.io": {
+  "alive": true,
+  "code": 200,
+  "final": "https://resume.io/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://novoresume.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://novoresume.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://kickresume.com/en": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.kickresume.com/en/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://flowcv.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://flowcv.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://rezi.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.rezi.ai/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://jobfy.io": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.jobfy.io/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://ilovepdf.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.ilovepdf.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://pdfcandy.com/edit-pdf.html": {
+  "alive": true,
+  "code": 200,
+  "final": "https://pdfcandy.com/edit-pdf.html",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://toppdf.co": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.toppdf.co/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://pdf-converter.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://pdf-converter.ai/en",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://foxit.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://www.foxit.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
+  "method": "curl"
+ },
+ "https://updf.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://updf.com/",
+  "checked_at": "2026-12-26T21:59:40+06:00",
   "method": "curl"
  }
 }

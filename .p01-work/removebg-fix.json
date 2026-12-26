@@ -1,0 +1,12 @@
+{
+ "old_url": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
+ "new_url": "https://removebg.com",
+ "limits": "removebg.com now redirects to Canva’s background remover (the vendor’s own sunset redirect). Free plan gives limited free credits.",
+ "checked": "2026-12-26",
+ "checked_at": "2026-12-26T21:59:40+06:00",
+ "http": 200,
+ "final": "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting",
+ "verified_via": "curl+browser-fetch",
+ "vr_note": "removebg.com redirects to Canva background remover (vendor sunset redirect); destination browser-verified alive 2026-12-26.",
+ "bv_note": "removebg.com redirects to this Canva background-remover page (vendor sunset redirect); real Canva page returned by browser fetch 2026-12-26."
+}

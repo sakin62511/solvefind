@@ -1,0 +1,136 @@
+PASS S01 | "Excel formula problem" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS S02 | "build a website" | cat=website sub=build n=5 | Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI
+PASS S03 | "edit a video" | cat=video sub=edit n=5 | CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside
+PASS S04 | "summarize a pdf" | cat=research sub=summarize n=5 | ChatPDF ; AskYourPDF ; Humata ; Explainpaper ; Scholarcy
+PASS S05 | "make a logo" | cat=design sub=logo n=5 | LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker
+PASS S06 | "remove noise from audio" | cat=null sub=null n=0 | 
+PASS S07 | "translate document" | cat=null sub=null n=0 | 
+PASS S08 | "make a presentation" | cat=design sub=social n=5 | Canva ; Kittl ; VistaCreate ; Microsoft Designer ; Khroma
+PASS S09 | "remove background from photo" | cat=design sub=photo n=5 | Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI
+PASS S10 | "find research papers" | cat=research sub=papers n=5 | Connected Papers ; Research Rabbit ; Elicit ; Consensus ; Semantic Scholar
+PASS S11 | "automate repetitive Excel work" | cat=excel sub=automate n=5 | Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel
+PASS S12 | "speech to text transcribe audio" | cat=video sub=captions n=5 | Veed.io ; Submagic ; Captions ; VideoToTextAI ; VideoText
+PASS S08b | "make slides for a talk" | cat=design sub=social n=5 | Canva ; Kittl ; VistaCreate ; Microsoft Designer ; Khroma
+PASS S08c | "create a deck" | cat=design sub=social n=5 | Canva ; VistaCreate ; Kittl ; Microsoft Designer ; Khroma
+PASS S04b | "ask questions from a pdf" | cat=research sub=summarize n=5 | AskYourPDF ; ChatPDF ; Humata ; Explainpaper ; Scholarcy
+PASS S12b | "transcribe my video" | cat=video sub=captions n=5 | Veed.io ; Submagic ; Captions ; VideoToTextAI ; VideoText
+PASS NOISE1 | "remove noise from video audio" | cat=video sub=null n=0 | 
+PASS NOISE2 | "speech to text from my video" | cat=video sub=captions n=5 | Veed.io ; Submagic ; Captions ; VideoToTextAI ; VideoText
+PASS NAME1 | "canva" | cat=null sub=null n=1 | Canva
+PASS NAME2 | "chatgpt" | cat=null sub=null n=5 | ChatGPT ; ChatGPT+ Google Sheet ; ChatGPT for YouTube ; ChatGPT Search ; Bing Chat
+PASS CHIP1 | "prompt engineering problem" | cat=null sub=null n=5 | ChatGPT ; Perplexity ; NotebookLM ; You.com ; Claude
+PASS DOC1 | "summarize a document" | cat=research sub=summarize n=5 | AskYourPDF ; Unriddle ; Humata ; Explainpaper ; Scholarcy
+PASS BN01 | "এক্সেল ফর্মুলা সমস্যা" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS BN02 | "ছবির ব্যাকগ্রাউন্ড সরানো" | cat=design sub=photo n=5 | Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI
+PASS BN03 | "ভিডিও এডিট" | cat=video sub=edit n=5 | CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside
+PASS BN04 | "ওয়েবসাইট বানাতে" | cat=website sub=build n=5 | Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI
+PASS BN05 | "লোগো তৈরি" | cat=design sub=logo n=5 | LogoAI ; Looka ; Brandmark ; Designs.ai ; AILogoGenerator
+PASS BN06 | "পিডিএফ সারাংশ" | cat=research sub=summarize n=5 | ChatPDF ; AskYourPDF ; Humata ; Genei ; Unriddle
+PASS BN06b | "PDF সারাংশ" | cat=research sub=summarize n=5 | ChatPDF ; AskYourPDF ; Humata ; Genei ; Unriddle
+PASS BN07 | "গবেষণা পেপার" | cat=research sub=papers n=5 | Connected Papers ; Research Rabbit ; Consensus ; Litmaps ; SciSpace
+PASS BN08 | "ভিডিও ক্যাপশন" | cat=video sub=captions n=5 | Captions ; Submagic ; Veed.io ; I Love Captions ; EazyCaptions
+PASS BN09 | "সোশ্যাল মিডিয়া পোস্ট ডিজাইন" | cat=design sub=social n=5 | Microsoft Designer ; Canva ; Kittl ; VistaCreate ; Placeit
+PASS BN10 | "এক্সেল ড্যাশবোর্ড চার্ট" | cat=excel sub=dashboard n=5 | Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI
+PASS BN11 | "ওয়েবসাইটের এসইও" | cat=website sub=seo n=5 | CrakSEO Search Console MCP ; PageGenie ; LogNorm ; MyClever AI Website Builder ; Vercel v0
+PASS BN12 | "স্প্রেডশিটের ডেটা পরিষ্কার করতে চাই" | cat=excel sub=clean n=5 | SheetAI ; Arcwise AI ; AskCSV ; Ajelix ; Rows
+PASS BN13 | "অডিও থেকে নয়েজ সরাতে চাই" | cat=null sub=null n=0 | 
+PASS BN14 | "ডকুমেন্ট অনুবাদ করতে চাই" | cat=null sub=null n=0 | 
+PASS N-excel-formula | "Excel formula problem" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS N-excel-clean | "clean messy Excel spreadsheet" | cat=excel sub=clean n=5 | SheetAI ; Arcwise AI ; AskCSV ; AI Excel Translator ; Excel Master
+PASS N-excel-dashboard | "Excel dashboard chart" | cat=excel sub=dashboard n=5 | Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI
+PASS N-excel-automate | "automate repetitive Excel work" | cat=excel sub=automate n=5 | Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel
+PASS N-website-build | "build a website" | cat=website sub=build n=5 | Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI
+PASS N-website-fix | "fix my broken website" | cat=website sub=fix n=5 | Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine
+PASS N-website-seo | "website SEO ranking" | cat=website sub=seo n=5 | CrakSEO Search Console MCP ; PageGenie ; LogNorm ; MyClever AI Website Builder ; Vercel v0
+PASS N-website-design | "redesign my website" | cat=website sub=design n=5 | Uizard ; Landing AI ; BiglyPage ; Wib AI ; Landing Genie
+PASS N-video-edit | "edit a video" | cat=video sub=edit n=5 | CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside
+PASS N-video-captions | "add captions to video" | cat=video sub=captions n=5 | Captions ; Submagic ; Veed.io ; I Love Captions ; EazyCaptions
+PASS N-video-generate | "generate video from text" | cat=video sub=generate n=5 | Runway ; InVideo ; Luma Dream Machine ; HeyGen ; Synthesia
+PASS N-video-repurpose | "repurpose video into clips" | cat=video sub=repurpose n=5 | Munch ; OpusClip ; Vizard ; BityClips ; AiClips.co
+PASS N-design-logo | "make a logo" | cat=design sub=logo n=5 | LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker
+PASS N-design-image | "generate an image" | cat=design sub=image n=5 | Stockimg AI ; Midjourney ; Leonardo AI ; Ideogram ; Adobe Firefly
+PASS N-design-social | "design social media post" | cat=design sub=social n=5 | Microsoft Designer ; Canva ; Kittl ; VistaCreate ; Placeit
+PASS N-design-photo | "remove background from photo" | cat=design sub=photo n=5 | Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI
+PASS N-research-papers | "find research papers" | cat=research sub=papers n=5 | Connected Papers ; Research Rabbit ; Elicit ; Consensus ; Semantic Scholar
+PASS N-research-summarize | "summarize a pdf" | cat=research sub=summarize n=5 | ChatPDF ; AskYourPDF ; Humata ; Explainpaper ; Scholarcy
+PASS N-research-search | "search for answers" | cat=research sub=search n=5 | Perplexity ; You.com ; Arc Search ; Arcmira: YouTube Transcript Search ; Brave Search
+PASS N-research-notes | "organize my notes" | cat=research sub=notes n=5 | NotebookLM ; LibreAI ; Genei ; Perplexity ; Elicit
+PASS LBL1 | "Clean messy data" | cat=excel sub=clean n=5 | SheetAI ; Arcwise AI ; AskCSV ; Ajelix ; Rows
+PASS LBL2 | "SEO & ranking" | cat=website sub=seo n=5 | CrakSEO Search Console MCP ; PageGenie ; LogNorm ; Vercel v0 ; Lovable
+PASS LBL3 | "Charts & dashboards" | cat=excel sub=dashboard n=5 | Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI
+PASS GRD1 | "clean up video" | cat=video sub=null n=5 | InVideo ; Wisecut ; Veed.io ; CapCut ; Descript
+PASS X01 | "asdfghjkl" | cat=null sub=null n=0 | 
+PASS X02 | "   " | cat=null sub=null n=0 | 
+PASS X03 | "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" | cat=null sub=null n=0 | 
+PASS X04 | "asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl asdfghjkl" | cat=null sub=null n=0 | 
+PASS X05 | "" | cat=null sub=null n=0 | 
+PASS V01 | "EXCEL FORMULA PROBLEM" | identical Verified-5
+PASS V02 | "  excel   formula   problem  " | identical Verified-5
+PASS V03 | "Excel Formula Problem" | identical Verified-5
+PASS SF04a | "Clean messy data" | cat=excel sub=clean n=5 | SheetAI ; Arcwise AI ; AskCSV ; Ajelix ; Rows
+PASS SF04b | "automate repetitive Excel work" | cat=excel sub=automate n=5 | Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel
+PASS SF04c | "SEO & ranking" | cat=website sub=seo n=5 | CrakSEO Search Console MCP ; PageGenie ; LogNorm ; Vercel v0 ; Lovable
+PASS SF04d | "organize my notes" | cat=research sub=notes n=5 | NotebookLM ; LibreAI ; Genei ; Perplexity ; Elicit
+PASS SF04e | "make a logo" | cat=design sub=logo n=5 | LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker
+PASS SF04f | "remove background from photo" | cat=design sub=photo n=5 | Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI
+PASS SF14a | "Excel problem" | cat=excel sub=formula n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Claude ; AI Excel Translator
+PASS SF14b | "video problem" | cat=video sub=edit n=5 | CapCut ; Descript ; Kapwing ; Animoto ; Clipchamp
+PASS SF14c | "website problem" | cat=website sub=fix n=5 | Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine
+PASS SF14d | "Excel formula problem" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS SF14e | "clean up video" | cat=video sub=null n=5 | InVideo ; Wisecut ; Veed.io ; CapCut ; Descript
+PASS SF14f | "design problem" | cat=design sub=photo n=5 | Remove.bg ; Pixlr ; Fotor ; Flair AI ; Pebblely
+PASS SF14g | "research problem" | cat=research sub=search n=5 | Perplexity ; You.com ; Deep Research ; ResearchGate ; Matrices
+PASS SF15a | "excel somossha" | cat=excel sub=formula n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Claude ; AI Excel Translator
+PASS SF15b | "excel somossa" | cat=excel sub=formula n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Claude ; AI Excel Translator
+PASS SF15c | "amar excel formula kaj korche na" | cat=excel sub=formula n=5 | ChatGPT ; GPTExcel ; Formula Bot ; Claude ; AI Excel Translator
+PASS SF15d | "excel somossha formula" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS SF19a | freeOnly Excel formula: n=5, all free=true
+PASS SF19b | freeOnly logo: n=0 (honest empty — no actually-free logo tool exists)
+PASS SF19c | unverified tools claiming a free tier/trial: 0
+PASS SF19d | free counts: true=98 false=15 unverified=625 total=738
+PASS SF13a | votes.json seed honest: 738 entries, all zero, totalVotes=0
+PASS SF13b | toggle on: LogoAI count=1
+PASS SF13c | toggle off: LogoAI count=0
+PASS SF13d | communityPick with no votes is null (no fake badge)
+PASS SF13e | communityPick after one vote: Looka
+PASS SF13f | most-voted re-ranks the SAME 5, voted tool first
+PASS SF13g | leaderboard empty until somebody votes (no manufactured entries)
+PASS SF13h | leaderboard after one vote: 1 entry, Looka (1)
+PASS SF13i | search with voteStore: most-voted first, communityPick flagged, votes attached
+PASS SF01a | tools without verified/checked/http: 0 of 738
+PASS SF01b | verified===true tools with stored HTTP != 200: 0
+PASS SF01c | unverified tools in Verified-5 across 5 probe queries: 0
+PASS SF11a | verify-results.json alignment: 738 records vs 738 tools (extra 0, missing 0)
+PASS SF11b | verify records without checked_at: 0; junk finals marked alive: 0
+PASS FIX-excel-bare | "Excel" | cat=excel sub=null n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Coefficient ; Numerous.ai
+PASS FIX-excel-bn | "এক্সেল সমস্যা" | cat=excel sub=formula n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Claude ; AI Excel Translator
+PASS FIX-excel-roman | "excel somossa" | cat=excel sub=formula n=5 | GPTExcel ; ChatGPT ; Formula Bot ; Claude ; AI Excel Translator
+PASS FIX-research-bare | "research" | cat=research sub=null n=5 | Perplexity ; Research Rabbit ; You.com ; Consensus ; Litmaps
+PASS FIX-website-bare | "website" | cat=website sub=null n=5 | Vercel v0 ; Framer ; Wix AI ; Webflow ; Uizard
+PASS FIX-canva-only | "canva" | cat=null sub=null n=1 | Canva
+PASS FIX-speech | "speech to text" | cat=video sub=captions n=5 | Veed.io ; Submagic ; Captions ; VideoToTextAI ; VideoText
+PASS FIX-data | "data" | cat=null sub=null n=0 | 
+PASS FIX-data-recovery | "data recovery" | cat=null sub=null n=0 | 
+PASS FIX-noise-video | "remove noise from video audio" | cat=video sub=null n=0 | 
+PASS FIX-noise-bn | "অডিও থেকে নয়েজ সরানো" | cat=null sub=null n=0 | 
+PASS FIX-dedup | "website problem" | cat=website sub=fix n=5 | Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine
+PASS FIX-clean-still-excel | "Clean messy data" | cat=excel sub=clean n=5 | SheetAI ; Arcwise AI ; AskCSV ; Ajelix ; Rows
+PASS DEMO1 | "Excel formula problem" | cat=excel sub=formula n=5 | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+PASS LINK1 | answer link round-trip: https://solvefind.example/?q=Excel%20formula%20problem -> q="Excel formula problem", identical Verified-5=true
+PASS LINK2 | Bangla answer link round-trip: https://solvefind.example/?q=%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A7%87%E0%A6%B2%20%E0%A6%B8%E0%A6%AE%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%BE -> identical Verified-5=true
+PASS P01A | travel|trip-planning: 6 verified (want 6) — Layla AI, Tripplanner AI, Aitinerary, Her Trip Planner, Tripetta, Explra
+PASS P01B | language|learn: 7 verified (want 7) — Memrise, Mondly, HelloTalk, Preply, Langotalk, LingoLooper, Lingvist
+PASS P01C | business|crm: 7 verified (want 7) — HubSpot, Close, Pipedrive, Salesforce, Attio, EngageBay, Streak
+PASS P01D | email|automation: 7 verified (want 7) — Mailchimp, ActiveCampaign, MailerLite, GetResponse, Klaviyo, Omnisend, Mailmodo
+PASS P01E | design|background: 7 verified (want 7) — Erase.bg, Slazzer, Clipping Magic, PhotoScissors, Removal.ai, Clipdrop, Pixian.AI
+PASS P01F | business|resume: 6 verified (want 6) — Resume.io, Novoresume, Kickresume, FlowCV, Rezi, Jobfy
+PASS P01G | research|pdf: 6 verified (want 6) — iLovePDF, PDFCandy, TopPDF, PDF Converter, Foxit, UPDF
+PASS P01H | Remove.bg URL=https://removebg.com verified=true http=200 limits mention Canva redirect=true
+PASS P01I | verified-flag sync: extended-only=4 (lansiai.com, youtube-to-chatbot.streamlit.app/-/login, sora.com, freepik.com) tools-only=0
+PASS P01J | promoted tools with exactly one verified extended row (matching cat/sub/free): 46/46
+PASS P01J2 | pre-existing mixed-flag duplicate canons in extended catalog: 162 (none is a promoted tool: true)
+PASS P01K | duplicate verified URLs in tools.json: 0
+PASS P01L | 'remove background from photo' still returns the design|photo Verified-5 incl. Remove.bg, no design|background leak
+PASS P01M | tools.json: 738 records, 733 verified (was 692 / 687)
+
+134 passed, 0 failed

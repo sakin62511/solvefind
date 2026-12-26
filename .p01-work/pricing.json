@@ -1,0 +1,702 @@
+{
+ "trip": [
+  {
+   "name": "Layla AI",
+   "url": "https://layla.ai",
+   "pricing_url": "https://layla.ai/pricing",
+   "pricing_http": 429,
+   "pricing_final": "https://layla.ai/pricing",
+   "text_len": 180,
+   "free_mentions": 0,
+   "evidence": []
+  },
+  {
+   "name": "Tripplanner AI",
+   "url": "https://tripplanner.ai",
+   "pricing_url": "https://tripplanner.ai",
+   "pricing_http": 200,
+   "pricing_final": "https://tripplanner.ai/",
+   "text_len": 13198,
+   "free_mentions": 3,
+   "evidence": [
+    "ries The real power of an AI trip planner is combining structure with freedom. With Layla.ai , every itinerary is designed to keep your trip org",
+    "e trips include national parks, road trips, and secondary cities with free attractions. All-inclusive packages can also save on meals and activi",
+    "x27;s Amalfi Coast. Trip Planner AI Turn your next trip into a hassle-free experience with Trip Planner AI. Legal Terms and Conditions Privacy P"
+   ]
+  },
+  {
+   "name": "Aitinerary",
+   "url": "https://aitinerary.ai",
+   "pricing_url": "https://aitinerary.ai/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.aitinerary.ai/sign-in?redirect_url=https%3A%2F%2Fwww.aitinerary.ai%2Fpricing",
+   "text_len": 36,
+   "free_mentions": 0,
+   "evidence": []
+  },
+  {
+   "name": "Her Trip Planner",
+   "url": "https://hertripplanner.ai",
+   "pricing_url": "https://hertripplanner.ai/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://hertripplanner.ai/pricing",
+   "text_len": 2428,
+   "free_mentions": 1,
+   "evidence": [
+    "adventures.\" J Jenny Cato \"Her Trip Planner made my recent trip worry-free. Personalized safety reports and seamless planning, it's a woman trav"
+   ]
+  },
+  {
+   "name": "Tripetta",
+   "url": "https://tripetta.com",
+   "pricing_url": "https://tripetta.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://tripetta.com/pricing",
+   "text_len": 206,
+   "free_mentions": 0,
+   "evidence": []
+  },
+  {
+   "name": "Explra",
+   "url": "https://explra.com",
+   "pricing_url": "https://explra.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://explra.com/pricing",
+   "text_len": 4383,
+   "free_mentions": 1,
+   "evidence": [
+    "ate your plan once its generated. Dont like all the suggestions, feel free to swap and update whatever you nee and add your own must see destina"
+   ]
+  }
+ ],
+ "language": [
+  {
+   "name": "Memrise",
+   "url": "https://memrise.com",
+   "pricing_url": "https://memrise.com",
+   "pricing_http": 200,
+   "pricing_final": "https://www.memrise.com/",
+   "text_len": 10227,
+   "free_mentions": 1,
+   "evidence": [
+    "ser than you think. How much does it cost? You can start learning for free. Our paid plan unlocks extra features, but building confidence doesn\u2019"
+   ]
+  },
+  {
+   "name": "Mondly",
+   "url": "https://mondly.com",
+   "pricing_url": "https://mondly.com",
+   "pricing_http": 200,
+   "pricing_final": "https://www.mondly.com/",
+   "text_len": 4405,
+   "free_mentions": 4,
+   "evidence": [
+    "Mondly - Learn Languages Online for Free Languages Mondly About us Blog Login Start Learning Start Learning Mo",
+    "iscounts Affiliate Program Contact About us Login Learn languages for free 41 languages from your native language. Anytime, anywhere, on any dev",
+    "etain top talent Boost productivity and internal collaboration Book a Free Demo Language learning backed by unparalleled global research Mondly",
+    "Mondly Blog News Pricing Student &amp; graduate discounts Comparison Free &amp; Premium Mondly Reviews Languages Methodology Learn More Learn E"
+   ]
+  },
+  {
+   "name": "HelloTalk",
+   "url": "https://hellotalk.com",
+   "pricing_url": "https://hellotalk.com",
+   "pricing_http": 200,
+   "pricing_final": "https://www.hellotalk.com/",
+   "text_len": 5357,
+   "free_mentions": 3,
+   "evidence": [
+    "ad Talk to the World Find language exchange partners and practice for free by chatting with native speakers around the world. I want to practice",
+    "er Talk to the World Find language exchange partners and practice for free by chatting with native speakers around the world. Chat with millions",
+    "und the world. Chat with millions of native speakers Scan to download free app Ready to Practice a Language? Download HelloTalk or find a langua"
+   ]
+  },
+  {
+   "name": "Preply",
+   "url": "https://preply.com",
+   "pricing_url": "https://preply.com",
+   "pricing_http": 200,
+   "pricing_final": "https://preply.com/",
+   "text_len": 6205,
+   "free_mentions": 2,
+   "evidence": [
+    "ion at a time. Lessons you\u2019ll love. Guaranteed. Try another tutor for free if you\u2019re not satisfied. Become a tutor Earn money sharing your exper",
+    "ons and Answers Student discount Refer a friend Test your English for free Test your vocab Preply discounts Preply Subscription FOR TUTORS Becom"
+   ]
+  },
+  {
+   "name": "Langotalk",
+   "url": "https://langotalk.org",
+   "pricing_url": "https://langotalk.org",
+   "pricing_http": 200,
+   "pricing_final": "https://www.langotalk.org/",
+   "text_len": 9800,
+   "free_mentions": 7,
+   "evidence": [
+    "sonal AI Language Tutor How it works Reviews Pricing Log in Start for free Your personal AI tutor for any language. Langotalk is the fastest way",
+    "our mistakes, filling your gaps, and guiding every session. Start for free How it works 4.6 on the App Store 1.1K ratings \u3053\u3093\u306b\u3061\u306f\uff01\u4eca\u65e5\u306f\u3069\u3046\u3060\u3063\u305f\uff1f Hi! Ho",
+    "l feedback. \u201d M Muffintop Mike App Store FAQ Questions, answered. The free trial, plans and how Langa teaches. Still curious? Write to us . How",
+    "lans and how Langa teaches. Still curious? Write to us . How does the free trial work? The yearly plan starts with a 7-day free trial. You get f",
+    "s . How does the free trial work? The yearly plan starts with a 7-day free trial. You get full access straight away and you won&#x27;t be charge",
+    "ork better than occasional long sessions. Langa\u2019s ready when you are. Free to start. Your first conversation takes about a minute. Start for fre"
+   ]
+  },
+  {
+   "name": "LingoLooper",
+   "url": "https://lingolooper.com",
+   "pricing_url": "https://lingolooper.com",
+   "pricing_http": 200,
+   "pricing_final": "https://www.lingolooper.com/",
+   "text_len": 20000,
+   "free_mentions": 6,
+   "evidence": [
+    "guages Progress &amp; scores Privacy &amp; community Is LingoLooper a free app? LingoLooper is free to download, and you can try your first conv",
+    "res Privacy &amp; community Is LingoLooper a free app? LingoLooper is free to download, and you can try your first conversations without creatin",
+    "the app. Depending on your country and app store offer, you may see a free trial, and the trial length can vary. The exact price, trial, and ren",
+    "for a subscription so LingoLooper can stay premium, reliable, and ad-free. We want a premium learning experience that stays accessible to every",
+    "than one language at a time? Absolutely. With LingoLooper you&#39;re free to learn as many languages as you like. Your ambition is the only lim",
+    "on form. Apply to create Speak Speak without fear Unlimited, judgment-free speaking practice whenever you&#39;re ready. Download on the App Stor"
+   ]
+  },
+  {
+   "name": "Lingvist",
+   "url": "https://lingvist.com",
+   "pricing_url": "https://lingvist.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://lingvist.com/pricing/",
+   "text_len": 4895,
+   "free_mentions": 14,
+   "evidence": [
+    "iption: Annual Best value! Monthly Lingvist for Business Try Lingvist free before you subscribe &mdash; Get access to AI-powered language learni",
+    "stry &mdash; &mdash; Customer Support Annual Best value! Try Lingvist free before you subscribe Get access to AI-powered language learning, smar",
+    "ecific to your industry &mdash; Customer Support Monthly Try Lingvist free before you subscribe &mdash; Get access to AI-powered language learni",
+    "industry &mdash; Customer Support Lingvist for Business Try Lingvist free before you subscribe Get access to AI-powered language learning, smar",
+    "ngvist before you subscribe. Try and subscribe later FAQs Is Lingvist free? Lingvist is a subscription based app. However, there\u2019s a trial perio",
+    "t when you choose the 12-month subscription. Do I have to pay for the free trial? No, we won\u2019t charge you for the period of the free trial. What"
+   ]
+  }
+ ],
+ "crm": [
+  {
+   "name": "HubSpot",
+   "url": "https://hubspot.com",
+   "pricing_url": "https://hubspot.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.hubspot.com/pricing",
+   "text_len": 17,
+   "free_mentions": 0,
+   "evidence": []
+  },
+  {
+   "name": "Close",
+   "url": "https://close.com",
+   "pricing_url": "https://close.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://close.com/pricing",
+   "text_len": 23894,
+   "free_mentions": 19,
+   "evidence": [
+    "anded=true]>&amp;]:text-brand\" data-astro-cid-rp6h3a4z>Log in Try for free Try for free Product Communication Email, calls, and SMS \u2014 one inbox",
+    "amp;]:text-brand\" data-astro-cid-rp6h3a4z>Log in Try for free Try for free Product Communication Email, calls, and SMS \u2014 one inbox AI Agents Bet",
+    "s What&#39;s new in Close Help Center Docs, FAQs, and how-tos Try for free Demo Already a customer? Log in 4.7 rating across 2,000+ G2 reviews C",
+    "price $9 /mo $19 /mo Billed monthly \u00b7 Save $120/yr annually Try Close free with Solo Includes Built-in Calling, Email &amp; SMS Reach prospects",
+    "tools with MCP Connect Claude, ChatGPT, Grok, and more. Includes 500 free AI credits/month Essentials For teams selling together. Regular month",
+    "mo $49 /user/mo Billed monthly \u00b7 Save $168/user/yr annually Try Close free with Essentials Everything in Solo, plus Unlimited users &amp; leads"
+   ]
+  },
+  {
+   "name": "Pipedrive",
+   "url": "https://pipedrive.com",
+   "pricing_url": "https://pipedrive.com/pricing",
+   "pricing_http": 403,
+   "pricing_final": "https://www.pipedrive.com/en/pricing",
+   "text_len": 680,
+   "free_mentions": 0,
+   "evidence": []
+  },
+  {
+   "name": "Salesforce",
+   "url": "https://salesforce.com/platform",
+   "pricing_url": "https://salesforce.com/platform",
+   "pricing_http": 200,
+   "pricing_final": "https://www.salesforce.com/platform/?bc=OTH",
+   "text_len": 4751,
+   "free_mentions": 1,
+   "evidence": [
+    "Catch up on all the innovation from Dreamforce. Learn more Start your free trial. Get started with Salesforce Development in a secure, non-produ"
+   ]
+  },
+  {
+   "name": "Attio",
+   "url": "https://attio.com",
+   "pricing_url": "https://attio.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://attio.com/pricing",
+   "text_len": 13253,
+   "free_mentions": 76,
+   "evidence": [
+    "gineering blog Careers Developers Customers Pricing Sign in Start for free Open Attio Revenue around the clock. Start for free with plans for ev",
+    "Sign in Start for free Open Attio Revenue around the clock. Start for free with plans for every stage of growth, whether startup or enterprise.",
+    "enterprise. Monthly Annual Save 20% with annual billing Prices in USD Free For individuals to get started with Attio. $ 0 0 Up to 3 seats. Start",
+    "individuals to get started with Attio. $ 0 0 Up to 3 seats. Start for free Get started with: Ask Attio, your personal agent Self-builds from ema",
+    "/workspace Includes 1 seat. Add seats for $44 $35 /mo each. Start for free Everything in Free, and: More Ask Attio usage than Free Email sharing",
+    "1 seat. Add seats for $44 $35 /mo each. Start for free Everything in Free, and: More Ask Attio usage than Free Email sharing and AI summaries S"
+   ]
+  },
+  {
+   "name": "EngageBay",
+   "url": "https://engagebay.com",
+   "pricing_url": "https://engagebay.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.engagebay.com/pricing/all-in-one",
+   "text_len": 20168,
+   "free_mentions": 35,
+   "evidence": [
+    "CRM Pricing Plans: Free to $119.99/User/Month | EngageBay --> --> --> \u00d7 English English --> -",
+    "RM Bay Service Bay Marketing Automation AI Email Marketing AI Chatbot Free Helpdesk Free Live Chat Software Landing Pages Email Sequences OpenAI",
+    "Bay Marketing Automation AI Email Marketing AI Chatbot Free Helpdesk Free Live Chat Software Landing Pages Email Sequences OpenAI WhatsApp Mess",
+    "ations Contact Segmentation Site Messaging Workflow Email A/B Testing Free CRM 360 Degree Customer View Appointment Scheduling Software Contact",
+    "Sales CRM Lead Scoring CRM Telephony Lead Management Deal Management Free Live Chat Software Free Helpdesk Service Automations Canned Responses",
+    "CRM Telephony Lead Management Deal Management Free Live Chat Software Free Helpdesk Service Automations Canned Responses Support Groups Custom T"
+   ]
+  },
+  {
+   "name": "Streak",
+   "url": "https://streak.com/ai",
+   "pricing_url": "https://streak.com/ai",
+   "pricing_http": 200,
+   "pricing_final": "https://www.streak.com/ai",
+   "text_len": 8736,
+   "free_mentions": 3,
+   "evidence": [
+    "how Streak appears across your inbox. Pricing Get a demo Get started Free to try First time using Streak? New user I haven\u2019t set up a Streak ac",
+    "g the meter. Let AI handle the CRM busywork for you Start your 14-day free trial today. Contact us Try for free Manage sales and customer relati",
+    "sywork for you Start your 14-day free trial today. Contact us Try for free Manage sales and customer relationships directly inside Gmail. Get a"
+   ]
+  }
+ ],
+ "email": [
+  {
+   "name": "Mailchimp",
+   "url": "https://mailchimp.com",
+   "pricing_url": "https://mailchimp.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://mailchimp.com/pricing/marketing/",
+   "text_len": 28624,
+   "free_mentions": 72,
+   "evidence": [
+    "Portugu\u00eas DE Deutsch IT Italiano Get a demo: +1 (800) 315-5939 Start Free Trial Log In Start Free Trial Hi, %s Account Audience Campaigns Accou",
+    "Italiano Get a demo: +1 (800) 315-5939 Start Free Trial Log In Start Free Trial Hi, %s Account Audience Campaigns Account Log Out Mailchimp Hom",
+    "ccount Audience Campaigns Account Log Out Mailchimp Home Log In Start Free Trial Email Marketing Email Marketing Email &amp; SMS Transactional E",
+    "; SMS Transactional Email Marketing Email &amp; SMS Transactional Try free Save 15% on 10,000+ contacts Try our Standard plan for free ! Find ou",
+    "ional Try free Save 15% on 10,000+ contacts Try our Standard plan for free ! Find out why customers see up to 27x ROI* using the Standard plan w",
+    "with a 14-day trial\u2020. Cancel or downgrade to our Essentials or basic Free plans at any time. Find out why customers see up to 27x ROI* using th"
+   ]
+  },
+  {
+   "name": "ActiveCampaign",
+   "url": "https://activecampaign.com",
+   "pricing_url": "https://activecampaign.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.activecampaign.com/pricing",
+   "text_len": 22816,
+   "free_mentions": 10,
+   "evidence": [
+    "ng Demo English EN Portugu\u00eas Fran\u00e7ais Italiano Deutsch Espa\u00f1ol Search Free trial Log in Platform &nbsp; Platform Channels &amp; Apps &nbsp; Chan",
+    "ng Demo English EN Portugu\u00eas Fran\u00e7ais Italiano Deutsch Espa\u00f1ol Log in Free trial Menu Request a&nbsp;Demo Get 1\u2011on\u20111 time with an expert Book a",
+    "your goals. Request a demo Active intelligence application being used Free services to help every growing business No matter what plan you choos",
+    "e you a full refund if you\u2019re not satisfied after 30 days. Start your free trial See details Frequently asked questions Discover answers to some",
+    "our help page . Ready to take ActiveCampaign for a&nbsp;spin? Try it free for 14 days. .cta-blocks]:w-full flex justify-center text-center lg:j",
+    "-full flex justify-center text-center lg:justify-start lg:text-left\"> Free 14-day trial with email sign-up Work email Get started Join thousands"
+   ]
+  },
+  {
+   "name": "MailerLite",
+   "url": "https://mailerlite.com",
+   "pricing_url": "https://mailerlite.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.mailerlite.com/pricing",
+   "text_len": 26682,
+   "free_mentions": 32,
+   "evidence": [
+    "bility. Grow revenue Appointment booking New All you need to schedule free and paid 1:1 or group calls. Digital products Sell e-books, downloads",
+    "sions Boost your email skills with live webinars, workshops and Q&As. Free resources and tools Access free tools and resources designed to help",
+    "th live webinars, workshops and Q&As. Free resources and tools Access free tools and resources designed to help your business succeed. Integrati",
+    "bility. Grow revenue Appointment booking New All you need to schedule free and paid 1:1 or group calls. Digital products Sell e-books, downloads",
+    "subscribers Unlimited monthly emails Live chat & email support Start free trial No credit card required. Power up your plan with: Unlimited aut",
+    "Live chat &amp; email support' : 'Email support'\">Email support Start free trial No credit card required. Level up to Comfort with: 50 automatio"
+   ]
+  },
+  {
+   "name": "GetResponse",
+   "url": "https://getresponse.com",
+   "pricing_url": "https://getresponse.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.getresponse.com/pricing",
+   "text_len": 22650,
+   "free_mentions": 26,
+   "evidence": [
+    "esponse Find the revenue already sitting in your customer base. Get a free ecommerce audit Product Lifecycle automation for ecommerce Ecommerce",
+    "s W\u00fcrth MODYF All customer stories Pricing Log in Book a demo Sign up free Get a free ecommerce audit Log in Sign up free Book a demo Product Ec",
+    "YF All customer stories Pricing Log in Book a demo Sign up free Get a free ecommerce audit Log in Sign up free Book a demo Product Ecommerce mar",
+    "in Book a demo Sign up free Get a free ecommerce audit Log in Sign up free Book a demo Product Ecommerce marketing Marketing automation Email ma",
+    "ds. $ 19 /mo $ 15 .58 /mo Paid annually, save up to $ 41 a year Start free trial Includes: Unlimited monthly email sends AI-powered content gene",
+    "stom automation workflow Landing page builder Signup forms and popups Free custom domain on yearly plan MOST POPULAR Marketer For marketers and"
+   ]
+  },
+  {
+   "name": "Klaviyo",
+   "url": "https://klaviyo.com",
+   "pricing_url": "https://klaviyo.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.klaviyo.com/pricing",
+   "text_len": 33017,
+   "free_mentions": 23,
+   "evidence": [
+    "Klaviyo Pricing | Start Free with Email &amp; SMS Skip to main content Products The Autonomous B2C",
+    "with Experts Support overview Professional services Partner directory Free tools AI prompt library AI skill library Flows template library Free",
+    "Free tools AI prompt library AI skill library Flows template library Free sign-up form builder Email marketing templates 2027 marketing calenda",
+    "ght for you. Email is included with every plan. Jump to section Plans Free Email &amp; Marketing Build your own plan Email Mobile messages Custo",
+    "erprise support Custom pricing Total: $20 \ud83c\uddfa\ud83c\uddf8 USD View breakdown Plans Free Email &amp; Marketing Build your own plan Marketing Email Mobile mess",
+    "eting plans Choose the plan that&#x27;s right for you. \ud83c\uddfa\ud83c\uddf8 USD Klaviyo free plan Up to 250 active profiles and 500 emails per month Start for fre"
+   ]
+  },
+  {
+   "name": "Omnisend",
+   "url": "https://omnisend.com",
+   "pricing_url": "https://omnisend.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.omnisend.com/pricing/",
+   "text_len": 35148,
+   "free_mentions": 34,
+   "evidence": [
+    "tion Integrations Resources Help center Agency partners Support Start free Request demo Log in Main meniu CHANNELS All features Omnisend\u2019s full",
+    "cuts Omnisend AI Segmentation Reporting Channels Social Capture Start free Request demo Log in Main meniu MIGRATE EASILY Migrate from Klaviyo Fr",
+    "ee Request demo Log in Main meniu MIGRATE EASILY Migrate from Klaviyo Free 5-day migration. Up to 35%* smaller invoice. Same powerful features.",
+    "and templates and whole setup. You just show up when it's done. Start free Request demo Log in Main meniu Explore integrations With over 400+ pr",
+    "pture Loyalty & rewards Advertising Email builder Subscriptions Start free Request demo Log in Main meniu LEARN & GROW YOUR BUSINESS Blog Email",
+    "tories NEED HELP? Help center Contact us Support Hire a partner Start free Request demo Log in Help center Support Agency partners Log in Featur"
+   ]
+  },
+  {
+   "name": "Mailmodo",
+   "url": "https://mailmodo.com",
+   "pricing_url": "https://mailmodo.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.mailmodo.com/pricing/",
+   "text_len": 10981,
+   "free_mentions": 8,
+   "evidence": [
+    "emplates Email Flows Ebooks &amp; Reports Marketing Videos Newsletter Free Tools See More Resources -&gt; Help Help Docs API Docs Email Us Email",
+    "re Resources -&gt; Help Help Docs API Docs Email Us Email Masterclass FREE Enrol Now -&gt; Email Marketing 101 FREE Read Now -&gt; Pricing Login",
+    "s Email Us Email Masterclass FREE Enrol Now -&gt; Email Marketing 101 FREE Read Now -&gt; Pricing Login Get started - it&#x27;s free Pricing Pla",
+    "rketing 101 FREE Read Now -&gt; Pricing Login Get started - it&#x27;s free Pricing Platform AI Email Template Generator AI Email Automation Buil",
+    "emplates Email Flows Ebooks &amp; Reports Marketing Videos Newsletter Free Tools See More Resources -&gt; Try Mailmodo for free Pricing Scale wi",
+    "ideos Newsletter Free Tools See More Resources -&gt; Try Mailmodo for free Pricing Scale without breaking your bank Flexible plans built for all"
+   ]
+  }
+ ],
+ "background": [
+  {
+   "name": "Erase.bg",
+   "url": "https://erase.bg",
+   "pricing_url": "https://erase.bg/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.erase.bg:443/pricing",
+   "text_len": 3542,
+   "free_mentions": 8,
+   "evidence": [
+    "r Erase Video Background NEW Pricing Features Blogs Erase.bg Pixelbin Free - In Google Play VIEW Get Started with Flexible Plans Compare feature",
+    "an that best fits your workflow Most Popular Starter Plan Sign Up for Free 3 free credits 3 free downloads Recommended for personal use: Get hig",
+    "best fits your workflow Most Popular Starter Plan Sign Up for Free 3 free credits 3 free downloads Recommended for personal use: Get high-quali",
+    "workflow Most Popular Starter Plan Sign Up for Free 3 free credits 3 free downloads Recommended for personal use: Get high-quality image editin",
+    "t find what you\u2019re looking for, reach out to us via chat. Is Erase.bg free? Yes! When you sign up, you\u2019ll receive 3 free credits to download 3 H",
+    "s via chat. Is Erase.bg free? Yes! When you sign up, you\u2019ll receive 3 free credits to download 3 HD images. For bulk tasks or regular needs, exp"
+   ]
+  },
+  {
+   "name": "Slazzer",
+   "url": "https://slazzer.com",
+   "pricing_url": "https://slazzer.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.slazzer.com/pricing",
+   "text_len": 12069,
+   "free_mentions": 21,
+   "evidence": [
+    "image Preview Images up to 0.25 megapixel (eg: 625 x 400) are always free at slazzer.com website, 0.20 credit will be charged via Apps and API.",
+    "will be charged as 1 credit. \" style=\"width: 16px; cursor: pointer;\"> Free plan 2 Free credits Unlimited free previews on slazzer.com API access",
+    "ged as 1 credit. \" style=\"width: 16px; cursor: pointer;\"> Free plan 2 Free credits Unlimited free previews on slazzer.com API access &amp; Apps",
+    "e=\"width: 16px; cursor: pointer;\"> Free plan 2 Free credits Unlimited free previews on slazzer.com API access &amp; Apps for windows / Mac / Lin",
+    "for windows / Mac / Linux Photoshop Extension Refer friends and earn free credits Sign up for Free Free Forever: Recommended for personal use a",
+    "x Photoshop Extension Refer friends and earn free credits Sign up for Free Free Forever: Recommended for personal use and evaluation Subscriptio"
+   ]
+  },
+  {
+   "name": "Clipping Magic",
+   "url": "https://clippingmagic.com",
+   "pricing_url": "https://clippingmagic.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://clippingmagic.com/pricing",
+   "text_len": 5855,
+   "free_mentions": 1,
+   "evidence": [
+    "removing the watermark and downloading: Monthly Yearly 2&nbsp;Months Free! Currency: USD USD, United States Dollar EUR, Euro Light 15 credits /"
+   ]
+  },
+  {
+   "name": "PhotoScissors",
+   "url": "https://photoscissors.com",
+   "pricing_url": "https://photoscissors.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://photoscissors.com/pricing",
+   "text_len": 3785,
+   "free_mentions": 2,
+   "evidence": [
+    "9.99 20&cent;/ image Buy NOW 10 Credits $4.99 50&cent;/ image Buy NOW Free download of images in standard definition (SD) 1 Credit $1.99 $1.99/i",
+    "our algorithms and client apps, and you will get all improvements for free during the license period. An internet connection is required to acti"
+   ]
+  },
+  {
+   "name": "Removal.ai",
+   "url": "https://removal.ai",
+   "pricing_url": "https://removal.ai/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://removal.ai/pricing/",
+   "text_len": 7726,
+   "free_mentions": 9,
+   "evidence": [
+    "Removal.AI Pricing - Free, Lifetime, and High-Volume Plans Remove Background Bulk Background Re",
+    "ore --> Auto renewal --> Next renewal: Expired on: Subscribe now Risk-free: 14-day money-back guarantee Full refund within 14 days if you are un",
+    "rt Contact Us Learn more about High-Volume Solutions &rarr; Unlimited free previews on Removal.AI Remove background and change background color",
+    "mited API access Don't know your exact usage volume and want a hassle-free access to our tool any time you want? We have the best pricing plan f",
+    "or all our users, we recommend uploading a few images first using the free version to get an impression of the quality level for your specific i",
+    "ression of the quality level for your specific images. We also give a free credit that allows you one (1) high-resolution download by signing up"
+   ]
+  },
+  {
+   "name": "Clipdrop",
+   "url": "https://clipdrop.co",
+   "pricing_url": "https://clipdrop.co/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://clipdrop.co/pricing",
+   "text_len": 1109,
+   "free_mentions": 4,
+   "evidence": [
+    "Clipdrop - pricing Get familiar with Clipdrop Free 0 - Start for free Text to image Uncrop Background Removal 20/24h Ima",
+    "Clipdrop - pricing Get familiar with Clipdrop Free 0 - Start for free Text to image Uncrop Background Removal 20/24h Image Upscaler x2 20/2",
+    "u need to start creating great visuals Pro - - per month Start - days Free trial Skip Queue Text to image 1000/24h Skip Queue Uncrop 1000/24h Hi",
+    "r Uncrop Universal resizer Access newer models API Pricing API Jasper Free Trial Pricing"
+   ]
+  },
+  {
+   "name": "Pixian.AI",
+   "url": "https://pixian.ai",
+   "pricing_url": "https://pixian.ai/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://pixian.ai/pricing",
+   "text_len": 4044,
+   "free_mentions": 5,
+   "evidence": [
+    "Remove Background from Image, Free, No Signup - Pixian.AI Pixian.AI Toggle navigation &nbsp; API Compari",
+    "an.AI offers both a Web App and an API. While the Web App offers some free usage, the API requires buying a credit pack. Currency: USD USD, Unit",
+    "ying a credit pack. Currency: USD USD, United States Dollar EUR, Euro Free Limited use 0.25 megapixels resolution Low priority processing Websit",
+    "se orders and do not issue invoices. Can I integrate with the API for free? Yes! It is free to integrate with and test out the API, no purchase",
+    "not issue invoices. Can I integrate with the API for free? Yes! It is free to integrate with and test out the API, no purchase required. Details"
+   ]
+  }
+ ],
+ "resume": [
+  {
+   "name": "Resume.io",
+   "url": "https://resume.io",
+   "pricing_url": "https://resume.io/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://resume.io/pricing",
+   "text_len": 5355,
+   "free_mentions": 4,
+   "evidence": [
+    "s that read cleanly to screening software and recruiters. Google docs Free Google Docs resume templates explained, plus a faster way to build an",
+    "e High School Student Internship Student Accountant All Examples 500+ Free Resume Examples by industry Use the expert guides and our resume buil",
+    "r Build professional cover letters in a few simple steps by using our free Cover Letter builder. Get started now Resources View all Video Video",
+    "billed every 3 months 7-day money back guarantee Build Resume \u00a3 0.00 free plan Only one resume and cover letter Downloads only in TXT format Li"
+   ]
+  },
+  {
+   "name": "Novoresume",
+   "url": "https://novoresume.com",
+   "pricing_url": "https://novoresume.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://novoresume.com/pricing",
+   "text_len": 13398,
+   "free_mentions": 21,
+   "evidence": [
+    "et Singh Mariam Mani Jayachandran AG Bilal Alvi Basic Pro Basic Start Free No credit card required. One resume, one page 8 templates, 30 color t",
+    "n your PDF Download asking you to upgrade? Swap any Pro feature for a free one and the download works again. Pro Subscription Monthly Quarterly",
+    "d, no need for spending money. Yet, when you finish your document for free, you feel like buying the premium just so you can support the creator",
+    "them often every time I need to perform an update to my resume. Their free option is great but the premium one has some perks that are definitel",
+    "g, and 36 name the employer they landed. Feature Auto-renewal Pricing Free Plan ATS Compatibility AI Features Auto-renewal: Choose a Pro Subscri",
+    "ods cost less per month, and the full amount is shown before you pay. Free Plan: Free forever. ATS-tested basic templates, full formatted PDF. N"
+   ]
+  },
+  {
+   "name": "Kickresume",
+   "url": "https://kickresume.com/en",
+   "pricing_url": "https://kickresume.com/en/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.kickresume.com/en/pricing/",
+   "text_len": 14740,
+   "free_mentions": 20,
+   "evidence": [
+    "e templates Priority email & chat support 14-day money back guarantee Free $0 / month Sign Up 4 basic resume templates 4 matching cover letter t",
+    "omizable Resume Templates Not only you unlock customization for the 4 free resume templates, you also get 40 premium templates. These templates",
+    "d make it truly yours. Premium Vouchers for Friends Give one month of free Kickresume Premium to up to 5 of your friends (saving them up to $120",
+    "riends) subscription plan to get this benefit. Kickresume Premium vs. Free Compare subscription plans and choose how exactly you want to level u",
+    "iption plans and choose how exactly you want to level up your career. Free $0 / month Sign Up Monthly $24 / month Sign Up Quarterly $18 / month",
+    "unlimited unlimited Multi-language Support Extras Priority Support - Free Premium Vouchers - - Up to $72 Up to $120 Are you a student or a teac"
+   ]
+  },
+  {
+   "name": "FlowCV",
+   "url": "https://flowcv.com",
+   "pricing_url": "https://flowcv.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://flowcv.com/pricing",
+   "text_len": 3611,
+   "free_mentions": 16,
+   "evidence": [
+    "FlowCV Pricing | Free &amp; Pro Plans Resume Builder Resume Templates Cover Letters Pricing",
+    "Templates Cover Letters Pricing Login Start now Build your resume for free. Upgrade your job search with Pro. Free $0 /month Free forever No cre",
+    "art now Build your resume for free. Upgrade your job search with Pro. Free $0 /month Free forever No credit card required Create my free resume",
+    "our resume for free. Upgrade your job search with Pro. Free $0 /month Free forever No credit card required Create my free resume Everything you",
+    "th Pro. Free $0 /month Free forever No credit card required Create my free resume Everything you need for a professional resume: 1 resume and 1",
+    "month Save 74 % $60 billed yearly Cancel anytime Get Pro Includes all Free features, plus: Unlimited resumes Unlimited cover letters Unlimited i"
+   ]
+  },
+  {
+   "name": "Rezi",
+   "url": "https://rezi.ai",
+   "pricing_url": "https://rezi.ai/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.rezi.ai/pricing",
+   "text_len": 10414,
+   "free_mentions": 21,
+   "evidence": [
+    "re How to Use the AI Resume Agent Pricing Pricing Login Login Try for free Try for free Try for free Try for free Pricing The resume that actual",
+    "the AI Resume Agent Pricing Pricing Login Login Try for free Try for free Try for free Try for free Pricing The resume that actually gets you t",
+    "e Agent Pricing Pricing Login Login Try for free Try for free Try for free Try for free Pricing The resume that actually gets you the interview",
+    "ng Pricing Login Login Try for free Try for free Try for free Try for free Pricing The resume that actually gets you the interview 62% of Rezi u",
+    "w 62% of Rezi users land an interview. Pick a plan and find out why \u2014 free to start, no card required. Free $0 Build, edit and download your res",
+    "view. Pick a plan and find out why \u2014 free to start, no card required. Free $0 Build, edit and download your resume for free. Try for free Try fo"
+   ]
+  },
+  {
+   "name": "Jobfy",
+   "url": "https://jobfy.io",
+   "pricing_url": "https://jobfy.io/pricing",
+   "pricing_http": 403,
+   "pricing_final": "https://accounts.jobfy.io/sign-in?redirect_url=https%3A%2F%2Fwww.jobfy.io%2Fpricing",
+   "text_len": 16,
+   "free_mentions": 0,
+   "evidence": []
+  }
+ ],
+ "pdf": [
+  {
+   "name": "iLovePDF",
+   "url": "https://ilovepdf.com",
+   "pricing_url": "https://ilovepdf.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.ilovepdf.com/pricing",
+   "text_len": 9250,
+   "free_mentions": 9,
+   "evidence": [
+    "e the plan that suits you Monthly Billing Yearly Billing -42% Basic 1 Free Start for free Free features include: Access to essential iLovePDF to",
+    "suits you Monthly Billing Yearly Billing -42% Basic 1 Free Start for free Free features include: Access to essential iLovePDF tools Limited doc",
+    "s you Monthly Billing Yearly Billing -42% Basic 1 Free Start for free Free features include: Access to essential iLovePDF tools Limited document",
+    "ccess across Web, Mobile, and Desktop Digital Signatures Workflows Ad-free experience Priority customer support Regional file processing 2,000 A",
+    "ou a student or academic professional? Get a full year of Premium for free Compare the plans Basic Best for simple use Start for free Premium Be",
+    "remium for free Compare the plans Basic Best for simple use Start for free Premium Best for advanced use Get Premium Business Best for growing t"
+   ]
+  },
+  {
+   "name": "PDFCandy",
+   "url": "https://pdfcandy.com/edit-pdf.html",
+   "pricing_url": "https://pdfcandy.com/edit-pdf.html",
+   "pricing_http": 200,
+   "pricing_final": "https://pdfcandy.com/edit-pdf.html",
+   "text_len": 8971,
+   "free_mentions": 6,
+   "evidence": [
+    "PDF Editor \u2013 Edit Your PDF Online for Free Sign in to continue Sign in with Google Sign in with Apple or Sign in",
+    "services. By using our services, you agree to our use of cookies . OK free online PDF editor All PDF Tools Compress PDF Edit PDF Merge PDF PDF t",
+    "Editor Add tool to Favorites AI-powered Easily edit PDF documents for free. Change or add text and adjust formatting. Select file or drag &amp;",
+    "tures: highlight or underline important parts, cross out text, sketch freehand, and much more. Perfect for reviewing reports, marking up contrac",
+    "a single page to very large documents. However, keep in mind that the free version allows adding up to 50 MB. For larger files, you can opt for",
+    "s attention to ... 13,968 Feb 12, 2026 How to Make an Editable PDF: 3 Free Ways in 2026 PDFs\u2014honestly, they\u2019re like the peanut butter of the dig"
+   ]
+  },
+  {
+   "name": "TopPDF",
+   "url": "https://toppdf.co",
+   "pricing_url": "https://toppdf.co/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.toppdf.co/pricing",
+   "text_len": 6076,
+   "free_mentions": 1,
+   "evidence": [
+    "conds! This helps my computer memory a lot. Ava Taylor Quick & Hassle-Free Aid By using it, my 15MB PDF down to just 3MB with no quality loss. L"
+   ]
+  },
+  {
+   "name": "PDF Converter",
+   "url": "https://pdf-converter.ai",
+   "pricing_url": "https://pdf-converter.ai",
+   "pricing_http": 200,
+   "pricing_final": "https://pdf-converter.ai/en",
+   "text_len": 17444,
+   "free_mentions": 24,
+   "evidence": [
+    "ne without losing the quality with this PDF Converter avaliable Start Free Trial 7-day free trial, cancel anytime. Convert a PDF File- it's free",
+    "the quality with this PDF Converter avaliable Start Free Trial 7-day free trial, cancel anytime. Convert a PDF File- it's free or drop files he",
+    "Free Trial 7-day free trial, cancel anytime. Convert a PDF File- it's free or drop files here Upload your files Device --> --> --> Dropbox OneDr",
+    "Wanna deal with PDF File online and effortlessly, try these PDF tools freely below right now with just a few clicks! Convert to PDF Convert from",
+    "ut. Have you ever needed to convert a file to PDF? When you use other free PDF converters, are the output PDF files you get or the file type con",
+    "making them easy to store and download. Question 3. Is PDF Converter free? You need to login to your Pro account to experience all the powerful"
+   ]
+  },
+  {
+   "name": "Foxit",
+   "url": "https://foxit.com",
+   "pricing_url": "https://foxit.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://www.foxit.com/pricing/",
+   "text_len": 8802,
+   "free_mentions": 7,
+   "evidence": [
+    "s across desktop, mobile, and web browsers. Plans &amp; Pricing Start free trial Workspace New \u00b7 AI Organize, analyze, and act on your documents",
+    "to clear insights and faster action. Plans &amp; Pricing Download the free app Document Productivity Foxit eSign Send, sign, and manage agreemen",
+    "ements through secure eSignature workflows. Plans &amp; Pricing Start free trial Foxit PDF Reader Free Read, annotate, and collaborate on PDFs w",
+    "ture workflows. Plans &amp; Pricing Start free trial Foxit PDF Reader Free Read, annotate, and collaborate on PDFs with a fast, free PDF reader.",
+    "PDF Reader Free Read, annotate, and collaborate on PDFs with a fast, free PDF reader. Document Intelligence PDF AI Assistant Summarize, transla",
+    "eatable workflows. Explore PDF Editor Features Explore eSign Features Free PDF Tools Free Document Tools Explore All Tools Convert From PDF PDF"
+   ]
+  },
+  {
+   "name": "UPDF",
+   "url": "https://updf.com",
+   "pricing_url": "https://updf.com/pricing",
+   "pricing_http": 200,
+   "pricing_final": "https://updf.com/pricing-individuals/?source=website_updf&channel=SEO-EN-AI&currency=USD&language=en-US",
+   "text_len": 21640,
+   "free_mentions": 22,
+   "evidence": [
+    "I About UPDF AI UPDF AI Solutions AI User Guide FAQ about UPDF AI Try Free Now FEATURES Summarize PDF Translate PDF Chat with PDF Chat with AI C",
+    "l Manufacturing Government By Roles Researchers & PhDs Solopreneurs & Freelancers Lawyers & Legal Professionals Real Estate Agents & Brokers EDU",
+    "UPDF vs. PDF Expert >\">Detailed features >> Download --> Pricing --> Free Download Log In Hooray! Only one step away! Download UPDF and sign in",
+    "UPDF and sign in your account, you'll get access to all features for free! Free Download Feedback \ud83c\udf84 UPDF Holiday Savings \u2014 Choose Your Plan \ud83c\udf86 \ud83e\udd73",
+    "and sign in your account, you'll get access to all features for free! Free Download Feedback \ud83c\udf84 UPDF Holiday Savings \u2014 Choose Your Plan \ud83c\udf86 \ud83e\udd73 Cyber",
+    "scount}} % OFF Complete PDF tools for everyday document work. Buy Now Free lifetime aJoysoft PDF Password Remover Buy any plan and get a free li"
+   ]
+  }
+ ]
+}

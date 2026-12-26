@@ -162,12 +162,6 @@
    "checked_at": "2026-12-26T02:22:00+06:00",
    "note": "Scholarcy summarizer page returned"
   },
-  "https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting": {
-   "verified": true,
-   "method": "browser-fetch",
-   "checked_at": "2026-12-26T02:22:00+06:00",
-   "note": "remove.bg redirects to this Canva background-remover page; real Canva page returned by browser fetch"
-  },
   "https://chatgpt.com/": {
    "verified": true,
    "method": "browser-fetch",
@@ -221,6 +215,12 @@
    "method": "browser-fetch",
    "checked_at": "2026-12-26T03:22:13+06:00",
    "note": "OpenAI help article Searching the web with ChatGPT returned"
+  },
+  "https://removebg.com": {
+   "verified": true,
+   "method": "browser-fetch",
+   "checked_at": "2026-12-26T02:22:00+06:00",
+   "note": "removebg.com redirects to this Canva background-remover page (vendor sunset redirect); real Canva page returned by browser fetch 2026-12-26."
   }
  },
  "unverified": {

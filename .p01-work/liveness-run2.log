@@ -1,0 +1,127 @@
+checking trip: https://exploresoul.ai
+checking trip: https://geniustrip.ai
+checking trip: https://hertripplanner.ai
+checking trip: https://roamaround.io
+checking trip: https://travex.world
+checking trip: https://travlo.io
+checking trip: https://tripsync.co
+checking trip: https://triptrio.co
+checking trip: https://tripetta.com
+checking trip: https://trip.io
+checking trip: https://backpackk.com
+checking trip: https://biliki.ai
+checking trip: https://explra.com
+checking trip: https://goeliza.com
+checking trip: https://planingo.ai
+checking trip: https://wanderboat.ai
+checking trip: https://roamify.me
+checking crm: https://hubspot.com
+checking crm: https://close.com
+checking crm: https://pipedrive.com
+checking crm: https://salesforce.com/platform
+checking crm: https://attio.com
+checking crm: https://engagebay.com
+checking crm: https://streak.com/ai
+checking crm: https://folk.app
+checking crm: https://nutshell.com/crm
+checking email: https://mailchimp.com
+checking email: https://activecampaign.com
+checking email: https://mailerlite.com
+checking email: https://getresponse.com
+checking email: https://kit.com
+checking email: https://klaviyo.com
+checking email: https://omnisend.com
+checking email: https://mailmodo.com
+checking email: https://constantcontact.com
+checking background: https://removebg.com
+checking background: https://erase.bg
+checking background: https://slazzer.com
+checking background: https://clippingmagic.com
+checking background: https://photoscissors.com
+checking background: https://removal.ai
+checking background: https://unscreen.com
+checking background: https://clipdrop.co
+checking background: https://pixian.ai
+checking background: https://video-background-remover.com
+checking resume: https://resume.io
+checking resume: https://novoresume.com
+checking resume: https://kickresume.com/en
+checking resume: https://flowcv.com
+checking resume: https://rezi.ai
+checking resume: https://tealhq.com
+checking resume: https://resumeyay.com
+checking resume: https://jobfy.io
+checking pdf: https://ilovepdf.com
+checking pdf: https://pdfcandy.com/edit-pdf.html
+checking pdf: https://toppdf.co
+checking pdf: https://pdf-converter.ai
+checking pdf: https://foxit.com
+checking pdf: https://updf.com
+checking pdf: https://convertpdftojson.com
+--- trip ---
+  0 | https://exploresoul.ai -> https://exploresoul.ai/ | park=False | 
+  0 | https://geniustrip.ai -> https://geniustrip.ai/ | park=False | 
+  200 | https://hertripplanner.ai -> https://hertripplanner.ai/ | park=False | Home | Her Trip Planner
+  200 | https://roamaround.io -> https://layla.ai/ | park=False | Meet Layla: AI Trip Planner 2026 | Trusted by Millions
+  0 | https://travex.world -> https://travex.world/ | park=False | 
+  200 | https://travlo.io -> https://travlo.io/ | park=False | BATARABET | Sesi Pendek Tetap Terasa Dan Slot Gacor Tanpa Drama Saldo
+  200 | https://tripsync.co -> https://tripsync.co/ | park=False | 
+  0 | https://triptrio.co -> https://triptrio.co/ | park=False | 
+  200 | https://tripetta.com -> https://tripetta.com/ | park=False | Tripetta - America's first AI travel planner
+  200 | https://trip.io -> https://trip.io/ | park=False | 中国入境旅行指南与日本旅行资料 — Tripio
+  503 | https://backpackk.com -> https://www.backpackk.com/ | park=False | 站点正在建设中
+  0 | https://biliki.ai -> https://biliki.ai/ | park=False | 
+  200 | https://explra.com -> https://explra.com/ | park=False | Explra
+  0 | https://goeliza.com -> https://goeliza.com/ | park=False | 
+  0 | https://planingo.ai -> https://planingo.ai/ | park=False | 
+  403 | https://wanderboat.ai -> https://wanderboat.ai/ | park=False | Attention Required! | Cloudflare
+  403 | https://roamify.me -> https://roamify.me/ | park=False | Attention Required! | Cloudflare
+--- crm ---
+  200 | https://hubspot.com -> https://www.hubspot.com/ | park=False | HubSpot | Software &amp; Tools for your Business - Homepage
+  200 | https://close.com -> https://close.com/ | park=False | Close CRM | The CRM That Does the Work
+  200 | https://pipedrive.com -> https://www.pipedrive.com/ | park=False | Sales CRM &amp; Pipeline Management Software | Pipedrive
+  200 | https://salesforce.com/platform -> https://www.salesforce.com/platform/?bc=OTH | park=False | Salesforce Platform | Salesforce
+  200 | https://attio.com -> https://attio.com/ | park=False | Attio: The CRM for agentic revenue
+  200 | https://engagebay.com -> https://www.engagebay.com/ | park=False | AI-Powered CRM Software for Small Business | EngageBay
+  200 | https://streak.com/ai -> https://www.streak.com/ai | park=False | Streak AI: Deal Context Without Data Entry | Streak CRM
+  200 | https://folk.app -> https://www.folk.app/ | park=True | The AI CRM for your entire sales motion
+  200 | https://nutshell.com/crm -> https://www.nutshell.com/crm | park=False | Sales CRM &amp; Contact Management | Nutshell
+--- email ---
+  200 | https://mailchimp.com -> https://mailchimp.com/ | park=False | Email &amp; SMS Marketing Platform | Mailchimp
+  200 | https://activecampaign.com -> https://www.activecampaign.com/ | park=False | Marketing automation for any business | ActiveCampaign
+  200 | https://mailerlite.com -> https://www.mailerlite.com/ | park=False | Create Email Marketing Your Audience Will Love - MailerLite
+  200 | https://getresponse.com -> https://www.getresponse.com/ | park=False | Automation, Landing Pages and Email Marketing Platform
+  403 | https://kit.com -> https://kit.com/ | park=False | Kit
+  200 | https://klaviyo.com -> https://www.klaviyo.com/ | park=False | Klaviyo: AI Email Marketing &amp; SMS | B2C CRM
+  200 | https://omnisend.com -> https://www.omnisend.com/ | park=False | Omnisend - Email Marketing Platform for Ecommerce Brands
+  200 | https://mailmodo.com -> https://www.mailmodo.com/ | park=False | AI Email Marketing Software - Automate &amp; Optimize Campaigns
+  403 | https://constantcontact.com -> https://www.constantcontact.com/ | park=False | Just a moment...
+--- background ---
+  403 | https://removebg.com -> https://www.canva.com/features/background-remover/?utm_source=removebg&utm_medium=acquisitions&utm_campaign=remove_bg_sunsetting | park=False | Canva
+  200 | https://erase.bg -> https://www.erase.bg:443/ | park=False | Free Background Image Remover: Remove BG from HD Images Online - Erase.bg
+  200 | https://slazzer.com -> https://www.slazzer.com/ | park=False | Remove background from image for free - slazzer.com
+  200 | https://clippingmagic.com -> https://clippingmagic.com/ | park=False | Clipping Magic: Remove Background From Image
+  200 | https://photoscissors.com -> https://photoscissors.com/ | park=False | Remove Background from Image | Free Background Remover
+  200 | https://removal.ai -> https://removal.ai/ | park=False | Image Background Remover | Remove BG from Image for Free
+  403 | https://unscreen.com -> https://www.canva.com/features/video-background-remover/ | park=False | Canva
+  200 | https://clipdrop.co -> https://clipdrop.co/ | park=False | Create stunning visuals in seconds with AI.
+  200 | https://pixian.ai -> https://pixian.ai/ | park=False | Remove Background from Image, Free, No Signup - Pixian.AI
+  200 | https://video-background-remover.com -> https://www.dbltoto.online/ | park=False | DBLTOTO: Pusat Live Result Togel Online Akurat & Bandar Toto Resmi
+--- resume ---
+  200 | https://resume.io -> https://resume.io/ | park=False | Free AI Resume Builder: Make &amp; Download Easily · Resume.io
+  200 | https://novoresume.com -> https://novoresume.com/ | park=False | Free Resume Builder &amp; Resume Maker | Novoresume
+  200 | https://kickresume.com/en -> https://www.kickresume.com/en/ | park=False | Kickresume | Best Online Resume & Cover Letter Builder
+  200 | https://flowcv.com -> https://flowcv.com/ | park=False | Free Online Resume Builder | CV Maker (Free) | FlowCV
+  200 | https://rezi.ai -> https://www.rezi.ai/ | park=False | The #1 AI Resume Builder – Forbes&#39; Top Pick. Trusted by 4,785,497+
+  403 | https://tealhq.com -> https://www.tealhq.com/ | park=False | Attention Required! | Cloudflare
+  200 | https://resumeyay.com -> https://resumeyay.com/ | park=False | ResumeYay is Offline
+  200 | https://jobfy.io -> https://www.jobfy.io/ | park=False | Jobfy: AI-Enhanced Resume builder &amp; Job application tracker
+--- pdf ---
+  200 | https://ilovepdf.com -> https://www.ilovepdf.com/ | park=False | iLovePDF | Online PDF tools for PDF lovers
+  200 | https://pdfcandy.com/edit-pdf.html -> https://pdfcandy.com/edit-pdf.html | park=False | PDF Editor – Edit Your PDF Online for Free
+  200 | https://toppdf.co -> https://www.toppdf.co/ | park=False | AI PDF Tools to Save Time & Boost Productivity.
+  200 | https://pdf-converter.ai -> https://pdf-converter.ai/en | park=False | PDF Converter | the best for converting to and from PDF files online
+  200 | https://foxit.com -> https://www.foxit.com/ | park=False | PDF Software &amp; Tools Tailored to Your Business | Foxit
+  200 | https://updf.com -> https://updf.com/ | park=False | UPDF: AI-Powered PDF Editor | Official Site
+  404 | https://convertpdftojson.com -> https://convertpdftojson.com/ | park=False | 
+saved .p01-work/liveness.json

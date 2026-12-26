@@ -314,5 +314,143 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
     `Bangla answer link round-trip: ${bnLink} -> identical Verified-5=${bnSame}`);
 }
 
+// --- P0-1 coverage expansion (26 Dec 2026): 46 newly verified tools ---
+// Data-level probes. Search-level Verified-5 probes for the 7 new problems
+// are NOT runnable against the repo search.js yet: it has no CAT_KW/SUB_KW
+// for travel/language/business/email, and no CV/resume or PDF-compress
+// routing (the fix round added that routing on the LIVE artifacts only).
+// The exact search probes to enable once the routing lands are written out
+// as a comment block at the end of this section — do not enable them
+// before the routing exists, or the suite will fail honestly.
+// What IS asserted here: the data the routing will feed — >=5 verified
+// tools per new intent, the Remove.bg URL fix, and the verified-flag sync
+// between tools.json and tools-extended.json (both copies).
+{
+  const EXT = require('./tools-extended.json');
+  const canon = (u) => { try { return new URL(u).hostname.replace(/^www\./, '') + new URL(u).pathname.replace(/\/$/, ''); } catch (e) { return u; } };
+  const inCat = (cat, sub) => TOOLS.filter(t => t.verified === true && t.category === cat && t.sub === sub);
+  const counts = [
+    ['P01A', 'travel', 'trip-planning', 6],
+    ['P01B', 'language', 'learn', 7],
+    ['P01C', 'business', 'crm', 7],
+    ['P01D', 'email', 'automation', 7],
+    ['P01E', 'design', 'background', 7],
+    ['P01F', 'business', 'resume', 6],
+    ['P01G', 'research', 'pdf', 6],
+  ];
+  for (const [id, cat, sub, want] of counts) {
+    const got = inCat(cat, sub);
+    checkData(id, got.length === want && got.every(t => t.http === 200 && t.checked === '2026-12-26'),
+      `${cat}|${sub}: ${got.length} verified (want ${want}) — ${got.map(t => t.name).join(', ')}`);
+  }
+  // Remove.bg URL fix: removebg.com, still verified, still design|photo.
+  const rb = TOOLS.find(t => t.name === 'Remove.bg');
+  checkData('P01H', !!rb && rb.url === 'https://removebg.com' && rb.verified === true && rb.http === 200 &&
+    rb.category === 'design' && rb.sub === 'photo' && /Canva/.test(rb.limits || '') && /redirect/.test(rb.limits || ''),
+    `Remove.bg URL=${rb ? rb.url : 'MISSING'} verified=${rb && rb.verified} http=${rb && rb.http} limits mention Canva redirect=${rb && /Canva/.test(rb.limits || '')}`);
+  // Verified-flag sync: tools.json verified <=> tools-extended.json verified,
+  // by canonical URL, except the 4 pre-existing gaps (Freepik AI, LansiAI,
+  // Sora, YouTube to Chatbot — verified in extended, unverified in tools.json
+  // since the 26 Dec demotions; NOT touched by this round).
+  const KNOWN_GAP = new Set(['freepik.com', 'lansiai.com', 'sora.com', 'youtube-to-chatbot.streamlit.app/-/login']);
+  const toolsVer = new Set(TOOLS.filter(t => t.verified === true).map(t => canon(t.url)));
+  const extVer = new Set(EXT.filter(t => t.verified === true).map(t => canon(t.url)));
+  const onlyExt = [...extVer].filter(u => !toolsVer.has(u));
+  const onlyTools = [...toolsVer].filter(u => !extVer.has(u));
+  checkData('P01I', onlyExt.length === 4 && onlyExt.every(u => KNOWN_GAP.has(u)) && onlyTools.length === 0,
+    `verified-flag sync: extended-only=${onlyExt.length} (${onlyExt.join(', ')}) tools-only=${onlyTools.length}`);
+  // No verified tool may leak into the "More tools (not yet verified)" pool
+  // through THIS round: every promoted tool must have exactly one extended
+  // row, verified=true, with the new category/sub/free. (Pre-existing
+  // finding, NOT caused here: 161 canonical URLs in the extended catalog
+  // have MIXED verified flags — a verified row plus an unverified
+  // trailing-slash/www duplicate of the same tool, e.g. ExcelDashboard AI
+  // at https://www.exceldashboard.ai/ (verified) and https://exceldashboard.ai
+  // (unverified). Those duplicates predate this round — the 52k merge's
+  // known dupe class; migration-0010 deferred the www-variants. None of
+  // the 46 promoted tools is among them. Fixing the 161 (flip the duplicate
+  // rows to verified, or delete them) is a parent call; it touches 161
+  // records outside this round's scope.)
+  const NEW_URLS = ['https://layla.ai', 'https://tripplanner.ai', 'https://aitinerary.ai',
+    'https://hertripplanner.ai', 'https://tripetta.com', 'https://explra.com',
+    'https://memrise.com', 'https://mondly.com', 'https://hellotalk.com', 'https://preply.com',
+    'https://langotalk.org', 'https://lingolooper.com', 'https://lingvist.com',
+    'https://hubspot.com', 'https://close.com', 'https://pipedrive.com', 'https://salesforce.com/platform',
+    'https://attio.com', 'https://engagebay.com', 'https://streak.com/ai',
+    'https://mailchimp.com', 'https://activecampaign.com', 'https://mailerlite.com', 'https://getresponse.com',
+    'https://klaviyo.com', 'https://omnisend.com', 'https://mailmodo.com',
+    'https://erase.bg', 'https://slazzer.com', 'https://clippingmagic.com', 'https://photoscissors.com',
+    'https://removal.ai', 'https://clipdrop.co', 'https://pixian.ai',
+    'https://resume.io', 'https://novoresume.com', 'https://kickresume.com/en', 'https://flowcv.com',
+    'https://rezi.ai', 'https://jobfy.io',
+    'https://ilovepdf.com', 'https://pdfcandy.com/edit-pdf.html', 'https://toppdf.co',
+    'https://pdf-converter.ai', 'https://foxit.com', 'https://updf.com'];
+  const extRowsByCanon = new Map();
+  for (const r of EXT) {
+    const c = canon(r.url);
+    if (!extRowsByCanon.has(c)) extRowsByCanon.set(c, []);
+    extRowsByCanon.get(c).push(r);
+  }
+  const badNew = NEW_URLS.filter(u => {
+    const rows = extRowsByCanon.get(canon(u)) || [];
+    if (rows.length !== 1 || rows[0].verified !== true) return true;
+    const t = TOOLS.find(x => canon(x.url) === canon(u));
+    return !t || rows[0].category !== t.category || rows[0].sub !== t.sub || rows[0].free !== t.free;
+  });
+  checkData('P01J', badNew.length === 0,
+    `promoted tools with exactly one verified extended row (matching cat/sub/free): ${NEW_URLS.length - badNew.length}/${NEW_URLS.length}${badNew.length ? ' — bad: ' + badNew.join(', ') : ''}`);
+  const mixedCanons = [...extRowsByCanon.values()].filter(rows => {
+    const flags = new Set(rows.map(r => r.verified === true));
+    return rows.length > 1 && flags.size > 1;
+  });
+  const mixedHasNew = mixedCanons.some(rows => rows.some(r => NEW_URLS.some(u => canon(u) === canon(r.url))));
+  checkData('P01J2', !mixedHasNew,
+    `pre-existing mixed-flag duplicate canons in extended catalog: ${mixedCanons.length} (none is a promoted tool: ${!mixedHasNew})`);
+  // No duplicate verified URLs in tools.json.
+  const dupUrls = TOOLS.filter(t => t.verified === true).map(t => canon(t.url));
+  checkData('P01K', new Set(dupUrls).size === dupUrls.length,
+    `duplicate verified URLs in tools.json: ${dupUrls.length - new Set(dupUrls).size}`);
+  // Background intent still answers through the existing route while the
+  // new design|background sub awaits routing: S09's Verified-5 must stay
+  // all design|photo and must not leak the new background-sub tools in.
+  checkData('P01L', (() => { const r = search('remove background from photo');
+    return r.count === 5 && r.results.every(x => x.category === 'design' && x.sub === 'photo') &&
+      r.results.some(x => x.name === 'Remove.bg') &&
+      !r.results.some(x => x.sub === 'background'); })(),
+    `'remove background from photo' still returns the design|photo Verified-5 incl. Remove.bg, no design|background leak`);
+  // Totals after the round.
+  checkData('P01M', TOOLS.length === 738 && TOOLS.filter(t => t.verified === true).length === 733,
+    `tools.json: ${TOOLS.length} records, ${TOOLS.filter(t => t.verified === true).length} verified (was 692 / 687)`);
+}
+
+/* --- P0-1 search probes, PENDING the routing landing (do not enable yet) ---
+   The routing the fix round built on the live artifacts must land in
+   search.js (CAT_KW + SUB_KW + DEFAULT_SUB_ON_PROBLEM + SUB_CHOICES +
+   category cards) before these can pass. When it lands, enable:
+   check('P01S-trip', 'plan a trip', nSub(5, 'travel', 'trip-planning'));
+   check('P01S-lang', 'learn a language', nSub(5, 'language', 'learn'));
+   check('P01S-crm', 'find a free CRM', nSub(5, 'business', 'crm'));
+   check('P01S-email', 'automate emails', nSub(5, 'email', 'automation'));
+   check('P01S-resume', 'build a resume', nSub(5, 'business', 'resume'));
+   check('P01S-pdf', 'compress a pdf', nSub(5, 'research', 'pdf'));
+   check('P01S-bg', 'remove background from photo', nSub(5, 'design', 'background'));
+   Notes for the routing work:
+   - P01S-bg changes what S09/BN02/SF04f expect today (design|photo incl.
+     Remove.bg). Either the background intent maps to design|background and
+     S09 is updated to expect it (Remove.bg must move to design|background
+     too, or S09's "includes Remove.bg" assertion breaks), or the intent
+     keeps design|photo and the new background tools stay reachable only
+     via "show all verified". Decide with the owner; do not silently
+     change S09.
+   - 'compress a pdf' today returns research|summarize tools (S04's
+     territory). The routing must separate compress/merge/convert (pdf)
+     from summarize/chat, and the "PDF chat/summarize" exclusion must hold:
+     ChatPDF / AskYourPDF must never appear in a research|pdf answer.
+   - 'find a free CRM' must respect the Actually-Free filter: with
+     freeOnly it may only return free===true CRM tools (HubSpot is
+     free=null, so the free-only CRM answer is Attio / EngageBay / Streak
+     until HubSpot's pricing page is readable).
+*/
+
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);
