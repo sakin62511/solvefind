@@ -1,0 +1,826 @@
+{
+ "Deep Research": {
+  "slug": "deep-research",
+  "name": "Deep Research",
+  "url": "https://openai.com/index/introducing-deep-research/",
+  "status": "active",
+  "free": null,
+  "pricing_checked_at": null
+ },
+ "ChatGPT": {
+  "slug": "chatgpt",
+  "name": "ChatGPT",
+  "url": "https://chatgpt.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "GPTExcel": {
+  "slug": "gptexcel",
+  "name": "GPTExcel",
+  "url": "https://gptexcel.uk/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Numerous.ai": {
+  "slug": "numerous-ai",
+  "name": "Numerous.ai",
+  "url": "https://numerous.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "SheetAI": {
+  "slug": "sheetai",
+  "name": "SheetAI",
+  "url": "https://www.sheetai.app/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Ajelix": {
+  "slug": "ajelix",
+  "name": "Ajelix",
+  "url": "https://ajelix.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Formula Bot": {
+  "slug": "formula-bot",
+  "name": "Better Analyst",
+  "url": "https://betteranalyst.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Rows": {
+  "slug": "rows",
+  "name": "Rows",
+  "url": "https://rows.com/product",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Coefficient": {
+  "slug": "coefficient",
+  "name": "Coefficient",
+  "url": "https://coefficient.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Vercel v0": {
+  "slug": "v0",
+  "name": "Vercel v0",
+  "url": "https://v0.app/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Lovable": {
+  "slug": "lovable",
+  "name": "Lovable",
+  "url": "https://lovable.dev/",
+  "status": "failed",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Bolt.new": {
+  "slug": "bolt-new",
+  "name": "Bolt.new",
+  "url": "https://bolt.new/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Framer": {
+  "slug": "framer",
+  "name": "Framer",
+  "url": "https://www.framer.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Wix AI": {
+  "slug": "wix-ai",
+  "name": "Wix AI",
+  "url": "https://www.wix.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Webflow": {
+  "slug": "webflow",
+  "name": "Webflow",
+  "url": "https://webflow.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Relume": {
+  "slug": "relume",
+  "name": "Relume",
+  "url": "https://www.relume.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Uizard": {
+  "slug": "uizard",
+  "name": "Uizard",
+  "url": "https://uizard.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Cursor": {
+  "slug": "cursor",
+  "name": "Cursor",
+  "url": "https://cursor.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "GitHub Copilot": {
+  "slug": "github-copilot",
+  "name": "GitHub Copilot",
+  "url": "https://github.com/features/copilot",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Windsurf": {
+  "slug": "windsurf",
+  "name": "Windsurf",
+  "url": "https://devin.ai/desktop",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Jimdo AI": {
+  "slug": "jimdo-ai",
+  "name": "Jimdo AI",
+  "url": "https://www.jimdo.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "TeleportHQ": {
+  "slug": "teleporthq",
+  "name": "TeleportHQ",
+  "url": "https://teleporthq.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Hostinger AI": {
+  "slug": "hostinger-ai",
+  "name": "Hostinger AI",
+  "url": "https://www.hostinger.com/",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "CapCut": {
+  "slug": "capcut",
+  "name": "CapCut",
+  "url": "https://www.capcut.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Descript": {
+  "slug": "descript",
+  "name": "Descript",
+  "url": "https://www.descript.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Runway": {
+  "slug": "runway",
+  "name": "Runway",
+  "url": "https://runway.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "InVideo": {
+  "slug": "invideo",
+  "name": "InVideo",
+  "url": "https://invideo.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Kapwing": {
+  "slug": "kapwing",
+  "name": "Kapwing",
+  "url": "https://www.kapwing.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Veed.io": {
+  "slug": "veed-io",
+  "name": "Veed.io",
+  "url": "https://www.veed.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "HeyGen": {
+  "slug": "heygen",
+  "name": "HeyGen",
+  "url": "https://www.heygen.com/?variant=mcp",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Lumen5": {
+  "slug": "lumen5",
+  "name": "Lumen5",
+  "url": "https://lumen5.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Animoto": {
+  "slug": "animoto",
+  "name": "Animoto",
+  "url": "https://animoto.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Clipchamp": {
+  "slug": "clipchamp",
+  "name": "Clipchamp",
+  "url": "https://clipchamp.com/en/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Wisecut": {
+  "slug": "wisecut",
+  "name": "Wisecut",
+  "url": "https://wisecut.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Pika": {
+  "slug": "pika",
+  "name": "Pika",
+  "url": "https://pika.art/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Luma Dream Machine": {
+  "slug": "luma-dream-machine",
+  "name": "Luma Dream Machine",
+  "url": "https://lumalabs.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Kling": {
+  "slug": "kling",
+  "name": "Kling",
+  "url": "https://kling.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Hailuo": {
+  "slug": "hailuo",
+  "name": "Hailuo",
+  "url": "https://hailuoai.video/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "FlexClip": {
+  "slug": "flexclip",
+  "name": "FlexClip",
+  "url": "https://www.flexclip.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "DaVinci Resolve": {
+  "slug": "davinci-resolve",
+  "name": "DaVinci Resolve",
+  "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Riverside": {
+  "slug": "riverside",
+  "name": "Riverside",
+  "url": "https://riverside.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Ideogram": {
+  "slug": "ideogram",
+  "name": "Ideogram",
+  "url": "https://ideogram.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Adobe Firefly": {
+  "slug": "adobe-firefly",
+  "name": "Adobe Firefly",
+  "url": "https://firefly.adobe.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Brandmark": {
+  "slug": "brandmark",
+  "name": "Brandmark",
+  "url": "https://brandmark.io/",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Playground AI": {
+  "slug": "playground-ai",
+  "name": "Playground AI",
+  "url": "https://playgroundai.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Recraft": {
+  "slug": "recraft",
+  "name": "Recraft",
+  "url": "https://www.recraft.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Kittl": {
+  "slug": "kittl",
+  "name": "Kittl",
+  "url": "https://www.kittl.com:443/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "VistaCreate": {
+  "slug": "vistacreate",
+  "name": "VistaCreate",
+  "url": "https://create.vista.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Microsoft Designer": {
+  "slug": "microsoft-designer",
+  "name": "Microsoft Designer",
+  "url": "https://designer.microsoft.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Fotor": {
+  "slug": "fotor",
+  "name": "Fotor",
+  "url": "https://www.fotor.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Khroma": {
+  "slug": "khroma",
+  "name": "Khroma",
+  "url": "https://www.khroma.co/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Fontjoy": {
+  "slug": "fontjoy",
+  "name": "Fontjoy",
+  "url": "https://fontjoy.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Coolors": {
+  "slug": "coolors",
+  "name": "Coolors",
+  "url": "https://coolors.co/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Flair AI": {
+  "slug": "flair-ai",
+  "name": "Flair AI",
+  "url": "https://flair.ai/",
+  "status": "active",
+  "free": null,
+  "pricing_checked_at": null
+ },
+ "Pebblely": {
+  "slug": "pebblely",
+  "name": "Pebblely",
+  "url": "https://pebblely.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Let's Enhance": {
+  "slug": "let-s-enhance",
+  "name": "Let's Enhance",
+  "url": "https://letsenhance.io/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Perplexity": {
+  "slug": "perplexity",
+  "name": "Perplexity",
+  "url": "https://www.perplexity.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Consensus": {
+  "slug": "consensus",
+  "name": "Consensus",
+  "url": "https://consensus.app/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Semantic Scholar": {
+  "slug": "semantic-scholar",
+  "name": "Semantic Scholar",
+  "url": "https://www.semanticscholar.org/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "NotebookLM": {
+  "slug": "notebooklm",
+  "name": "NotebookLM",
+  "url": "https://notebook.google.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Connected Papers": {
+  "slug": "connected-papers",
+  "name": "Connected Papers",
+  "url": "https://www.connectedpapers.com/index.html",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Litmaps": {
+  "slug": "litmaps",
+  "name": "Litmaps",
+  "url": "https://www.litmaps.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Research Rabbit": {
+  "slug": "research-rabbit",
+  "name": "Research Rabbit",
+  "url": "https://www.researchrabbit.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Explainpaper": {
+  "slug": "explainpaper",
+  "name": "Explainpaper",
+  "url": "https://www.explainpaper.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "You.com": {
+  "slug": "you-com",
+  "name": "You.com",
+  "url": "https://you.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "SciSpace": {
+  "slug": "scispace",
+  "name": "SciSpace",
+  "url": "https://scispace.com/",
+  "status": "failed",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Jenni AI": {
+  "slug": "jenni-ai",
+  "name": "Jenni AI",
+  "url": "https://jenni.ai/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Paperpal": {
+  "slug": "paperpal",
+  "name": "Paperpal",
+  "url": "https://paperpal.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Afforai": {
+  "slug": "afforai",
+  "name": "Afforai",
+  "url": "https://logically.app/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Inciteful": {
+  "slug": "inciteful",
+  "name": "Inciteful",
+  "url": "https://incitefulmed.com/academic/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "OpenRead": {
+  "slug": "openread",
+  "name": "OpenRead",
+  "url": "https://www.openread.academy/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "ChatPDF": {
+  "slug": "chatpdf",
+  "name": "ChatPDF",
+  "url": "https://www.chatpdf.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "AskYourPDF": {
+  "slug": "askyourpdf",
+  "name": "AskYourPDF",
+  "url": "https://askyourpdf.com/",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Claude": {
+  "slug": "claude",
+  "name": "Claude",
+  "url": "https://claude.ai",
+  "status": "failed",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Lingvist": {
+  "slug": "lingvist",
+  "name": "Lingvist",
+  "url": "https://lingvist.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Close": {
+  "slug": "close",
+  "name": "Close",
+  "url": "https://close.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Pipedrive": {
+  "slug": "pipedrive",
+  "name": "Pipedrive",
+  "url": "https://pipedrive.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Salesforce": {
+  "slug": "salesforce-platform",
+  "name": "Salesforce",
+  "url": "https://salesforce.com/platform",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Attio": {
+  "slug": "attio",
+  "name": "Attio",
+  "url": "https://attio.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "EngageBay": {
+  "slug": "engagebay",
+  "name": "EngageBay",
+  "url": "https://engagebay.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Streak": {
+  "slug": "streak-ai",
+  "name": "Streak",
+  "url": "https://streak.com/ai",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Mailchimp": {
+  "slug": "mailchimp",
+  "name": "Mailchimp",
+  "url": "https://mailchimp.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "ActiveCampaign": {
+  "slug": "activecampaign-ai",
+  "name": "ActiveCampaign",
+  "url": "https://activecampaign.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "MailerLite": {
+  "slug": "mailerlite",
+  "name": "MailerLite",
+  "url": "https://mailerlite.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "GetResponse": {
+  "slug": "getresponse-fr",
+  "name": "GetResponse",
+  "url": "https://getresponse.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Klaviyo": {
+  "slug": "klaviyo-ai",
+  "name": "Klaviyo",
+  "url": "https://klaviyo.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Omnisend": {
+  "slug": "omnisend",
+  "name": "Omnisend",
+  "url": "https://omnisend.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Mailmodo": {
+  "slug": "mailmodo-2-0-yc-s21",
+  "name": "Mailmodo",
+  "url": "https://mailmodo.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Erase.bg": {
+  "slug": "erase-bg",
+  "name": "Erase.bg",
+  "url": "https://erase.bg",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Slazzer": {
+  "slug": "slazzer-3-0",
+  "name": "Slazzer",
+  "url": "https://slazzer.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Clipping Magic": {
+  "slug": "clipping-magic",
+  "name": "Clipping Magic",
+  "url": "https://clippingmagic.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "PhotoScissors": {
+  "slug": "photoscissors",
+  "name": "PhotoScissors",
+  "url": "https://photoscissors.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Removal.ai": {
+  "slug": "removal-ai",
+  "name": "Removal.ai",
+  "url": "https://removal.ai",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Clipdrop": {
+  "slug": "clipdrop",
+  "name": "Clipdrop",
+  "url": "https://clipdrop.co",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Pixian.AI": {
+  "slug": "pixian-ai",
+  "name": "Pixian.AI",
+  "url": "https://pixian.ai",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Resume.io": {
+  "slug": "resume-io",
+  "name": "Resume.io",
+  "url": "https://resume.io",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Novoresume": {
+  "slug": "novoresume",
+  "name": "Novoresume",
+  "url": "https://novoresume.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Kickresume": {
+  "slug": "kickresume",
+  "name": "Kickresume",
+  "url": "https://kickresume.com/en",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "FlowCV": {
+  "slug": "flowcv",
+  "name": "FlowCV",
+  "url": "https://flowcv.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Rezi": {
+  "slug": "rezi",
+  "name": "Rezi",
+  "url": "https://rezi.ai",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "iLovePDF": {
+  "slug": "ilovepdf",
+  "name": "iLovePDF",
+  "url": "https://ilovepdf.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "Foxit": {
+  "slug": "foxit",
+  "name": "Foxit",
+  "url": "https://foxit.com",
+  "status": "active",
+  "free": 0,
+  "pricing_checked_at": "2026-12-26"
+ },
+ "UPDF": {
+  "slug": "updf-ai",
+  "name": "UPDF",
+  "url": "https://updf.com",
+  "status": "active",
+  "free": 1,
+  "pricing_checked_at": "2026-12-26"
+ }
+}

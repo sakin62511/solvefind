@@ -20,7 +20,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AskCSV",
@@ -43,7 +45,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SheetMagic",
@@ -66,7 +70,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatGPT+ Google Sheet",
@@ -89,7 +95,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "QuickData.ai",
@@ -112,7 +120,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ExcelDashboard AI",
@@ -135,7 +145,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Excel Master",
@@ -158,7 +170,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Goodlookup",
@@ -181,7 +195,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SheetSavvy AI",
@@ -204,7 +220,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Finsheet",
@@ -227,7 +245,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Macabacus",
@@ -250,7 +270,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DatumFuse.AI",
@@ -273,7 +295,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Grist",
@@ -296,7 +320,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatFlow App",
@@ -319,7 +345,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BlogNLP",
@@ -342,7 +370,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Smartaitoolz",
@@ -365,7 +395,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SV Master by Startupvisors",
@@ -388,7 +420,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Softr Studio",
@@ -411,7 +445,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mermaid Chart",
@@ -434,7 +470,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Talktotables",
@@ -457,7 +495,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Chartz",
@@ -480,7 +520,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Flowshot",
@@ -503,7 +545,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Excelformularizer",
@@ -527,7 +571,9 @@
   "checked_at": "2026-12-26T20:18:03+06:00",
   "verified": false,
   "verified_via": "curl+browser-fetch",
-  "demoted": "2026-12-26: site dead — HTTP 200 body is only a Cafe24 service-expired redirect script (hostinfo.cafe24.com/serviceExpire/expiration.html); browser fetch shows the domain now serves unrelated Korean debt-rehabilitation (대구개인회생) spam, no Excel tool. Demoted to verified:false on website + app."
+  "demoted": "2026-12-26: site dead — HTTP 200 body is only a Cafe24 service-expired redirect script (hostinfo.cafe24.com/serviceExpire/expiration.html); browser fetch shows the domain now serves unrelated Korean debt-rehabilitation (대구개인회생) spam, no Excel tool. Demoted to verified:false on website + app.",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ParallelGPT",
@@ -550,7 +596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Brayniac",
@@ -573,7 +621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MyClever AI Website Builder",
@@ -596,7 +646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Relume Site Builder",
@@ -619,7 +671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Landing AI",
@@ -642,7 +696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BiglyPage",
@@ -665,7 +721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Wib AI",
@@ -688,7 +746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Form2Agent AI",
@@ -711,7 +771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Landing Genie",
@@ -734,7 +796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lando AI",
@@ -757,7 +821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DesignBuddy.net",
@@ -780,7 +846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Roastrocket",
@@ -803,7 +871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PageGPT",
@@ -826,7 +896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ThemeAI",
@@ -849,7 +921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Exoname",
@@ -872,7 +946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Chatbot GPT3 Plugin",
@@ -895,7 +971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "WTF Does This Company Do?",
@@ -918,7 +996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Hexowatch",
@@ -941,7 +1021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Chat2Build",
@@ -964,7 +1046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Audit Landin Page",
@@ -987,7 +1071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Codenull",
@@ -1010,7 +1096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Content Canvas",
@@ -1033,7 +1121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "UXAudit",
@@ -1056,7 +1146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "WP Pro Converter",
@@ -1079,7 +1171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MDN Plus",
@@ -1102,7 +1196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LandingPage.fyi",
@@ -1125,7 +1221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PageGenie",
@@ -1148,7 +1246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Zyfo",
@@ -1171,7 +1271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Coresite",
@@ -1194,7 +1296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HeyBoss AI",
@@ -1217,7 +1321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lumi.new",
@@ -1240,7 +1346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Aii",
@@ -1263,7 +1371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "UiMagic",
@@ -1286,7 +1396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Style AI",
@@ -1309,7 +1421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "GPTHelp",
@@ -1332,7 +1446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Enhance AI",
@@ -1355,7 +1471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "uKit AI",
@@ -1378,7 +1496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Aspen",
@@ -1401,7 +1521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Blogbooster",
@@ -1424,7 +1546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Handywriter",
@@ -1447,7 +1571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Yacss",
@@ -1470,7 +1596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Wpaibot",
@@ -1493,7 +1621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Just Mark",
@@ -1516,7 +1646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "mai.bio",
@@ -1539,7 +1671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatWP",
@@ -1562,7 +1696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "GPT-AdBlocker",
@@ -1585,7 +1721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "GetSite",
@@ -1608,7 +1746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "R.O.B. (Robot Of Business)",
@@ -1631,7 +1771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HeyBot",
@@ -1654,7 +1796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pickaxe",
@@ -1677,7 +1821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "WPTurbo",
@@ -1700,7 +1846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Replexica",
@@ -1723,7 +1871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SitePro",
@@ -1746,7 +1896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "InteraxAI",
@@ -1769,7 +1921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Builder.io",
@@ -1792,7 +1946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "JustCopy.ai",
@@ -1815,7 +1971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Zoer",
@@ -1838,7 +1996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CodewpAI",
@@ -1861,7 +2021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Onu",
@@ -1884,7 +2046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Helper AI GPT-4 Extension",
@@ -1907,7 +2071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Insyte AI",
@@ -1930,7 +2096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mobirise",
@@ -1953,7 +2121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SitesGPT",
@@ -1976,7 +2146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LansiAI",
@@ -1999,7 +2171,9 @@
   "http": 403,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": false,
-  "verified_via": "curl+browser-fetch"
+  "verified_via": "curl+browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Plinx",
@@ -2022,7 +2196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vzy",
@@ -2045,7 +2221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Bappfy",
@@ -2068,7 +2246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Knowstory",
@@ -2091,7 +2271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RetrievalAI",
@@ -2114,7 +2296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIWidgetPro",
@@ -2137,7 +2321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video Candy",
@@ -2160,7 +2346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Keyframes.studio",
@@ -2183,7 +2371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vmaker",
@@ -2206,7 +2396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dojoclip",
@@ -2229,7 +2421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VisImagine - AI VIdeo Creation Platform",
@@ -2252,7 +2446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Text to Video AI",
@@ -2275,7 +2471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Shortmake",
@@ -2298,7 +2496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Adori",
@@ -2321,7 +2521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vidnami",
@@ -2344,7 +2546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Spelly",
@@ -2367,7 +2571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Emu Video",
@@ -2390,7 +2596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Morise",
@@ -2413,7 +2621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Loud Fame",
@@ -2436,7 +2646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RecCloud",
@@ -2459,7 +2671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Contentfries",
@@ -2482,7 +2696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Deepfakes Web",
@@ -2505,7 +2721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Unboring",
@@ -2528,7 +2746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ai4video",
@@ -2551,7 +2771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vrew",
@@ -2574,7 +2796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FaceMod",
@@ -2597,7 +2821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Cosmos",
@@ -2620,7 +2846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ceacle tools",
@@ -2643,7 +2871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Obiklip",
@@ -2666,7 +2896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "I Love Captions",
@@ -2689,7 +2921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "bigmp4",
@@ -2712,7 +2946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AutoCut",
@@ -2735,7 +2971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Video Search Engine",
@@ -2758,7 +2996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CAPTURELAB",
@@ -2781,7 +3021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video2Quiz",
@@ -2804,7 +3046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DreamCut",
@@ -2827,7 +3071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Transcriptal",
@@ -2850,7 +3096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Smartrazor",
@@ -2873,7 +3121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "KrockIO",
@@ -2896,7 +3146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AdpexAI",
@@ -2919,7 +3171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Type Studio",
@@ -2942,7 +3196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FacelessVideos APP",
@@ -2965,7 +3221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Magi-1.AI",
@@ -2988,7 +3246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Veo 3 AI",
@@ -3011,7 +3271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Veo 3 Flow",
@@ -3034,7 +3296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Clipnote",
@@ -3057,7 +3321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ClipBuddy",
@@ -3080,7 +3346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Floodcraft",
@@ -3103,7 +3371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "OI Avatar",
@@ -3126,7 +3396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BlogFox",
@@ -3149,7 +3421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AutoRepurpose AI",
@@ -3172,7 +3446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video Mood",
@@ -3195,7 +3471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Videoticle",
@@ -3218,7 +3496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ClipMaker",
@@ -3241,7 +3521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ray3",
@@ -3264,7 +3546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SliceTube",
@@ -3287,7 +3571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "yesTool | AI Music Video",
@@ -3310,7 +3596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LipsyncAI.net",
@@ -3333,7 +3621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PDF to Video AI",
@@ -3356,7 +3646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "InfoCaptor",
@@ -3379,7 +3671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Klap",
@@ -3402,7 +3696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Yolt",
@@ -3425,7 +3721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YouTube to Chatbot",
@@ -3448,7 +3746,9 @@
   "http": 303,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": false,
-  "verified_via": "curl+browser-fetch"
+  "verified_via": "curl+browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ListenRobo",
@@ -3471,7 +3771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YouTube Scribe",
@@ -3494,7 +3796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Explore AI",
@@ -3517,7 +3821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YTSummarizer",
@@ -3540,7 +3846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Summarify",
@@ -3563,7 +3871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "You-tldr",
@@ -3586,7 +3896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AutoCaption",
@@ -3609,7 +3921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Capit",
@@ -3632,7 +3946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatTube AI",
@@ -3655,7 +3971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CaptionCreator",
@@ -3678,7 +3996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Video Cut",
@@ -3701,7 +4021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "StoryTok",
@@ -3724,7 +4046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Music 2 Tube",
@@ -3747,7 +4071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YoutubeDigest",
@@ -3770,7 +4096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Shorts Faceless",
@@ -3793,7 +4121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Clip Studio AI",
@@ -3816,7 +4146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vidyo",
@@ -3839,7 +4171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video Tap",
@@ -3862,7 +4196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BIGVU",
@@ -3885,7 +4221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "KapKap",
@@ -3908,7 +4246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Make-A-Video",
@@ -3931,7 +4271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Stepify",
@@ -3954,7 +4296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Twinsync",
@@ -3977,7 +4321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video2Recipe",
@@ -4000,7 +4346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SendFame",
@@ -4023,7 +4371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatGPT for YouTube",
@@ -4046,7 +4396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VideoMind",
@@ -4069,7 +4421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SummarizeYT",
@@ -4092,7 +4446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Video Summarizer AI",
@@ -4115,7 +4471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Image To Video Generator",
@@ -4138,7 +4496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Footage",
@@ -4161,7 +4521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ai Hugging",
@@ -4184,7 +4546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Kungfu Video Generator",
@@ -4207,7 +4571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Sota Video AI",
@@ -4230,7 +4596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "TaleTok.io",
@@ -4253,7 +4621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIVideoGenerator.me",
@@ -4276,7 +4646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Edimakor",
@@ -4299,7 +4671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Hooked",
@@ -4322,7 +4696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Flow Video AI",
@@ -4345,7 +4721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "2D&3D Video Converter",
@@ -4368,7 +4746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Kissing Video Generator",
@@ -4391,7 +4771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Kiss Video Generator",
@@ -4414,7 +4796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Youtube Summarizer",
@@ -4437,7 +4821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Crevas AI",
@@ -4460,7 +4846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DownTik.app",
@@ -4483,7 +4871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VideoPoet by Google",
@@ -4506,7 +4896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VO3 AI",
@@ -4529,7 +4921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Dubbing.io",
@@ -4552,7 +4946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Image to Video AI",
@@ -4575,7 +4971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vibe Videoing",
@@ -4598,7 +4996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YouArt",
@@ -4621,7 +5021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Yolly AI",
@@ -4644,7 +5046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "KissGen AI",
@@ -4667,7 +5071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Blipix",
@@ -4690,7 +5096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AlephAI.app",
@@ -4713,7 +5121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Thumbr.ai",
@@ -4736,7 +5146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Street Interview AI",
@@ -4759,7 +5171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FluxProWeb | AI Talking Baby Generator",
@@ -4782,7 +5196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Remakeit",
@@ -4805,7 +5221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Transcriptions by Riverside",
@@ -4828,7 +5246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MusicLM by Google",
@@ -4851,7 +5271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vipro AI",
@@ -4874,7 +5296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Voicestars",
@@ -4897,7 +5321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BityClips",
@@ -4920,7 +5346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Imagetocaption.ai",
@@ -4943,7 +5371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YTSummary",
@@ -4966,7 +5396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dreamshorts",
@@ -4989,7 +5421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BlipCut",
@@ -5012,7 +5446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Viva AI",
@@ -5035,7 +5471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mango AI",
@@ -5058,7 +5496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ebsynth",
@@ -5081,7 +5521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Runway Gen-2",
@@ -5104,7 +5546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Deep NostalgiaAi",
@@ -5127,7 +5571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AutoPod",
@@ -5150,7 +5596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AiClips.co",
@@ -5173,7 +5621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Predict",
@@ -5196,7 +5646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Webcameffects",
@@ -5219,7 +5671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Hachi",
@@ -5242,7 +5696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FacePlay",
@@ -5265,7 +5721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Voyager1",
@@ -5288,7 +5746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AnimateDiff",
@@ -5311,7 +5771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lumiere",
@@ -5334,7 +5796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MediaFlows",
@@ -5357,7 +5821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nuz",
@@ -5380,7 +5846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YT Copycat",
@@ -5403,7 +5871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lugs",
@@ -5426,7 +5896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Cebra",
@@ -5449,7 +5921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AICut",
@@ -5472,7 +5946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Galiads",
@@ -5495,7 +5971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Muzaic.studio",
@@ -5518,7 +5996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AskVideo",
@@ -5541,7 +6021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Comment Explorer",
@@ -5564,7 +6046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Proteus",
@@ -5587,7 +6071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CaptionMaster",
@@ -5610,7 +6096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "EazyCaptions",
@@ -5633,7 +6121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Moonvalley",
@@ -5656,7 +6146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Shorts Generator",
@@ -5679,7 +6171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Captiongenerator",
@@ -5702,7 +6196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VideoToTextAI",
@@ -5725,7 +6221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Captioncue",
@@ -5748,7 +6246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Appblit Scribe",
@@ -5771,7 +6271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vid2txt",
@@ -5794,7 +6296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Deepfake Detector",
@@ -5817,7 +6321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Photo AI",
@@ -5840,7 +6346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Animatable",
@@ -5863,7 +6371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Taleblocks",
@@ -5886,7 +6396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Yescribe",
@@ -5909,7 +6421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Cliplama",
@@ -5932,7 +6446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "NewPic.io",
@@ -5955,7 +6471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Visio Studio",
@@ -5978,7 +6496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Photodot AI",
@@ -6001,7 +6521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PixPretty AI",
@@ -6024,7 +6546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AILogoGenerator",
@@ -6047,7 +6571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Logo Maker",
@@ -6070,7 +6596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Logomaster",
@@ -6093,7 +6621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LOGO Theme AI",
@@ -6116,7 +6646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HidingElephant",
@@ -6139,7 +6671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Rast.AI",
@@ -6162,7 +6696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Logorax",
@@ -6185,7 +6721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pandas Make",
@@ -6208,7 +6746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CreateLogo",
@@ -6231,7 +6771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Sologo",
@@ -6254,7 +6796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vanlogo",
@@ -6277,7 +6821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIflyer",
@@ -6300,7 +6846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nano Banana AI",
@@ -6323,7 +6871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LuminaBrush",
@@ -6346,7 +6896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Imagable | AI Image Editor",
@@ -6369,7 +6921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Picsman AI",
@@ -6392,7 +6946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Picnana",
@@ -6415,7 +6971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Somake | Text to Image Generator",
@@ -6438,7 +6996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RenderNet",
@@ -6461,7 +7021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Draw Things: AI-assisted Image Generation",
@@ -6484,7 +7046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Alter Ego AI",
@@ -6507,7 +7071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Styledrop",
@@ -6530,7 +7096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DPTH",
@@ -6553,7 +7121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Magickimg",
@@ -6576,7 +7146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Emu Edit",
@@ -6599,7 +7171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AILab Tools",
@@ -6622,7 +7196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Backgroundremoverai",
@@ -6645,7 +7221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Moonlightai",
@@ -6668,7 +7246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PixelPet",
@@ -6691,7 +7271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Irmo",
@@ -6714,7 +7296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DeepAI",
@@ -6737,7 +7321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Paragraphica",
@@ -6760,7 +7346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIeasypic",
@@ -6783,7 +7371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "WPimagines",
@@ -6806,7 +7396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Artimator",
@@ -6829,7 +7421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FlushAI",
@@ -6852,7 +7446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Humai.in",
@@ -6875,7 +7471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Stylize",
@@ -6898,7 +7496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ExtendImage",
@@ -6921,7 +7521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ArtSpace",
@@ -6944,7 +7546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Img-Cut",
@@ -6967,7 +7571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Fixpix",
@@ -6990,7 +7596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Art Latitude",
@@ -7013,7 +7621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ArtiverseHub",
@@ -7036,7 +7646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PicWonderful",
@@ -7059,7 +7671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pixelhunter",
@@ -7082,7 +7696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "artvisual.ai",
@@ -7105,7 +7721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Visionmorpher",
@@ -7128,7 +7746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nexa4AI",
@@ -7151,7 +7771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "jpgRM",
@@ -7174,7 +7796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PicassoPix",
@@ -7197,7 +7821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DaVinci - AI Art Generator",
@@ -7220,7 +7846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Photoeditor",
@@ -7243,7 +7871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ObjectRemover",
@@ -7266,7 +7896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "NMKD Stable Diffusion",
@@ -7289,7 +7921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Online AI Image Enhancer",
@@ -7312,7 +7946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Oneimg",
@@ -7335,7 +7971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIArtGenerator.net",
@@ -7358,7 +7996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SupaRes AI Image Enhancer",
@@ -7381,7 +8021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Top VS Best",
@@ -7404,7 +8046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Image Enlarger",
@@ -7427,7 +8071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SoulGem",
@@ -7450,7 +8096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Photo Editor",
@@ -7473,7 +8121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "StableDiffusion.vercel",
@@ -7496,7 +8146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Magic Studio",
@@ -7519,7 +8171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Imageeditor.ai",
@@ -7542,7 +8196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nano Banana.org",
@@ -7565,7 +8221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ghibli AI Art",
@@ -7588,7 +8246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Hitpaw AI",
@@ -7611,7 +8271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "NanoAI",
@@ -7634,7 +8296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pixverse AI",
@@ -7657,7 +8321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nana Banana.Pro",
@@ -7680,7 +8346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "4o Image Generation",
@@ -7703,7 +8371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Fluxx AI",
@@ -7726,7 +8396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FramePack AI",
@@ -7749,7 +8421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Waifu2x",
@@ -7772,7 +8446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dream",
@@ -7795,7 +8471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Luma Photon",
@@ -7818,7 +8496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Image Candy",
@@ -7841,7 +8521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Flux Tools",
@@ -7864,7 +8546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BG Remover",
@@ -7887,7 +8571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Image to Image.tech",
@@ -7910,7 +8596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Image Editor Online",
@@ -7933,7 +8621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PixiFixi",
@@ -7956,7 +8646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dreamega AI | Image Effects",
@@ -7979,7 +8671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Anime Ai Art Generator",
@@ -8002,7 +8696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SoulGen",
@@ -8025,7 +8721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IMGN",
@@ -8048,7 +8746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "XJoy AI",
@@ -8071,7 +8771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Durbun",
@@ -8094,7 +8796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Public Prompts",
@@ -8117,7 +8821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pheeds Prompt Silo",
@@ -8140,7 +8846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Relogoai",
@@ -8163,7 +8871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Disney AI Poster",
@@ -8186,7 +8896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IconWizardAI",
@@ -8209,7 +8921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Unstock",
@@ -8232,7 +8946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "KitchenGPT",
@@ -8255,7 +8971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Facetopia",
@@ -8278,7 +8996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIGF",
@@ -8301,7 +9021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Room Genius",
@@ -8324,7 +9046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "T-shirt Designs Mockup Generator",
@@ -8347,7 +9071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IMAGIX",
@@ -8370,7 +9096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IconCraft",
@@ -8393,7 +9121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Photospells",
@@ -8416,7 +9146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Diffusion Logo Studio",
@@ -8439,7 +9171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ELBO Art",
@@ -8462,7 +9196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Metapix",
@@ -8485,7 +9221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Trazo",
@@ -8508,7 +9246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Onepic",
@@ -8531,7 +9271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Zipx",
@@ -8554,7 +9296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IconlabAI",
@@ -8577,7 +9321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MovieAIPoster",
@@ -8600,7 +9346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Enago Read",
@@ -8623,7 +9371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mirrorthink",
@@ -8646,7 +9396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Seaml.es",
@@ -8669,7 +9421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PaperClip",
@@ -8692,7 +9446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Linnk AI: Web Research Assistant & PDF Summarizer",
@@ -8715,7 +9471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DeepPDF",
@@ -8738,7 +9496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Papers GPT",
@@ -8761,7 +9521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Matrices",
@@ -8784,7 +9546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AcademicGPT",
@@ -8807,7 +9571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Advacheck",
@@ -8830,7 +9596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Adept",
@@ -8853,7 +9621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Paperade",
@@ -8876,7 +9646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dropbox AI",
@@ -8899,7 +9671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nonbot",
@@ -8922,7 +9696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SuggestAI",
@@ -8945,7 +9721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Byterat",
@@ -8968,7 +9746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Copilot Hub",
@@ -8991,7 +9771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pocket Hansei",
@@ -9014,7 +9796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Aginsi",
@@ -9037,7 +9821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Adalo",
@@ -9060,7 +9846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AdDogs",
@@ -9083,7 +9871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "agent-qa",
@@ -9106,7 +9896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AI Crying Effect",
@@ -9129,7 +9921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Aider",
@@ -9152,7 +9946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AIToolIndex",
@@ -9175,7 +9971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AITrustList",
@@ -9198,7 +9996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "AlphaDrama",
@@ -9221,7 +10021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Amazon CodeWhisperer",
@@ -9244,7 +10046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Amazon Nova Reel",
@@ -9267,7 +10071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Amazon Rekognition",
@@ -9290,7 +10096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Anima",
@@ -9313,7 +10121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "APPLORE",
@@ -9336,7 +10146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Arc Search",
@@ -9359,7 +10171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Arcmira: YouTube Transcript Search",
@@ -9382,7 +10196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Artbreeder",
@@ -9405,7 +10221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "arXiv",
@@ -9428,7 +10246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Asyntai",
@@ -9451,7 +10271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Augment Code",
@@ -9474,7 +10296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Averroes.ai",
@@ -9497,7 +10321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Base44",
@@ -9520,7 +10346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Bing Chat",
@@ -9543,7 +10371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BlueWillow",
@@ -9566,7 +10396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Botpress",
@@ -9589,7 +10421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Brainly",
@@ -9612,7 +10446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Brave Search",
@@ -9635,7 +10471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Breatic",
@@ -9658,7 +10496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "BrewPage",
@@ -9681,7 +10521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Bubble",
@@ -9704,7 +10546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Carnegie Learning",
@@ -9727,7 +10571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Chatbase",
@@ -9750,7 +10596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Chatfuel",
@@ -9773,7 +10621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatGPT Search",
@@ -9796,7 +10646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CiteMe",
@@ -9819,7 +10671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CitePod",
@@ -9842,7 +10696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Claude Code",
@@ -9865,7 +10721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ClipReap",
@@ -9888,7 +10746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Clout",
@@ -9911,7 +10771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CodeGuru",
@@ -9934,7 +10796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CodeT5",
@@ -9957,7 +10821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Codex Lookout",
@@ -9980,7 +10846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "codex-profiles",
@@ -10003,7 +10871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Cognii",
@@ -10026,7 +10896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ComfyUI",
@@ -10049,7 +10921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Continue.dev",
@@ -10072,7 +10946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Coursera",
@@ -10095,7 +10971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Coze",
@@ -10118,7 +10996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CrakSEO Search Console MCP",
@@ -10141,7 +11021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Cutora AI",
@@ -10164,7 +11046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "cv.cm/v",
@@ -10187,7 +11071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DALL-E",
@@ -10210,7 +11096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dante AI",
@@ -10233,14 +11121,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Deep Research",
   "url": "https://openai.com/index/introducing-deep-research/",
   "category": "research",
   "sub": "search",
-  "free": null,
+  "free": true,
   "desc": "AI tool for searching with cited sources.",
   "best": "Best for searching with cited sources.",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
@@ -10256,7 +11146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://openai.com/index/introducing-deep-research/"
  },
  {
   "name": "Deno Deploy",
@@ -10279,7 +11171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DESIGN:OS Studio",
@@ -10302,7 +11196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Detectron2",
@@ -10325,7 +11221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Dialogflow",
@@ -10348,7 +11246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DisconfirmAI",
@@ -10371,7 +11271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DreamStudio",
@@ -10394,7 +11296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Duolingo",
@@ -10417,7 +11321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Durofy",
@@ -10440,7 +11346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "EarlyLore",
@@ -10463,7 +11371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "EditableImage",
@@ -10486,7 +11396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Effect Video",
@@ -10509,7 +11421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Elispeak",
@@ -10532,7 +11446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Exa",
@@ -10555,7 +11471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Face++",
@@ -10578,7 +11496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FalcoScan",
@@ -10601,7 +11521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Figma AI",
@@ -10624,7 +11546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "fix-this-page",
@@ -10647,7 +11571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Fliki",
@@ -10670,7 +11596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FlutterFlow",
@@ -10693,7 +11621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FLUX",
@@ -10716,7 +11646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Fotor AI",
@@ -10739,7 +11671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Gemini Code Assist",
@@ -10762,7 +11696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Genspark",
@@ -10785,7 +11721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Glide",
@@ -10808,7 +11746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google AI Overview",
@@ -10831,7 +11771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google AppSheet",
@@ -10854,7 +11796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google Cloud Vision",
@@ -10877,7 +11821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google Imagen",
@@ -10900,7 +11846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google Scholar",
@@ -10923,7 +11871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Google Veo",
@@ -10946,7 +11896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Haiper AI",
@@ -10969,7 +11921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HoneyVid",
@@ -10992,7 +11946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HyperFrames Studio",
@@ -11015,7 +11971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IdeaMade",
@@ -11038,7 +11996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ideoy",
@@ -11061,7 +12021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IELTS Writing Practice",
@@ -11084,7 +12046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Imagera",
@@ -11107,7 +12071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Intercom Fin",
@@ -11130,7 +12096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "IntroVideo",
@@ -11153,7 +12121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Jasper Art",
@@ -11176,7 +12146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Jules",
@@ -11199,7 +12171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Kagi",
@@ -11222,7 +12196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Karaoke Captions",
@@ -11245,7 +12221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Keenable",
@@ -11268,7 +12246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Khan Academy",
@@ -11291,7 +12271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Kid Story",
@@ -11314,7 +12296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Klaruvo",
@@ -11337,7 +12321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Krea AI",
@@ -11360,7 +12346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Launch Automation Redesign",
@@ -11383,7 +12371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LibreAI",
@@ -11406,7 +12396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lindy.ai",
@@ -11429,7 +12421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lindy Build",
@@ -11452,7 +12446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LogNorm",
@@ -11475,7 +12471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Magic Hour",
@@ -11498,7 +12496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Make (Integromat)",
@@ -11521,7 +12521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MakeImg",
@@ -11544,7 +12546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ManyChat",
@@ -11567,7 +12571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MaxVideoAI",
@@ -11590,7 +12596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "md²",
@@ -11613,7 +12621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MediaPipe",
@@ -11636,7 +12646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Microsoft Power Platform",
@@ -11659,7 +12671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "MiniMax Hailuo",
@@ -11682,7 +12696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mockup Photos",
@@ -11705,7 +12721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nanonets",
@@ -11728,7 +12746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Newly",
@@ -11751,7 +12771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "NightCafe",
@@ -11774,7 +12796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Nujan",
@@ -11797,7 +12821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "objekto.io",
@@ -11820,7 +12846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Oh My Hermes",
@@ -11843,7 +12871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "OpenArt",
@@ -11866,7 +12896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "OpenCV",
@@ -11889,7 +12921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Orbi",
@@ -11912,7 +12946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "OrkasVideoStudio",
@@ -11935,7 +12971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "OutSystems Agent Workbench",
@@ -11958,7 +12996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Papers with Code",
@@ -11981,7 +13021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PawMambo",
@@ -12004,7 +13046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Penpot",
@@ -12027,7 +13071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Perplexity Comet",
@@ -12050,7 +13096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Photomath",
@@ -12073,7 +13121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PixGT",
@@ -12096,7 +13146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pixwit",
@@ -12119,7 +13171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ponder",
@@ -12142,7 +13196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Prisma",
@@ -12165,7 +13221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ProRemover",
@@ -12188,7 +13246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pyramidal Flow",
@@ -12211,7 +13271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Qodo",
@@ -12234,7 +13296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Quizlet",
@@ -12257,7 +13321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Railway",
@@ -12280,7 +13346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RankedAITool",
@@ -12303,7 +13371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Rasa",
@@ -12326,7 +13396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Replit Agent",
@@ -12349,7 +13421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ResearchGate",
@@ -12372,7 +13446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Roboflow",
@@ -12395,7 +13471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RoomLab.app",
@@ -12418,7 +13496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "RoomMaker AI",
@@ -12441,7 +13521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ScanRead.ai",
@@ -12464,7 +13546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Scientific Figure",
@@ -12487,7 +13571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Seedream 5.5",
@@ -12510,7 +13596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "shortshort",
@@ -12533,7 +13621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Simplified AI",
@@ -12556,7 +13646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Slashspace",
@@ -12579,7 +13671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Socratic by Google",
@@ -12602,7 +13696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SonarQube",
@@ -12625,7 +13721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Spline",
@@ -12648,7 +13746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SpriteCanvas",
@@ -12671,7 +13771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Stable Diffusion",
@@ -12694,7 +13796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Steve AI",
@@ -12717,7 +13821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "StudyArena",
@@ -12740,7 +13846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Stunna",
@@ -12763,7 +13871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Supabase AI",
@@ -12786,7 +13896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Suriya",
@@ -12809,7 +13921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Synthesis",
@@ -12832,7 +13946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tableau",
@@ -12855,7 +13971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tabnine",
@@ -12878,7 +13996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tessl",
@@ -12901,7 +14021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tidio",
@@ -12924,7 +14046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Unsora",
@@ -12947,7 +14071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VideoText",
@@ -12970,7 +14096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vidney",
@@ -12993,7 +14121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Visla",
@@ -13016,7 +14146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Visual Maker AI",
@@ -13039,7 +14171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Voiceflow",
@@ -13062,7 +14196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "voxelyo",
@@ -13085,7 +14221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "VoxSail",
@@ -13108,7 +14246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Wan 3.5",
@@ -13131,7 +14271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Watch YouTube Highlights",
@@ -13154,7 +14296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Wedding AI",
@@ -13177,7 +14321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Whiteboard AI Tutor",
@@ -13200,7 +14346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Darknet YOLO",
@@ -13223,7 +14371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ultralytics YOLO",
@@ -13246,7 +14396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YumCut",
@@ -13269,7 +14421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "YYLO",
@@ -13292,7 +14446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Zapier",
@@ -13315,7 +14471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Zed",
@@ -13338,7 +14496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ZOOOP",
@@ -13361,7 +14521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "ChatGPT",
@@ -13384,7 +14546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://chatgpt.com/pricing"
  },
  {
   "name": "GPTExcel",
@@ -13407,14 +14571,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://gptexcel.uk/pricing"
  },
  {
   "name": "Numerous.ai",
   "url": "https://numerous.ai/",
   "category": "excel",
   "sub": "automate",
-  "free": true,
+  "free": false,
   "desc": "Runs AI prompts right inside your spreadsheet cells.",
   "best": "Repeating an AI task across hundreds of rows",
   "limits": "Free tier caps how many AI calls you get.",
@@ -13430,7 +14596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://numerous.ai/pricing"
  },
  {
   "name": "SheetAI",
@@ -13453,7 +14621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.sheetai.app/pricing"
  },
  {
   "name": "Ajelix",
@@ -13476,7 +14646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://ajelix.com/pricing"
  },
  {
   "name": "Formula Bot",
@@ -13499,7 +14671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://betteranalyst.com/pricing"
  },
  {
   "name": "Rows",
@@ -13522,7 +14696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://rows.com/pricing"
  },
  {
   "name": "Coefficient",
@@ -13545,7 +14721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://coefficient.io/pricing"
  },
  {
   "name": "Julius AI",
@@ -13568,7 +14746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Akkio",
@@ -13591,7 +14771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Arcwise AI",
@@ -13614,7 +14796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vercel v0",
@@ -13637,7 +14821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://v0.app/pricing"
  },
  {
   "name": "Lovable",
@@ -13660,7 +14846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://lovable.dev/pricing"
  },
  {
   "name": "Bolt.new",
@@ -13683,7 +14871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://bolt.new/pricing"
  },
  {
   "name": "Framer",
@@ -13706,7 +14896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.framer.com/pricing"
  },
  {
   "name": "Wix AI",
@@ -13729,7 +14921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.wix.com/pricing"
  },
  {
   "name": "Webflow",
@@ -13752,7 +14946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://webflow.com/pricing"
  },
  {
   "name": "Relume",
@@ -13775,7 +14971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.relume.ai/pricing"
  },
  {
   "name": "Uizard",
@@ -13798,7 +14996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://uizard.io/pricing"
  },
  {
   "name": "Cursor",
@@ -13821,7 +15021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://cursor.com/pricing"
  },
  {
   "name": "GitHub Copilot",
@@ -13844,7 +15046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://github.com/features/copilot"
  },
  {
   "name": "Replit",
@@ -13867,7 +15071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Windsurf",
@@ -13890,7 +15096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://windsurf.com/pricing"
  },
  {
   "name": "Jimdo AI",
@@ -13913,7 +15121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.jimdo.com/pricing"
  },
  {
   "name": "Mixo",
@@ -13936,14 +15146,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "TeleportHQ",
   "url": "https://teleporthq.io/",
   "category": "website",
   "sub": "build",
-  "free": true,
+  "free": false,
   "desc": "AI website builder with real code you can export.",
   "best": "Building a site and keeping the code",
   "limits": "Free tier limits projects.",
@@ -13959,7 +15171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://teleporthq.io/pricing"
  },
  {
   "name": "Durable",
@@ -13982,7 +15196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "10Web",
@@ -14005,7 +15221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Hostinger AI",
@@ -14028,7 +15246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.hostinger.com/pricing"
  },
  {
   "name": "Hocoos",
@@ -14051,7 +15271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "CapCut",
@@ -14074,7 +15296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.capcut.com/pricing"
  },
  {
   "name": "Descript",
@@ -14097,7 +15321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.descript.com/pricing"
  },
  {
   "name": "Runway",
@@ -14120,7 +15346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://runway.com/pricing"
  },
  {
   "name": "Pictory",
@@ -14143,14 +15371,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "InVideo",
   "url": "https://invideo.io/",
   "category": "video",
   "sub": "generate",
-  "free": true,
+  "free": false,
   "desc": "AI video generator with templates for every platform.",
   "best": "Fast promo and social videos from a prompt",
   "limits": "Free plan watermarks exports.",
@@ -14166,7 +15396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://invideo.io/pricing"
  },
  {
   "name": "OpusClip",
@@ -14189,7 +15421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Kapwing",
@@ -14212,7 +15446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.kapwing.com/pricing"
  },
  {
   "name": "Veed.io",
@@ -14235,7 +15471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.veed.io/pricing"
  },
  {
   "name": "HeyGen",
@@ -14258,7 +15496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.heygen.com/pricing"
  },
  {
   "name": "Synthesia",
@@ -14281,7 +15521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lumen5",
@@ -14304,7 +15546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://lumen5.com/pricing"
  },
  {
   "name": "Animoto",
@@ -14327,7 +15571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://animoto.com/pricing"
  },
  {
   "name": "Clipchamp",
@@ -14350,7 +15596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://clipchamp.com/pricing"
  },
  {
   "name": "Wisecut",
@@ -14373,7 +15621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://wisecut.ai/pricing"
  },
  {
   "name": "Submagic",
@@ -14396,7 +15646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Captions",
@@ -14419,7 +15671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Munch",
@@ -14442,7 +15696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Vizard",
@@ -14465,7 +15721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Pika",
@@ -14488,14 +15746,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://pika.art/pricing"
  },
  {
   "name": "Luma Dream Machine",
   "url": "https://lumalabs.ai/",
   "category": "video",
   "sub": "generate",
-  "free": true,
+  "free": false,
   "desc": "Generates realistic video from text and images.",
   "best": "Realistic AI video from a prompt",
   "limits": "Free tier has a monthly generation cap.",
@@ -14511,7 +15771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://lumalabs.ai/pricing"
  },
  {
   "name": "Kling",
@@ -14534,7 +15796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://kling.ai/pricing"
  },
  {
   "name": "Hailuo",
@@ -14557,7 +15821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://hailuoai.video/pricing"
  },
  {
   "name": "Sora",
@@ -14580,7 +15846,9 @@
   "http": 403,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": false,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "FlexClip",
@@ -14603,7 +15871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.flexclip.com/pricing"
  },
  {
   "name": "Filmora",
@@ -14626,7 +15896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "DaVinci Resolve",
@@ -14649,7 +15921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.blackmagicdesign.com/products/davinciresolve"
  },
  {
   "name": "Riverside",
@@ -14672,7 +15946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://riverside.com/pricing"
  },
  {
   "name": "Gling",
@@ -14695,7 +15971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Timebolt",
@@ -14718,7 +15996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Canva",
@@ -14741,7 +16021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Midjourney",
@@ -14764,7 +16046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Leonardo AI",
@@ -14787,14 +16071,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Ideogram",
   "url": "https://ideogram.ai/",
   "category": "design",
   "sub": "image",
-  "free": true,
+  "free": false,
   "desc": "AI images that get text right — great for logos and posters.",
   "best": "Images with readable text in them",
   "limits": "Free plan has a weekly credit limit.",
@@ -14810,7 +16096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://ideogram.ai/pricing"
  },
  {
   "name": "Adobe Firefly",
@@ -14833,7 +16121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://firefly.adobe.com/pricing"
  },
  {
   "name": "Looka",
@@ -14856,7 +16146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Brandmark",
@@ -14879,7 +16171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://brandmark.io/pricing"
  },
  {
   "name": "LogoAI",
@@ -14902,7 +16196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Freepik AI",
@@ -14925,14 +16221,16 @@
   "http": 403,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": false,
-  "verified_via": "curl+browser-fetch"
+  "verified_via": "curl+browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Remove.bg",
   "url": "https://removebg.com",
   "category": "design",
   "sub": "photo",
-  "free": true,
+  "free": null,
   "desc": "Removes image backgrounds in one click.",
   "best": "Cutting out backgrounds instantly",
   "limits": "removebg.com now redirects to Canva’s background remover (the vendor’s own sunset redirect). Free plan gives limited free credits.",
@@ -14948,7 +16246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl+browser-fetch"
+  "verified_via": "curl+browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Playground AI",
@@ -14971,7 +16271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://playgroundai.com/pricing"
  },
  {
   "name": "Recraft",
@@ -14994,7 +16296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.recraft.ai/pricing"
  },
  {
   "name": "Kittl",
@@ -15017,7 +16321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.kittl.com/pricing"
  },
  {
   "name": "VistaCreate",
@@ -15040,7 +16346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://create.vista.com/plans/"
  },
  {
   "name": "Microsoft Designer",
@@ -15063,14 +16371,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://designer.microsoft.com/"
  },
  {
   "name": "Pixlr",
   "url": "https://pixlr.com/",
   "category": "design",
   "sub": "photo",
-  "free": true,
+  "free": null,
   "desc": "Free browser photo editor with AI tools.",
   "best": "Quick photo edits in the browser",
   "limits": "Free plan shows ads and limits saves.",
@@ -15086,7 +16396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Fotor",
@@ -15109,7 +16421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.fotor.com/pricing/"
  },
  {
   "name": "Khroma",
@@ -15132,7 +16446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.khroma.co/"
  },
  {
   "name": "Fontjoy",
@@ -15155,7 +16471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://fontjoy.com/"
  },
  {
   "name": "Coolors",
@@ -15178,7 +16496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://coolors.co/pricing"
  },
  {
   "name": "Placeit",
@@ -15201,7 +16521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Designs.ai",
@@ -15224,7 +16546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Stockimg AI",
@@ -15247,14 +16571,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Flair AI",
   "url": "https://flair.ai/",
   "category": "design",
   "sub": "photo",
-  "free": null,
+  "free": true,
   "desc": "AI product photos — drag a product onto any scene.",
   "best": "Product photos without a studio",
   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay.",
@@ -15270,14 +16596,16 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://flair.ai/pricing"
  },
  {
   "name": "Pebblely",
   "url": "https://pebblely.com/",
   "category": "design",
   "sub": "photo",
-  "free": true,
+  "free": false,
   "desc": "Turns plain product photos into studio shots.",
   "best": "E-commerce product photos, free to start",
   "limits": "Free plan limits images per month.",
@@ -15293,7 +16621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://pebblely.com/pricing/"
  },
  {
   "name": "Claid.ai",
@@ -15316,7 +16646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Let's Enhance",
@@ -15339,7 +16671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://letsenhance.io/pricing"
  },
  {
   "name": "Perplexity",
@@ -15362,7 +16696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.perplexity.ai/enterprise/pricing"
  },
  {
   "name": "Elicit",
@@ -15385,7 +16721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Consensus",
@@ -15408,7 +16746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://consensus.app/pricing"
  },
  {
   "name": "Semantic Scholar",
@@ -15431,7 +16771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.semanticscholar.org/"
  },
  {
   "name": "NotebookLM",
@@ -15454,7 +16796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://notebooklm.google.com/"
  },
  {
   "name": "Scite",
@@ -15477,7 +16821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Connected Papers",
@@ -15500,7 +16846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.connectedpapers.com/pricing"
  },
  {
   "name": "Litmaps",
@@ -15523,7 +16871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.litmaps.com/pricing"
  },
  {
   "name": "Research Rabbit",
@@ -15546,7 +16896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.researchrabbit.ai/pricing"
  },
  {
   "name": "Humata",
@@ -15569,7 +16921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.humata.ai/pricing"
  },
  {
   "name": "Explainpaper",
@@ -15592,7 +16946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.explainpaper.com/pricing"
  },
  {
   "name": "You.com",
@@ -15615,7 +16971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://you.com/pricing"
  },
  {
   "name": "SciSpace",
@@ -15638,7 +16996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://scispace.com/pricing"
  },
  {
   "name": "Jenni AI",
@@ -15661,7 +17021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://jenni.ai/pricing"
  },
  {
   "name": "Paperpal",
@@ -15684,7 +17046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://paperpal.com/pricing"
  },
  {
   "name": "Scholarcy",
@@ -15707,7 +17071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Genei",
@@ -15730,7 +17096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Afforai",
@@ -15753,7 +17121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://logically.app/pricing"
  },
  {
   "name": "Inciteful",
@@ -15776,7 +17146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://incitefulmed.com/pricing"
  },
  {
   "name": "OpenRead",
@@ -15799,7 +17171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.openread.academy/pricing"
  },
  {
   "name": "ChatPDF",
@@ -15822,7 +17196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://www.chatpdf.com/"
  },
  {
   "name": "AskYourPDF",
@@ -15845,7 +17221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://askyourpdf.com/pricing"
  },
  {
   "name": "Unriddle",
@@ -15868,7 +17246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "SciSummary",
@@ -15891,7 +17271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Claude",
@@ -15914,7 +17296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
-  "verified_via": "browser-fetch"
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://claude.ai/pricing"
  },
  {
   "name": "Layla AI",
@@ -15937,7 +17321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tripplanner AI",
@@ -15960,7 +17346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Aitinerary",
@@ -15983,7 +17371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Her Trip Planner",
@@ -16006,7 +17396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Tripetta",
@@ -16029,7 +17421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Explra",
@@ -16052,7 +17446,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Memrise",
@@ -16075,7 +17471,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Mondly",
@@ -16098,7 +17496,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "HelloTalk",
@@ -16121,7 +17521,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Preply",
@@ -16144,7 +17546,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Langotalk",
@@ -16167,7 +17571,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "LingoLooper",
@@ -16190,7 +17596,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Lingvist",
@@ -16213,7 +17621,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://lingvist.com/pricing"
  },
  {
   "name": "HubSpot",
@@ -16236,7 +17646,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Close",
@@ -16259,7 +17671,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://close.com/pricing"
  },
  {
   "name": "Pipedrive",
@@ -16282,7 +17696,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://pipedrive.com/pricing"
  },
  {
   "name": "Salesforce",
@@ -16305,7 +17721,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://salesforce.com/platform"
  },
  {
   "name": "Attio",
@@ -16328,7 +17746,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://attio.com/pricing"
  },
  {
   "name": "EngageBay",
@@ -16351,7 +17771,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://engagebay.com/pricing"
  },
  {
   "name": "Streak",
@@ -16374,7 +17796,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://streak.com/ai"
  },
  {
   "name": "Mailchimp",
@@ -16397,7 +17821,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://mailchimp.com/pricing"
  },
  {
   "name": "ActiveCampaign",
@@ -16420,7 +17846,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://activecampaign.com/pricing"
  },
  {
   "name": "MailerLite",
@@ -16443,7 +17871,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://mailerlite.com/pricing"
  },
  {
   "name": "GetResponse",
@@ -16466,7 +17896,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://getresponse.com/pricing"
  },
  {
   "name": "Klaviyo",
@@ -16489,7 +17921,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://klaviyo.com/pricing"
  },
  {
   "name": "Omnisend",
@@ -16512,7 +17946,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://omnisend.com/pricing"
  },
  {
   "name": "Mailmodo",
@@ -16535,7 +17971,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://mailmodo.com/pricing"
  },
  {
   "name": "Erase.bg",
@@ -16558,7 +17996,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://erase.bg/pricing"
  },
  {
   "name": "Slazzer",
@@ -16581,7 +18021,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://slazzer.com/pricing"
  },
  {
   "name": "Clipping Magic",
@@ -16604,7 +18046,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://clippingmagic.com/pricing"
  },
  {
   "name": "PhotoScissors",
@@ -16627,7 +18071,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://photoscissors.com/pricing"
  },
  {
   "name": "Removal.ai",
@@ -16650,7 +18096,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://removal.ai/pricing"
  },
  {
   "name": "Clipdrop",
@@ -16673,7 +18121,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://clipdrop.co/pricing"
  },
  {
   "name": "Pixian.AI",
@@ -16696,7 +18146,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://pixian.ai/pricing"
  },
  {
   "name": "Resume.io",
@@ -16719,7 +18171,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://resume.io/pricing"
  },
  {
   "name": "Novoresume",
@@ -16742,7 +18196,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://novoresume.com/pricing"
  },
  {
   "name": "Kickresume",
@@ -16765,7 +18221,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://kickresume.com/en/pricing"
  },
  {
   "name": "FlowCV",
@@ -16788,7 +18246,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://flowcv.com/pricing"
  },
  {
   "name": "Rezi",
@@ -16811,7 +18271,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://rezi.ai/pricing"
  },
  {
   "name": "Jobfy",
@@ -16834,7 +18296,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "iLovePDF",
@@ -16857,7 +18321,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://ilovepdf.com/pricing"
  },
  {
   "name": "PDFCandy",
@@ -16880,7 +18346,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "TopPDF",
@@ -16903,7 +18371,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "PDF Converter",
@@ -16926,7 +18396,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": null,
+  "pricingUrl": null
  },
  {
   "name": "Foxit",
@@ -16949,7 +18421,9 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://foxit.com/pricing"
  },
  {
   "name": "UPDF",
@@ -16972,6 +18446,8 @@
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
-  "verified_via": "curl"
+  "verified_via": "curl",
+  "pricingCheckedAt": "2026-12-26",
+  "pricingUrl": "https://updf.com/pricing"
  }
 ]

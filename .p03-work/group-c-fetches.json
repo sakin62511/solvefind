@@ -1,0 +1,2673 @@
+[
+ {
+  "name": "Adobe Firefly",
+  "url": "https://firefly.adobe.com/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.adobe.com/products/firefly/plans.html",
+    "httpStatus": 403,
+    "finalUrl": "https://www.adobe.com/products/firefly/plans.html",
+    "bodyBytes": 404,
+    "signalLines": [
+     "You don't have permission to access \"http://www.adobe.com/products/firefly/plans.html\" on this server."
+    ],
+    "textSample": "Access Denied | Access Denied | You don't have permission to access \"http://www.adobe.com/products/firefly/plans.html\" on this server. | Reference #18.d592117.1798304767.225407d5 | https://errors.edgesuite.net/18.d592117.1798304767.225407d5"
+   },
+   {
+    "pricingUrl": "https://firefly.adobe.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://firefly.adobe.com/pricing",
+    "bodyBytes": 16902,
+    "signalLines": [],
+    "textSample": "Adobe Firefly: Your all-in-one AI creative studio"
+   }
+  ]
+ },
+ {
+  "name": "Brandmark",
+  "url": "https://brandmark.io/",
+  "category": "design",
+  "sub": "logo",
+  "catalogFree": false,
+  "attempts": [
+   {
+    "pricingUrl": "https://brandmark.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://brandmark.io/pricing/",
+    "bodyBytes": 21889,
+    "signalLines": [
+     "Brandmark - pricing and package information",
+     "Pricing",
+     "Pricing",
+     "One simple price",
+     "Basic",
+     "Enterprise",
+     "We’ll do it for you, absolutely free",
+     "generate unlimited logos for free",
+     "Try Brandmark for free, no account needed",
+     "Check out our free tools for color, font and logo design"
+    ],
+    "textSample": "Brandmark - pricing and package information | Menu | Tools | --> | Pricing | Support | Login | v3 | Brand | Mark | Tools | --> | Pricing | Support | Login | v3 | Buy it for life | One simple price | Basic | 35 | $ | one-time | Logo files in PNG and vector format | Designer | 95 | $ | one-time | Logo source files | Unlimited design revisions | Brand guidelines | One-page websites | Business card designs | Social media designs | Presentation designs | See sample assets | Enterprise | 195 | $ | one-time | Everything in the designer package | Up to 10 fully original hand-crafted concepts | Font download | I'm not a designer, when I had to make a logo I found myself staring at a blank screen. Brandmark made the process actually enjoyable | Valentyna Kuzmych | CEO, PubLaw Project | I tried other logo makers and Brandmark is the best value. Quality is exceptional and includes a complete branding solution for my company | Courtney Costrino | Founder, Noble Tide LLC | I was afraid to pay thousands for a logo that didn't turn out right for my business. The Brandmark team helped me create a logo that I love! | Sarah Locatelli | Founder, Loctia | No more designer anxiety | Get your logo instantly, not in weeks. | Need a tweak to your design? | We’ll do it for you, absolutely free | No monthly charges | Pay once, get access to our branding tools forever. | Full copyright included | For use in commercial and personal projects | Unlimited revisions"
+   }
+  ]
+ },
+ {
+  "name": "Canva",
+  "url": "https://www.canva.com/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.canva.com/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://www.canva.com/pricing",
+    "bodyBytes": 755162,
+    "signalLines": [],
+    "textSample": "Canva | We’ll have you designing again soon | If you can’t get past this page, | visit the Help Centre | to see why this is happening. | RayID: a701acf2ed45f142"
+   },
+   {
+    "pricingUrl": "https://www.canva.com/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://www.canva.com/pricing/",
+    "bodyBytes": 755156,
+    "signalLines": [],
+    "textSample": "Canva | We’ll have you designing again soon | If you can’t get past this page, | visit the Help Centre | to see why this is happening. | RayID: a701ad091e1d7986"
+   },
+   {
+    "pricingUrl": "https://www.canva.com/",
+    "httpStatus": 403,
+    "finalUrl": "https://www.canva.com/",
+    "bodyBytes": 755120,
+    "signalLines": [],
+    "textSample": "Canva | We’ll have you designing again soon | If you can’t get past this page, | visit the Help Centre | to see why this is happening. | RayID: a701ad2058e5689b"
+   }
+  ]
+ },
+ {
+  "name": "Coolors",
+  "url": "https://coolors.co/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://coolors.co/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://coolors.co/pricing",
+    "bodyBytes": 601093,
+    "signalLines": [
+     "Pricing - Coolors",
+     "Go Pro",
+     "Free Fonts",
+     "Go Pro",
+     "Go Pro",
+     "Free Fonts",
+     "Pricing",
+     "Go Pro",
+     "Free",
+     "Current Plan",
+     "Downgrade to Free",
+     "Basic public profile page",
+     "Current Plan",
+     "Downgrade to Free",
+     "All the benefits of the Pro plan",
+     "Pro",
+     "You are trialing this plan.",
+     "Current Plan",
+     "3000 credits/mo",
+     "Pro Profile page",
+     "Pro features",
+     "Pro Profile page",
+     "Can I use Coolors for free?",
+     "Yes. Coolors is always free to use for everyone. You can choose to upgrade to Coolors Pro for access to premium tools and content.",
+     "Does Coolors have any time-limits or trials?",
+     "Our free plan has no time-limits so you can use Coolors for as long as you need before deciding to upgrade.",
+     "Yes. You can manage your plan 24/7 in your account section. Downgrade to free plan will occur at the end of paid period.",
+     "What happens to saved palettes when downgrading to free?",
+     "Your content won't be deleted. Anyway, since the free plan has limitations in the number of palettes, projects and collections, in order to save new you'll need to delete older first.",
+     "Yes. By becoming a Pro user you will unlock all the features on any Coolors product like website, mobile apps and plugins.",
+     "We can't offer discounts at the moment. However, we are planning to launch a special plan for schools and non-profits in the future.",
+     "Browse free fonts",
+     "Pricing",
+     "PRO",
+     "PRO",
+     "PRO",
+     "PRO",
+     "PRO",
+     "PRO",
+     "PRO"
+    ],
+    "textSample": "Pricing - Coolors | --> | Tools | Go Pro | Sign in | Sign up | Palette Generator | Explore Palettes | Image Picker | Contrast Checker | Palette Visualizer | Color Picker | Tailwind Color | Color Bot | Discover | List of colors | Browse Gradients | Create a Gradient | Make a Gradient Palette | Image Converter | Photo Editor | Image Recolor | Collage Maker | Free Fonts | Download | iOS App | Figma Plugin | Chrome Extension | Account | Sign in | Sign up | Go Pro | Account | Dashboard | Profile | Account | Go Pro | Sign out | Palette Generator | Create unique color palettes quickly and effortlessly. | Explore Palettes | Discover millions of color palettes by topic, style and color. | Image Picker | Extract beautiful colors from any image with ease. | Contrast Checker | Ensure your designs meet accessibility standards. | Palette Visualizer | Check your colors on real designs in real-time. | Color Picker | Get useful info about any color like meaning, variations and accessibility. | Tailwind Colors | Create and preview your tailwind palettes on real UI designs. | Color Bot | Chat with our AI-powered bot and get color suggestions. | Discover | List of Colors | List of Gradients | Gradient Maker | Gradient Palette | Image Converter"
+   }
+  ]
+ },
+ {
+  "name": "Fontjoy",
+  "url": "https://fontjoy.com/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://fontjoy.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://fontjoy.com/",
+    "bodyBytes": 7028,
+    "signalLines": [],
+    "textSample": "Fontjoy - Generate font pairings in one click | Montserrat | Generate | Font pairing made simple | Lora | Generate font combinations with deep learning | Hind Madurai | Click (Generate) to create a new font pairing, (Lock) to lock fonts that you want to keep, and (Edit) to choose a font manually. The text is editable, try replacing it with your company name or other copy. | The goal of font pairing is to select fonts that share an overarching theme yet have a pleasing contrast. Which fonts work together is largely a matter of intuition, but we approach this problem with a neural net. See Github for more technical details. | How it works | Github | Font visualizer | Logo maker | Keep in touch | news related to Fontjoy and deep learning, a few times a year. | Font pairing made simple | Font name"
+   }
+  ]
+ },
+ {
+  "name": "Ideogram",
+  "url": "https://ideogram.ai/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://ideogram.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://ideogram.ai/pricing/",
+    "bodyBytes": 559812,
+    "signalLines": [
+     "Pricing: Plans, Credits and API Rates | Ideogram",
+     "API pricing",
+     "Pricing",
+     "Enterprise",
+     "API pricing",
+     "Pricing",
+     "Enterprise",
+     "Simple pricing for creatives and agents",
+     "Seedream 5.0 Pro",
+     "Nano Banana Pro",
+     "Teams & Enterprise",
+     "Plus plan",
+     "$24 in credits/mo.",
+     "Share a few details and our team will follow up about enterprise customization, API,",
+     "Enterprise Customization"
+    ],
+    "textSample": "Pricing: Plans, Credits and API Rates | Ideogram | Models & Tools | Models | Ideogram 4.6 Dev | Open weights you can run yourself. | Ideogram 4.6 | Our newest image model. | Ideogram 4.6 Layerize | Turns an image into layers. | Ideogram 4.5 | Fast, accurate text in images. | Ideogram 3.0 | Realistic images and styles. | Ideogram Vector | Native SVG output. | View all models | Create | AI image generator | Create images from a text description. | AI logo generator | Logo concepts with your name in them. | Meme generator | An original meme with your caption in it. | AI character generator | Keep one character consistent across images. | Image to SVG | Turn a raster image into clean vectors. | Transparent background | Generate images with no background. | View all tools | Edit | AI photo editor | Edit a photo by describing the change. | Image enhancer | Clean up and enlarge a low-quality photo. | Precise Edit | Change one area and keep the rest. | Background remover | Cut out a subject in one click. | Object remover | Erase what you don't want. | Upscaler | Raise resolution and sharpen detail. | View all tools | Produce at scale | Ad Resizer | One ad in every size you need. | Colorways | Show a product in every color. | Material Swap | Try new fabrics and finishes. | Mockup generator | Place a design on products. | View all tools | Use cases | By industry | Retail & e-commerce | Fashion & apparel | Beauty & personal care | Home & furniture"
+   }
+  ]
+ },
+ {
+  "name": "Khroma",
+  "url": "https://www.khroma.co/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.khroma.co/",
+    "httpStatus": 200,
+    "finalUrl": "https://www.khroma.co/",
+    "bodyBytes": 8685,
+    "signalLines": [],
+    "textSample": "Khroma – AI Color Palette Generator for Designers | Aa | #FFD166 / #8F1240 | #6EA8FF → #FF4F86 | Design with colors you love. | Khroma uses AI to learn which colors you like and creates limitless palettes for you to | discover, search, and save. | Get started | Generate | Aa | Aa | #12233F / #7CF0C8 | #FFB36B → #FF3D8B | About Khroma | @khromacolors | Aa | ©2026 | Khroma | Made by | George Hastings"
+   }
+  ]
+ },
+ {
+  "name": "Kittl",
+  "url": "https://www.kittl.com:443/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.kittl.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.kittl.com/pricing",
+    "bodyBytes": 196030,
+    "signalLines": [
+     "Kittl pricing: compare Free, Pro, Expert, and Max plans",
+     "Pricing",
+     "Design anything with the right plan",
+     "As all-in-one, Kittl saves a 3 person team over $4,185 per year compared to the price of comparable asset sources.",
+     "You get 50% off your first billing period. On a monthly plan, that's your first month. On an annual plan, it's your first year.",
+     "Can I use Kittl for free?",
+     "Yes — the free plan is your creative starting point.",
+     "You get access to curated templates and tools — perfect for trying things out, exploring the editor, learning to design like a pro, or making passion projects.",
+     "Ready to sell your designs, work with clients, or scale campaigns? That’s where paid plans come in.",
+     "Why are some templates only available on paid plans?",
+     "Kittl’s 10,000+ Premium Templates and Mockups are created by world-class independent designers.",
+     "On free plans, you can explore a hand-picked selection, but upgrading unlocks the full library",
+     "What’s included in paid plans?",
+     "With a paid plan, you unlock:",
+     "- Full access to premium templates and assets",
+     "If you sell products, run a brand, or deliver creative work — this is where Kittl becomes a true creative engine. For a detailed overview, have a look on the table above to compare features per plan.",
+     "Plans renew monthly or annually, depending on what you choose.",
+     "Invite others to co-create, edit, and manage designs together in one shared space. Perfect for brand teams, agencies, or creative partners. Viewers are always free. Additional editors will be charged according to the plan you choose.",
+     "Yes — with the right plan, you’re fully covered.",
+     "- Free Plan",
+     "- Pro & Expert Plans",
+     "- Business Plans",
+     "Each AI action consumes a few tokens. Your plan includes a monthly set of tokens to fuel your creativity.",
+     "If you're running out before the month is up, you can upgrade your plan or top up if you are in Expert or Max plan.",
+     "Can I try premium features before upgrading?",
+     ". Free users can preview most Pro features with light usage limits. You’ll know exactly what you’re unlocking before committing to a paid plan.",
+     "Canceling your subscription does not delete your designs. You’ll still have access to your projects, though premium features like vector exports will be locked until you reactivate.",
+     "For one monthly price, you get access to first class content that saves hundreds of dollars, and tools that save hours, and help you create like a full design team."
+    ],
+    "textSample": "Kittl pricing: compare Free, Pro, Expert, and Max plans | Kittl Logo | Kittl Logo | AI Creative Suite | AI Workflows | Proven shortcuts for merch, marketing and video | AI Image Generator | Turn ideas into polished images | AI Vector Generator | Create clean, editable vector artwork | AI Video Generator | Generate and animate using Video AI | MCP | Use Kittl inside your AI agent | Creative Agent | Build launch-ready assets in one chat | Background Remover | Cleanly remove backgrounds in seconds | Image Upscaler | Turn low-res images into high-def assets | Vectorizer | Transform any image into scalable paths | Marketing studio | Marketing ideas for ads, social posts and video | Editor | Infinite Canvas | Endless space to create | Collaboration | Create together, in real time | Text Effects | Apply instant styles to text | Font Finder | Identify fonts from any image in seconds | Kittl Brand Studio | Build your brand once. Generate ads, posts, campaigns, all on-brand. | For Small Businesses | Logo Maker | Business Cards | Menus | Packaging | Product Labels | Product Tags | Product Visuals | For Sellers | T-shirts | Hoodies | Posters | Product Mockups | Shopify Banners | Etsy Banners | Etsy Listings | For Agencies | Ads | Brochures | Posters | Media Kits | Brand Kits | Logo Maker | Team Workspace | For Designers"
+   }
+  ]
+ },
+ {
+  "name": "Leonardo AI",
+  "url": "https://leonardo.ai/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://leonardo.ai/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://leonardo.ai/pricing",
+    "bodyBytes": 5773,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://leonardo.ai/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://leonardo.ai/pricing/",
+    "bodyBytes": 5778,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://leonardo.ai/",
+    "httpStatus": 403,
+    "finalUrl": "https://leonardo.ai/",
+    "bodyBytes": 5744,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   }
+  ]
+ },
+ {
+  "name": "Let's Enhance",
+  "url": "https://letsenhance.io/",
+  "category": "design",
+  "sub": "photo",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://letsenhance.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://letsenhance.io/pricing",
+    "bodyBytes": 152996,
+    "signalLines": [
+     "Pricing: Plans & Bundles | Enlarge & Fix Images with AI | LetsEnhance",
+     "Pricing",
+     "Pricing plans",
+     "Free credits",
+     "Free",
+     "Try free images",
+     "Starter",
+     "/month",
+     "$12/month if billed monthly",
+     "Pro",
+     "/month",
+     "$32/month if billed monthly",
+     "/month",
+     "$45/month if billed monthly",
+     "Subscriptions include a monthly budget of credits, that you can use within that month or roll over to the next month as long as you stay subscribed. Unused credits accumulate only on personal plans: 100, 300, and 500.",
+     "Credits are renewed every month and expire when the subscription ends. If at the end of the month you have not used all of your credits, the remaining credits roll over to the next month - so you can still use them. Unused credits accumulate on personal plans (100, 300, and 500) and do NOT accumulate on business plans (1000, 2500 and 5000).",
+     "The maximum number of credits you can accumulate = your monthly subscription multiplied by 6. Eg, if your plan includes 100 credits/mo you can accumulate up to 600 credits. Unused credits roll over as long as you remain a subscriber. Unused credits accumulate on personal plans (100, 300, and 500) and do not accumulate on business plans (1000, 2500 and 5000).",
+     "Note: When you change a plan, you also change the maximum number of unused credits you can store up.",
+     "The amount of images you can process is limited by your plan. The only limitation on images is that processed image resolution shouldn't be larger than your plan allows.",
+     "How do I upgrade or downgrade my plan?",
+     "To change your plan, go to",
+     "Pricing",
+     "> pick a new plan and click",
+     "Switch to this plan",
+     "Your new plan will be active in a few moments.",
+     "When you change a plan, you also change the maximum number of unused credits you can store up. This limit = your monthly subscription credits multiplied by 6. Eg, if your plan is 100 credits/mo, you can accumulate up to 600 credits (pay-as-you-go bundles don’t count towards this limit). If you have any struggles, don’t hesitate to contact us via email or chat-window in the left bottom corner.",
+     "What if I need the plan with higher limits?",
+     "If you bought a plan but you need more images, you can always buy additional images with pay-as-you-go bundles. To change your plan, go to pricing > pick a new plan and click Switch to this plan > In the window that appears, click Continue > Choose a payment method and click Confirm purchase. Your new plan will be active in a few moments.",
+     "Yes, you can cancel your subscription. To do so, click on the Cancel Subscription button located on this Pricing page. Please be aware that any unused image credits and other membership benefits will expire at the end of the billing period.",
+     "For all plans, input images can be up to 64 megapixels or 50 MB in size. Output images can be upscaled to 256 megapixels on personal plans and up to 500 megapixels on business plans. For the background removal operation, both input and output images are limited to 16 megapixels.",
+     "Depending on the plan you choose, you will be charged on the same day the following month or the following year in the case of an annual subscription.",
+     "After purchasing a subscription or a pay-as-you-go bundle, you will be able to enhance and save your pictures without a watermark. This will also apply to images that have been enhanced with free credits. Just download images again to get them watermark-free.",
+     "Pricing"
+    ],
+    "textSample": "Pricing: Plans & Bundles | Enlarge & Fix Images with AI | LetsEnhance | Solutions | Printing | Background Removal | Enhancement | Upscaler | Sharpener | Restoration | Image to Video | Video Upscaler | API for Business | AI image generation | Pricing | Blog | Create account | Login | 🇺🇸 | 🇺🇸 | English | 🇩🇪 | Deutsch | 🇪🇸 | Español | 🇫🇷 | Français | 🇮🇳 | हिन्दी | 🇮🇩 | Bahasa Indonesia | 🇮🇹 | Italiano | 🇯🇵 | 日本語 | 🇰🇷 | 한국어 | 🇳🇱 | Nederlands | 🇵🇹 | Português | 🇹🇷 | Türkçe | 🇺🇦 | Українська | 🇻🇳 | Tiếng Việt | 🇨🇳 | 中文 (简体) | 🇹🇼 | 中文 (繁體) | Log in | Create account | How to use | Jobs | Pricing plans | API for Business | AI image generation | Image to Video | Video Upscaler | Printing | Background Removal"
+   }
+  ]
+ },
+ {
+  "name": "Looka",
+  "url": "https://looka.com/",
+  "category": "design",
+  "sub": "logo",
+  "catalogFree": false,
+  "attempts": [
+   {
+    "pricingUrl": "https://looka.com/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://looka.com/pricing",
+    "bodyBytes": 5832,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://looka.com/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://looka.com/pricing/",
+    "bodyBytes": 5849,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://looka.com/",
+    "httpStatus": 403,
+    "finalUrl": "https://looka.com/",
+    "bodyBytes": 5819,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   }
+  ]
+ },
+ {
+  "name": "Microsoft Designer",
+  "url": "https://designer.microsoft.com/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://designer.microsoft.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://designer.microsoft.com/",
+    "bodyBytes": 5164,
+    "signalLines": [],
+    "textSample": "Microsoft Designer - Stunning designs in a flash"
+   }
+  ]
+ },
+ {
+  "name": "Midjourney",
+  "url": "https://www.midjourney.com/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": false,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.midjourney.com/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://www.midjourney.com/pricing",
+    "bodyBytes": 5896,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://www.midjourney.com/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://www.midjourney.com/pricing/",
+    "bodyBytes": 5886,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://www.midjourney.com/",
+    "httpStatus": 403,
+    "finalUrl": "https://www.midjourney.com/",
+    "bodyBytes": 5863,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   }
+  ]
+ },
+ {
+  "name": "Playground AI",
+  "url": "https://playgroundai.com/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://playgroundai.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://playgroundai.com/design/pricing",
+    "bodyBytes": 169248,
+    "signalLines": [
+     "Pricing - Playground AI",
+     "Design like a Pro. Join over 13,000,000 creators.",
+     "Free",
+     "World-wide, royalty free license",
+     "Pro",
+     "Premium templates",
+     "Unlimited access to the full premium template library",
+     "World-wide, royalty free license",
+     "/mo",
+     "Upgrade to Pro",
+     "Pro Plus",
+     "Premium templates",
+     "Unlimited access to the full premium template library",
+     "World-wide, royalty free license",
+     "/mo",
+     "Upgrade to Pro Plus",
+     "Compare plans",
+     "Free",
+     "Pro",
+     "Pro Plus",
+     "Premium templates",
+     "Premium templates",
+     "Upgrade to Pro",
+     "Upgrade to Pro Plus",
+     "I've hit my Free generation limit, when will it reset or how do I get more?",
+     "Playground v3 limits are based on a rolling 3-hour period, so you can make more as time passes. Your 6 monthly credits renew every month. Pro includes 1,500 credits a month and Pro Plus 6,000.",
+     "Yes. On Pro and Pro Plus, a credit pack is $8 for 800 credits, about 200 Auto images ($6 on Pro Plus).",
+     "We don't allow you to use multiple accounts to get around our Free limits. If you don't have multiple accounts, this might occur because you're on a public Internet connection where other people are also using Playground AI. You can either buy a Pro plan or use another Internet connection to stop this from happening."
+    ],
+    "textSample": "Pricing - Playground AI | Home | Playground AI | Design like a Pro. Join over 13,000,000 creators. | Annual Billing | -20% | Monthly Billing | Free | ACTIVE | For exploring and casual creation | Limited image generation | Create up to 5 images every 3 hours | Limited model access | 6 monthly credits | Commercial use | World-wide, royalty free license | Limitations | Slower generation during peak hours. Waiting period after limits are reached. | Explore designs | Pro | For serious creators | Faster image generation | Create up to 75 images every 3 hours | Model access | 1,500 monthly credits | Premium templates | Unlimited access to the full premium template library | Enhanced image editing | Upscaling and background removal at 1 credit each | Up to 2K AI image editing | Generate, resize, and AI-extend images up to 2048×2048 | Commercial use | World-wide, royalty free license | Annual | -20% | $ | 15 | $ | 12 | /mo | $ | 144 | will be charged in total annually | Upgrade to Pro | Pro Plus | BEST VALUE | For professionals who need the best | Unlimited Playground v3 images | No 3-hour limit | Advanced model access | 6,000 monthly credits | 25% off top-up credits | Buy extra credit packs at a discount whenever you need more | Premium templates | Unlimited access to the full premium template library | Enhanced image editing | Precise upscaling from 50 credits, plus upscaling and background removal at 1 credit each | Up to 4K AI image editing | Generate, edit, resize, and AI-extend images up to 4K with GPT Image models | Commercial use"
+   }
+  ]
+ },
+ {
+  "name": "Recraft",
+  "url": "https://www.recraft.ai/",
+  "category": "design",
+  "sub": "image",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.recraft.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.recraft.ai/pricing",
+    "bodyBytes": 215150,
+    "signalLines": [
+     "Pricing and plans - Recraft",
+     "Flexible plans for creators and teams",
+     "Plans",
+     "Subscription credits are included in your plan and reset at the start of each billing cycle — unused credits don't roll over.",
+     "Top-up credits are purchased separately, never expire, and are used automatically once your monthly credits run out. On Teams workspaces, top-up credits are shared across all seats. Top-ups are available on Basic, Pro, and Teams plans.",
+     "pricing as well.",
+     "— Click “Cancel plan” and confirm",
+     "Your plan remains active until the end of the current billing period. After cancellation, images created during your paid subscription remain private and under your ownership.",
+     "Who owns the images I generate on the Free plan?",
+     "Images generated on the Free plan are owned by Recraft. They are publicly visible in the community gallery and are not licensed for commercial use. For example, they cannot typically be listed on stock platforms, which require proof of ownership.",
+     "Who owns the images I generate on a paid plan?",
+     "Paid plans grant you full ownership and commercial rights for all images generated while subscribed. You may use them freely for marketing, branding, product packaging, or any other professional purpose. Images remain private and are not shown in the community gallery.",
+     "API usage is billed based on API Units consumed per request. Pricing varies by operation and output type. Full details are available in the",
+     "API pricing documentation",
+     "API Units are prepaid and are purchased separately from subscription credits. API Unit packages are non-cancelable and non-refundable except as required by applicable law, and purchased API Units do not expire. This is separate from the discretionary refund we may offer on subscription plans, described above. Full details are in our",
+     "API pricing documentation"
+    ],
+    "textSample": "Pricing and plans - Recraft | Home | Projects | History | Favorites | Styles | Assets | Community | Profile | What's new | MCP | Logo Maker | Beta | Log in to generate | Flexible plans for creators and teams | Pay monthly | Pay annually | (save 20%) | Plans | API | Trusted by brands and creators | Got questions? | What’s the difference between subscription credits and top-up credits? | Subscription credits are included in your plan and reset at the start of each billing cycle — unused credits don't roll over. | Top-up credits are purchased separately, never expire, and are used automatically once your monthly credits run out. On Teams workspaces, top-up credits are shared across all seats. Top-ups are available on Basic, Pro, and Teams plans. | How much do operations cost? | Credit costs vary depending on the type of action and the model used. | For more details, please see the | External Models | pricing as well. | What payment methods are accepted? | Recraft accepts credit cards, debit cards, and bank transfers. Payments are processed securely via Stripe. | Can I get a refund? | We may offer a refund at our discretion where your most recent payment was made within the past 30 days and either you have not used any credits since that payment, or your account has used fewer than 30 credits in total since it was created. To ask us to consider one, contact support at | help@recraft.ai | . Any refund is issued to your original payment method, and additional details about payments and refunds can be found in our | Terms of Service | . | We cannot issue refunds once an account has been deleted, as we no longer have access to the records needed to assess the request. Please contact us before deleting your account. | How do I cancel my subscription? | You can cancel at any time: | — Click your profile in the upper right and select “Manage subscription” | — Click “Cancel plan” and confirm | Your plan remains active until the end of the current billing period. After cancellation, images created during your paid subscription remain private and under your ownership. | Who owns the images I generate on the Free plan? | Images generated on the Free plan are owned by Recraft. They are publicly visible in the community gallery and are not licensed for commercial use. For example, they cannot typically be listed on stock platforms, which require proof of ownership. | Who owns the images I generate on a paid plan? | Paid plans grant you full ownership and commercial rights for all images generated while subscribed. You may use them freely for marketing, branding, product packaging, or any other professional purpose. Images remain private and are not shown in the community gallery. | What happens to my images if I cancel my subscription? | Images created during a paid subscription remain private and under your ownership even after the subscription ends. They will not be made public. You keep full ownership and commercial rights to those images even after cancellation. | Does Recraft offer an API? | Yes. The Recraft API provides programmatic access to image and vector generation, editing, background removal, inpainting, and outpainting. It is designed for developers building internal tools, customer-facing features, or high-volume visual pipelines. | Which models are available via the API? | All models across the V2, V3, V4 and V4.1 generations are available via the API. More information can be found in | API documentation | . | How is API usage billed? | API usage is billed based on API Units consumed per request. Pricing varies by operation and output type. Full details are available in the | API pricing documentation | ."
+   }
+  ]
+ },
+ {
+  "name": "VistaCreate",
+  "url": "https://create.vista.com/",
+  "category": "design",
+  "sub": "social",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://create.vista.com/pricing",
+    "httpStatus": 404,
+    "finalUrl": "https://create.vista.com/pricing",
+    "bodyBytes": 30890,
+    "signalLines": [],
+    "textSample": "VistaCreate.com page not found | Holy Stars | 404 | The page you were looking for | might be stolen by pigeons. | Travel | BACK | Where you came from | or create a new design. | Create Design"
+   },
+   {
+    "pricingUrl": "https://create.vista.com/pricing/",
+    "httpStatus": 404,
+    "finalUrl": "https://create.vista.com/pricing/",
+    "bodyBytes": 30890,
+    "signalLines": [],
+    "textSample": "VistaCreate.com page not found | Holy Stars | 404 | The page you were looking for | might be stolen by pigeons. | Travel | BACK | Where you came from | or create a new design. | Create Design"
+   },
+   {
+    "pricingUrl": "https://create.vista.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://create.vista.com/",
+    "bodyBytes": 757996,
+    "signalLines": [
+     "Free Stock Photos",
+     "Free Vectors",
+     "Free Stock Videos",
+     "Pricing",
+     "Pricing",
+     "Start free trial",
+     "Start free trial",
+     "Plans & Prices"
+    ],
+    "textSample": "VistaCreate: AI Graphic Design Software for Online and Print | Platform | Create | Product Images | Marketplace Graphics | Social Media Graphics | Print Designs | Display Ads | Promo Videos | Templates | Facebook Posts | Instagram Stories | YouTube Thumbnails | Label Templates | Flyer Templates | Poster Templates | Amazon Listings | Creative Assets | Free Stock Photos | Free Vectors | Free Stock Videos | Solutions | Industries | Beauty and Cosmetics | Fashion and Apparel | Food and Beverage | Real Estate | Fitness | Travel | Restaurants | Use Cases | Build a Brand | Promote a Sale | Promote an Event | Sell on Marketplaces | Grow on Social Media | Marketplaces | eBay | Etsy | Amazon | AI & Tools | Features | Photo Editing | Video Editing | Animated Effects | Color Styles | Social Media Scheduling | Social Media Posting | Team Account | Photo Grid | Tools | QR Code Generator | Image Resizer | Video Resizer | Sticker Maker | GIF Converter | Image Converter | Create with AI | AI Image Generator | AI Writer"
+   }
+  ]
+ },
+ {
+  "name": "Ajelix",
+  "url": "https://ajelix.com/",
+  "category": "excel",
+  "sub": "dashboard",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://ajelix.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://ajelix.com/pricing/",
+    "bodyBytes": 162519,
+    "signalLines": [
+     "Pricing - Ajelix",
+     "Enterprise",
+     "Pricing",
+     "Enterprise",
+     "Pricing",
+     "Start free trial",
+     "Pricing.",
+     "Private inference, chat, coding, agents, skills, playbooks, MCPs, OpenAI-compatible API, and all models are available in every plan.",
+     "Prices per seat, excluding VAT",
+     "Start free trial",
+     "Pro",
+     "Start free trial",
+     "Start free trial",
+     "Enterprise",
+     "Volume pricing from",
+     "Not sure which plan? Start on Lite; you get every feature and every model on day one, and you upgrade only when you need more usage or storage.",
+     "Compare features across plans.",
+     "Everything Ajelix can do, and which plan you need for it. The differences are the allowance, the storage, the credit discount and the deployment options.",
+     "Pro",
+     "Enterprise",
+     "Price and allowance",
+     "Every plan is priced per seat. Add seats in the console and they are billed from the day they are added; Enterprise seats are agreed in the contract.",
+     "Yearly billing is 10% cheaper than monthly. Enterprise agreements gets better offer.",
+     "When you buy credits beyond your included usage, your plan makes them cheaper: 5% off on Lite, 10% on Pro, 15% off on Max, applied automatically at checkout. Enterprise discounts are agreed in the contract.",
+     "Generate short video from a prompt on any plan.",
+     "Text to Speech and speech to text available on every plan, Ajelix available through the API.",
+     "Run the platform against your own model endpoint or a model we fine-tuned for you. Part of Enterprise deployments.",
+     "Enterprise deployment.",
+     "Prompts, files and results are processed on GPU servers Ajelix owns. No third-party AI provider sits in the path on any plan.",
+     "Customer prompts, files and results are not used for model training, on any plan or tier.",
+     "Our infrastructure in the EU, ready to connect and live the same week is the default option on every plan.",
+     "A high-performance GPU server reserved only for you on your premises, in your own data centre, or in our EU data centre in Europe with models, chat, Ajelix Code and maintenance included for a fixed price.",
+     "Support from real humans on every plan. Enterprise agreements get a named contact and an implementation plan.",
+     "Prices exclude VAT. Unused included usage does not roll over to the next month. Credit discounts apply automatically when you top up beyond your included usage.",
+     "Enterprise agreements offer an option to run on your own infrastructure, your cloud account, or fully on-premises with Kubernetes, and can include a reserved GPU server from €2,500 + VAT per month so you don't have to pay per seat. Learn more about",
+     "What is the difference between Lite, Pro and Max?",
+     "Three things: how much AI usage is included, how much encrypted storage you get, and the discount you get on extra credits. Lite includes €42 of AI usage each month, 5 GB and a 5% credit discount; Pro €85, 10 GB and 10%; Max €170, 25 GB and 15%. Every feature and every model is identical on all three.",
+     "When you need more usage than your plan includes, you buy credits at model rates, and your plan makes those credits cheaper: 5% off on Lite, 10% on Pro, 15% off on Max, applied automatically. Enterprise discounts are agreed in the contract.",
+     "You either buy usage credits or upgrade to a larger plan and keep going, with optional auto top-up so a long job does not stop halfway. Unused included usage does not roll over to the next month; credits for API do not expire.",
+     "Do all plans include every model, including image, video, voice and coding?"
+    ],
+    "textSample": "Pricing - Ajelix | Platform | Ajelix Code | Finance AI | Agentic marketing | AI Excel | PowerPoint Agent | Agentic Chatbot | Agentic Analytics | MSPs | Blog | News & Updates | Enterprise | Local AI | Text To Speech | Models | Pricing | Company | Contact us | News & Updates | Blog | Log in | Sign Up | EN | FR | DE | IT | LV | ES | Platform | Access Ajelix Code Open-Source | Ajelix For | Marketing | Excel | Finance | Analytics | PowerPoint | Chatbot | Docs | Documentation | Blog | News & Updates | Enterprise | Local AI | Text To Speech | Models | Pricing | Company | Contact us | News & Updates | Blog | Book a call | Start free trial | EN | FR | DE | IT | LV | ES | Pricing."
+   }
+  ]
+ },
+ {
+  "name": "Coefficient",
+  "url": "https://coefficient.io/",
+  "category": "excel",
+  "sub": "automate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://coefficient.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://coefficient.io/pricing",
+    "bodyBytes": 154264,
+    "signalLines": [
+     "Pricing Plans – Coefficient",
+     "Pricing",
+     "Get Started Free",
+     "Get Started Free",
+     "Pricing",
+     "Pricing",
+     "Simple, transparent pricing for teams of all sizes. Try Pro free for 30 days.",
+     "Free",
+     "$0",
+     "/month",
+     "Get Started Free",
+     "50 Import Refreshes/Mo",
+     "50 Export Runs/Mo",
+     "30 Alerts/Mo",
+     "Starter",
+     "/month",
+     "Get Started Free",
+     "Everything in Free",
+     "500 Import Refreshes/Mo",
+     "500 Export Refreshes/Mo",
+     "100 Alerts/Mo",
+     "Pro",
+     "user/month",
+     "Get Started Free",
+     "Everything in Starter",
+     "5,000 Import Refreshes/Mo",
+     "5,000 Export Refreshes/Mo",
+     "300 Alerts/Mo",
+     "Enterprise",
+     "Everything in Pro",
+     "Standard and Premium Data Sources",
+     "Free",
+     "$0",
+     "/month",
+     "Get Started Free",
+     "Starter",
+     "/month",
+     "Get Started Free",
+     "Pro",
+     "user/month"
+    ],
+    "textSample": "Pricing Plans – Coefficient | Skip to content | Back | Product | Integrations | Integrations | Top Google Sheets and Excel connectors to power your spreadsheet with live data from your entire tech stack | Google Sheets | Microsoft Excel | See all integrations | CRM | HubSpot to Google Sheets | Salesforce to Google Sheets | Pipedrive to Google Sheets | FINANCE | QuickBooks to Google Sheets | Sage Intacct to Google Sheets | Stripe to Google Sheets | NetSuite to Google Sheets | Xero to Google Sheets | DATABASE | Snowflake to Google Sheets | PostgreSQL to Google Sheets | MySQL to Google Sheets | SQL Server to Google Sheets | Redshift to Google Sheets | MARKETING | GA4 to Google Sheets | Facebook Ads to Google Sheets | LinkedIn Ads to Google Sheets | BI | Tableau to Google Sheets | Looker to Google Sheets | CRM | HubSpot to Excel | Salesforce to Excel | Pipedrive to Excel | FINANCE | QuickBooks to Excel | Sage Intacct to Excel | Stripe to Excel | NetSuite to Excel | Xero to Excel | DATABASE | Snowflake to Excel | PostgreSQL to Excel | MySQL to Excel | SQL Server to Excel | Redshift to Excel | MARKETING | GA4 to Excel | Facebook Ads to Excel | LinkedIn Ads to Excel | BI | Tableau to Excel | Looker to Excel | Solutions | Resources | Pricing | Get a Demo"
+   }
+  ]
+ },
+ {
+  "name": "Julius AI",
+  "url": "https://julius.ai/",
+  "category": "excel",
+  "sub": "dashboard",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://julius.ai/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://julius.ai/pricing",
+    "bodyBytes": 5855,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://julius.ai/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://julius.ai/pricing/",
+    "bodyBytes": 5850,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://julius.ai/",
+    "httpStatus": 403,
+    "finalUrl": "https://julius.ai/",
+    "bodyBytes": 5819,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   }
+  ]
+ },
+ {
+  "name": "Numerous.ai",
+  "url": "https://numerous.ai/",
+  "category": "excel",
+  "sub": "automate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://numerous.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://numerous.ai/",
+    "bodyBytes": 59068,
+    "signalLines": [
+     "Everyone on your team can use the same plan",
+     "custom plans."
+    ],
+    "textSample": "Numerous.ai | The Power of | AI | in | Sheets | and | Excel | Numerous.ai provides the simplest, most powerful and | cost-effective solution for using ChatGPT inside Google | Sheets and Excel. | Get started | Features | No API keys | No need for API keys, simply set up the add-on and begin | Easy to use | Use it in any cell with the simple =AI function | Get help | Your choice of our email options or priority support | Built for teams | Collaborate on AI initiatives across your entire | organization | US-based | Our team is based in San Francisco | Fast | Leverage our partnerships with AI providers to access | top-tier performance | Cost-efficient | Numerous.ai avoids duplicate queries and is the most | cost-effective way to use AI | Team support | Everyone on your team can use the same plan | Get started | Numerous.ai can... | Research & Organize Digital Marketing Campaigns | Numerous.ai can generate AdWords keywords, ad copy, | Facebook campaign structures, ad titles, SEO content, and | more to reduce the grunt work associated with your digital | marketing campaigns. | Summarize, Categorize, Classify & Cleanse | Have large bodies of open-ended text such as articles, | user surveys, or social media content? Numerous.ai is | great at summarizing, rewriting, and extracting content. | It can also classify this content into categories. Have | messy user input? Let Numerous.ai clean and normalize the | content. There's very little it can't do. | Test & Collaborate on AI Prototypes | Want to explore how ChatGPT can help your work, and share | the results with your team? Testing out various prompts? | Numerous.ai is ideal for this, combining the structured | nature of spreadsheets, our long-term results caching, and | the power of AI for a great way to prototype. | Ideate & Create Content | Use Numerous.ai to generate possible topics, then have it | generate content based on those topics. All from a single | prompt! | and much more! | Numerous.ai in action | Get started | Spreadsheets aren't just for numbers. They're a | great way to use ChatGPT in bulk."
+   }
+  ]
+ },
+ {
+  "name": "Rows",
+  "url": "https://rows.com/product",
+  "category": "excel",
+  "sub": "dashboard",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://rows.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://rows.com/pricing",
+    "bodyBytes": 71340,
+    "signalLines": [
+     "Rows Pricing Plans: Free, Plus, Pro and Enterprise",
+     "Pricing",
+     "Free",
+     "$0",
+     "Get Started with Free",
+     "5/month",
+     "/month per user",
+     "200/month",
+     "Pro",
+     "/month +",
+     "/month per user",
+     "Get Started with Pro",
+     "1,000/month",
+     "Enterprise",
+     "Prices shown are net, i.e. exclusive of any applicable sales tax or VAT.",
+     "Compare plans & features",
+     "Details ↓ Plans →",
+     "Details ↓ Plans →",
+     "Free",
+     "Details ↓ Plans →",
+     "Details ↓ Plans →",
+     "Pro",
+     "Details ↓ Plans →",
+     "Enterprise",
+     "Price (billed Annually)",
+     "Price (billed Annually)",
+     "$0",
+     "Price (billed Annually)",
+     "$6/month per user",
+     "Price (billed Annually)",
+     "$59/mo + $6/mo/user",
+     "Price (billed Annually)",
+     "Price (billed Monthly)",
+     "Price (billed Monthly)",
+     "$0",
+     "Price (billed Monthly)",
+     "$8/month per user",
+     "Price (billed Monthly)",
+     "$79/mo + $8/mo/user",
+     "Price (billed Monthly)"
+    ],
+    "textSample": "Rows Pricing Plans: Free, Plus, Pro and Enterprise | Rows joined Superhuman. For any inquiries, email | support@rows.com | Product | Rows AI | Your number crunching sidekick | Integrations | Seamless connections to your tools | Support Docs | Learn how to make the most out of Rows. | Features | All-in-one spreadsheet for teams | Pricing | Templates | Community | Continue with Superhuman Docs | Extract PDFs, import your business data and analyze it with AI✨. | Monthly | Annually | Save ~20% | Free | Discover your new AI Data Analyst. | $0 | Get Started with Free | Rows has joined Superhuman | Learn more | AI Tasks✨ | 5/month | Data Tables | Import Manually | Integrations | 10 accounts | Up to 3 guests | Plus | Popular | Automate data extraction, analysis, and reporting with AI. | $8 | /month per user | Get Started with Plus | Rows has joined Superhuman | Learn more | AI Tasks✨ | 200/month | Data Tables | Automate per day | Integrations | 10 accounts | Up to 10 guests | Pro | Scale your data processes with advanced AI automation. | $79 | /month + | $8 | /month per user | Get Started with Pro | Rows has joined Superhuman | Learn more | AI Tasks✨ | 1,000/month | Data Tables"
+   }
+  ]
+ },
+ {
+  "name": "SheetAI",
+  "url": "https://www.sheetai.app/",
+  "category": "excel",
+  "sub": "clean",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.sheetai.app/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.sheetai.app/pricing",
+    "bodyBytes": 93974,
+    "signalLines": [
+     "SheetAI.app Pricing",
+     "Pricing",
+     "Free tools",
+     "Pricing",
+     "Tell us what you'll do and how much. We'll show the plan you need and what it costs.",
+     "Free · your own key",
+     "$0",
+     "$0.30",
+     "/mo",
+     "Install free",
+     "Starter",
+     "/mo",
+     "Model costs are estimates from public list prices, billed by your provider.",
+     "All plans at a glance",
+     "Free",
+     "$0",
+     "Starter",
+     "$12/mo",
+     "Pro",
+     "$29/mo",
+     "tell me more about this \"use your own OpenAI API key\" for $0.02 for 750 words?",
+     "What constitutes a user in terms of pricing?",
+     "Pricing",
+     "Free tools"
+    ],
+    "textSample": "SheetAI.app Pricing | SheetAI App | SheetAI | Pricing | Docs | More | Blog | Templates | Compare | Free tools | Setup guide | Sign in | Get started | Open main menu | SheetAI | Pricing | Tell us what you'll do and how much. We'll show the plan you need and what it costs. | USD ($) | INR (₹) · UPI | 1 | . | What will you do? | Text | Images | Video | Write, summarise, classify, translate, extract | 2 | . | Which model? | GPT mini | GPT (full) | Claude | Gemini Flash | Grok | 3 | . | How many a month? | 500 | AI calls | 50 | 50,000 | + | You need | Free · your own key | $0 | to | SheetAI | + about | $0.30 | /mo | paid to | OpenAI | Install free | How to add your API key | Don't want to set up a key? | Starter | $12 | /mo | Model costs are estimates from public list prices, billed by your provider. | SheetAI"
+   }
+  ]
+ },
+ {
+  "name": "Afforai",
+  "url": "https://logically.app/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://logically.app/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://logically.app/pricing/",
+    "bodyBytes": 1175307,
+    "signalLines": [
+     "Use Logically for Free. No Credit Card Required.",
+     "Pricing",
+     "Pricing",
+     "Use Logically totally free, and upgrade for additional perks.",
+     "Free",
+     "Choose Free plan",
+     "per user/month",
+     "Everything in Free, plus",
+     "Access to premium features",
+     "Unlimited free tool queries",
+     "$12.00/month",
+     "Price chart",
+     "Choose Unlimited plan",
+     "per user/month, billed $600 yearly",
+     "Price chart",
+     "Choose Frontier plan",
+     "Pricing shown in USD. Local currency available at checkout.",
+     "≈ $30/month",
+     "≈ $10/month",
+     "≈ $20/month",
+     "≈ $60/month",
+     "$120/month",
+     "Save ~$90/month",
+     "/month",
+     "Free",
+     "per user/month",
+     "Price chart",
+     "per user/month",
+     "Price chart",
+     "Choose Free plan",
+     "Choose Unlimited plan",
+     "Choose Frontier plan",
+     "Free",
+     "Choose Free plan",
+     "Enterprise data security",
+     "Enterprise data security",
+     "To get the 50% student discount coupon, simply sign up for a Logically account with your university email and complete the product tours in the homepage. The coupon takes 50% off your first payment on Logically Unlimited or Frontier: the first month of a monthly plan, or the first year of a yearly plan. The coupon is available for the first purchase only and will expire 72 hours after you complete the product tours if not used.",
+     "Do you offer discounts for institutions, non-profits, enterprises?",
+     "Yes, our Unlimited plan pricing is tiered, meaning the more seats you purchase, the better the discount you get. If you wish to purchase a large number of seats, please visit our",
+     "Pricing"
+    ],
+    "textSample": "Use Logically for Free. No Credit Card Required. | Product | Mini Tools | Our Story | Community | Blog | Pricing | Product | Logically Document Writer | The best paper you’ll ever write | Logically Reference Manager | The home your references deserve | Logically File Annotator | Never forget crucial information again | Logically AI | Your integrated AI assistant | Content Autopilot | Beta | Articles that research, write and publish themselves | Mini Tools | AI Citation Generator | Instant citations in over 10,000 styles | AI TL;DR Generator | Quickly summarize anything | Word Counter | Count words, characters, and more | AI Text Detector | Check if your writing is AI generated | AI Grammar Checker | Correct grammar errors in seconds | AI Text Humanizer | Make AI-generated text more natural | AI Paraphraser | Repurpose ideas without plagiarising | AI PDF & Text Summarizer | Turn long writing into digestible text | AI Conclusion Generator | Put a bow tie on any piece of text | Title Case Converter | Easily capitalize my title | Our Story | Community | Blog | Pricing | Logically for organizations | Contact us using the form. | Explore use cases | Learn about our data security | Discounts for multiple seats | Talk to a human | Explore use cases | Learn about our data security | Discounts for multiple seats | A Logical approach to better writing | Use Logically totally free, and upgrade for additional perks. | Monthly | Yearly | Save | 60 | %"
+   }
+  ]
+ },
+ {
+  "name": "AskYourPDF",
+  "url": "https://askyourpdf.com/",
+  "category": "research",
+  "sub": "summarize",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://askyourpdf.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://askyourpdf.com/pricing",
+    "bodyBytes": 762849,
+    "signalLines": [
+     "AskYourPDF Pricing: Free AI Chatbot and PDF Plans",
+     "Pricing",
+     "All free tools",
+     "Free PDF AI Tool",
+     "AskYourPDF pricing:",
+     "free AI chatbot and PDF plans",
+     "AskYourPDF pricing is simple because every plan, the free plan included, comes with the AI chatbot for your website and the tools to chat with, summarize and fill in PDFs. You pick a plan by how much you use, so there is never a second product to pay for.",
+     "AskYourPDF plans and prices",
+     "Free",
+     "Try the AI chatbot and chat with your first PDFs, free.",
+     "$0",
+     "Start free",
+     "Premium",
+     "per month",
+     "Start 3-day trial",
+     "10 free credits (given once)",
+     "Pro",
+     "per month",
+     "Start 3-day trial",
+     "30 free credits (given once)",
+     "Enterprise",
+     "AI chatbot pricing: the AI Agent comes with every plan",
+     "There is no separate AI chatbot plan to buy. Your plan sets how many documents or websites the AI Agent can learn from and how many conversations it can hold with your visitors each day, and the same page and upload limits apply to everything you train it on. The agent answers only from the sources you give it, so what it tells your visitors comes from your own content.",
+     "Compare AskYourPDF plans",
+     "Free",
+     "Premium",
+     "Pro",
+     "Enterprise",
+     "Claude 4.5 Sonnet, Claude 4.5 Opus, Gemini 2.5 Pro (credits)",
+     "Free credits",
+     "Is AskYourPDF free? What the free plan includes",
+     "Yes. The AskYourPDF free plan costs nothing and gives you a free AI chatbot for your website, trained on up to 5 documents or websites and able to hold 3 visitor conversations a day. It also lets you chat with PDF files of up to 100 pages and ask 50 questions a day. When you need more, Premium and Pro both start with a 3-day trial, which needs a card to begin.",
+     "A chatbot for your website can cost anything from nothing to several hundred dollars a month, and the price mostly depends on two things: how much content it has to learn and how many conversations it holds. Many chatbot tools charge per message or per credit, so the bill rises with every busy day.",
+     "With AskYourPDF, an AI chatbot costs $0 on the free plan, $11.99 to $14.99 a month on Premium and $14.99 to $19.99 a month on Pro, depending on whether you pay yearly or monthly, and every plan includes the PDF tools as well. Enterprise is priced for each organization.",
+     "When you compare chatbot cost across tools, check three things that decide what you really pay: whether the price is per message, per credit or flat; whether the chatbot comes bundled with other tools or is sold alone; and how many conversations a day the plan allows before you have to upgrade.",
+     "AskYourPDF pricing FAQ",
+     "Is the AI chatbot a separate plan?",
+     "No. Every plan, the free plan included, comes with the AI Agent, and your plan sets how many sources it learns from and how many visitor conversations it holds each day.",
+     "Is there a free AI chatbot for my website?",
+     "Yes. The AskYourPDF free plan includes an AI chatbot you can add to your website, trained on up to 5 documents or websites, with 3 visitor conversations a day."
+    ],
+    "textSample": "AskYourPDF Pricing: Free AI Chatbot and PDF Plans | AskYourPDF | Products | Resources | Pricing | Download | Developers API | Changelog | en | AI Agent | Train a custom AI chatbot on your website and files. | AI Form Filler | Auto-fill any PDF form from your own data in seconds. | Conversation | Chat directly with your documents. PDF, PPT, TXT, PPTX, EPUB, RTF | Summarise | Get brief summaries that highlight key points | AI Humanizer | Transform robotic AI text into natural, human-friendly writing. | Literature Review Writer | Save time and effort from lengthy research | Source Tool | Discover, analyse, and recommend sources of relevant to your needs. | AI Detector | Accurately identify ChatGPT, GPT-5.2, Bard, or human-written conte... | AI Essay Maker | Generate well-structured essays with our AI Essay Maker | PDF Splitter | Divide PDF documents into separate files | AI Lyrics Generator | Create lyrics that tell your unique story | AI Poem Generator | Craft personalized and enchanting verses | AI Instagram Caption | Enhance your Instagram posts with our AI Caption Generator | PDF Merger | Unify files seamlessly into a single, cohesive document | Cowriter tool | Cater for a broad spectrum of writing needs | AI Rap Generator | AI-crafted rhymes. Ignite your rap game. | AI Book Title Generator | Fuel your literary imagination with captivating titles | AI Email Writer | Streamline your email writing process with our AI Email Writer | AI Product Description | Craft engaging and informative descriptions | All free tools | About us | Meet the team | Security & Compliance | Safe, secure and private | Contact us | Reach out to the team | User Personas | How AskYourPDF fits into your role | Use Case | How AskYourPDF fits your workflow | Best PDF AI Tools | Discover the Best AI Tools"
+   }
+  ]
+ },
+ {
+  "name": "ChatPDF",
+  "url": "https://www.chatpdf.com/",
+  "category": "research",
+  "sub": "summarize",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.chatpdf.com/pricing",
+    "httpStatus": 404,
+    "finalUrl": "https://www.chatpdf.com/pricing",
+    "bodyBytes": 162167,
+    "signalLines": [
+     "ChatPDF AI | Chat with any PDF | Free"
+    ],
+    "textSample": "ChatPDF AI | Chat with any PDF | Free"
+   },
+   {
+    "pricingUrl": "https://www.chatpdf.com/pricing/",
+    "httpStatus": 404,
+    "finalUrl": "https://www.chatpdf.com/pricing",
+    "bodyBytes": 162167,
+    "signalLines": [
+     "ChatPDF AI | Chat with any PDF | Free"
+    ],
+    "textSample": "ChatPDF AI | Chat with any PDF | Free"
+   },
+   {
+    "pricingUrl": "https://www.chatpdf.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://www.chatpdf.com/",
+    "bodyBytes": 567735,
+    "signalLines": [
+     "ChatPDF AI | Chat with any PDF | Free",
+     "Sign up for free to save your chat history",
+     "Your PDF AI - like ChatGPT but for PDFs. Summarize and answer questions for free.",
+     "Summarize, compare, and ask questions to any PDF. Fast, free, and no sign-up required.",
+     "Is ChatPDF free?",
+     "Absolutely! We offer a free plan that lets you analyze 2 documents every day. For power users, our ChatPDF Plus plan provides unlimited document analysis, and more advanced features.",
+     "No, jump right in! ChatPDF is free to try and requires no account to get started. While creating a free account unlocks additional features like saved history and multi-document chats, you can experience ChatPDF's powerful core features immediately.",
+     "We implement the highest security standards. Your documents are protected by SSL encryption during transfer and remain encrypted while stored. Our SOC2 Type II certified storage provider ensures enterprise-level security, while you maintain full control over your data - with the ability to delete your documents at any time.",
+     "Absolutely! While ChatPDF keeps all your documents strictly private by default, you can easily share when needed. Generate secure links for specific PDFs to invite others, who can access them for free without needing an account. You stay in control - manage access rights and revoke sharing permissions anytime."
+    ],
+    "textSample": "ChatPDF AI | Chat with any PDF | Free | New | EN | EN | Plus | Sign up | Sign up | New | Sign up | Plus upgrade | Change language | Chats | Start your first chat | Folders | New folder | Tools | AI Writer | AI Detector | YouTube Chat | Research | Desktop app | Mobile app | Sign up for free to save your chat history | Sign up | Best-in-class AI tools | for | students and researchers | Best-in-class AI tools | for | students and researchers | Chat | Summary | AI Detector | AI Writer | Flashcards | Slides | Research | Chat with any | file, | video or | website | upload | Loved by | 10M+ Researchers | Q's answered every day | 1,000,000+ | Gen AI apps of 2024 | Top 50 | Chat | Summary | AI Detector | AI Writer | Flashcards | Slides | Research | Chat with any | file, | video or | website | Drop a file or"
+   }
+  ]
+ },
+ {
+  "name": "Connected Papers",
+  "url": "https://www.connectedpapers.com/index.html",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.connectedpapers.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.connectedpapers.com/pricing",
+    "bodyBytes": 5474,
+    "signalLines": [],
+    "textSample": "--> | --> | --> | --> | Connected Papers | Find and explore academic papers | End Facebook Pixel Code -->"
+   },
+   {
+    "pricingUrl": "https://www.connectedpapers.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://www.connectedpapers.com/",
+    "bodyBytes": 5474,
+    "signalLines": [],
+    "textSample": "--> | --> | --> | --> | Connected Papers | Find and explore academic papers | End Facebook Pixel Code -->"
+   }
+  ]
+ },
+ {
+  "name": "Consensus",
+  "url": "https://consensus.app/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://consensus.app/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://consensus.app/pricing/",
+    "bodyBytes": 52901,
+    "signalLines": [
+     "Pricing",
+     "Pricing",
+     "Pricing",
+     "Team and Enterprise"
+    ],
+    "textSample": "Pricing | Skip to main content | Pricing | Monthly | Annual | Pricing | Monthly | Annual | Individual | Team and Enterprise | Over 5 million researchers, students, and clinicians trust Consensus | “Consensus helps me gather real, peer-reviewed sources. It doesn’t write for me, but | it sets me up to write with clarity and confidence | .” | Jen W. | Student | / | “ | Consensus saves me countless hours | by highlighting the most relevant papers with clear summaries and identifying their study designs. It has become | essential to my dissertation workflow | .” | Caitlin | PhD Candidate | / | About Us | For Universities | For Organizations | Careers | Contact Us"
+   }
+  ]
+ },
+ {
+  "name": "Elicit",
+  "url": "https://elicit.com/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://elicit.com/pricing",
+    "httpStatus": 500,
+    "finalUrl": "https://elicit.com/pricing",
+    "bodyBytes": 17,
+    "signalLines": [],
+    "textSample": "error code: 1101"
+   },
+   {
+    "pricingUrl": "https://elicit.com/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://elicit.com/pricing/",
+    "bodyBytes": 5858,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://elicit.com/",
+    "httpStatus": 500,
+    "finalUrl": "https://elicit.com/",
+    "bodyBytes": 17,
+    "signalLines": [],
+    "textSample": "error code: 1101"
+   }
+  ]
+ },
+ {
+  "name": "Explainpaper",
+  "url": "https://www.explainpaper.com/",
+  "category": "research",
+  "sub": "summarize",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.explainpaper.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.explainpaper.com/pricing",
+    "bodyBytes": 42616,
+    "signalLines": [
+     "Pricing - Explainpaper",
+     "A plan for every research workflow",
+     "Choose the plan that fits your research needs. From free explanations to advanced AI-powered insights.",
+     "Free",
+     "Free for everyone, forever.",
+     "$0",
+     "Unlimited highlight explanations",
+     "Powered by basic AI models",
+     "Pro",
+     "Start 7-day free trial",
+     "Explanations powered by GPT-6 Sol",
+     "Save your highlights and explanations",
+     "Everything in Pro",
+     "All plans are billed securely through Stripe."
+    ],
+    "textSample": "Pricing - Explainpaper | Explainpaper | Log in | Sign up | A plan for every research workflow | Choose the plan that fits your research needs. From free explanations to advanced AI-powered insights. | Monthly | Yearly | Save 25% | Free | Free for everyone, forever. | $0 | / | month | Get Started | Unlimited highlight explanations | Ask follow-up questions | Import your Zotero library | Powered by basic AI models | Recommended | Pro | For professional research. | $16 | / | month | Start 7-day free trial | Click graphs, figures, and equations to explain them | Explanations powered by GPT-6 Sol | Automatic paper outlines with clickable page references | Save your highlights and explanations | Ask questions about your paper | Teams | For teams and organizations. | Contact us | Get Started | Everything in Pro | Team management | Priority support | Volume discounts | All plans are billed securely through Stripe. | Fulfillment Policy"
+   }
+  ]
+ },
+ {
+  "name": "Humata",
+  "url": "https://www.humata.ai:443/",
+  "category": "research",
+  "sub": "summarize",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.humata.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.humata.ai/pricing",
+    "bodyBytes": 294597,
+    "signalLines": [
+     "Humata Pricing: Choose the Perfect Plan for Your Needs",
+     "Pricing",
+     "Humata Pricing",
+     "Pricing",
+     "Find the perfect plan",
+     "Simple, transparent pricing that grows with you. Free to start and cheap to scale.",
+     "Free",
+     "Basic features for up to 60 free pages of use.",
+     "Enterprise",
+     "Personalized service and enterprise security for large teams.",
+     "Basic features",
+     "Free pages (monthly)",
+     "$0.02 / page",
+     "$0.01 / page",
+     "Enterprise support",
+     "Free",
+     "Basic features for up to 60 free pages of use.",
+     "Basic features",
+     "Free pages (monthly)",
+     "Enterprise support",
+     "Basic features",
+     "Free pages (monthly)",
+     "$0.02 / page",
+     "Enterprise support",
+     "Basic features",
+     "Free pages (monthly)",
+     "$0.01 / page",
+     "Enterprise support",
+     "Enterprise",
+     "Personalized service and enterprise security for large teams.",
+     "Basic features",
+     "Free pages (monthly)",
+     "Enterprise support",
+     "Does Humata Offer A Free Trial?",
+     "Certainly! Flexibility is one of our key strengths. You can effortlessly adjust your subscription plan to better align with your needs, whether that means upgrading to accommodate a growing team or downgrading as circumstances change. Feel free to switch plans at your convenience.",
+     "We believe in a hassle-free experience for our users. You have the freedom to cancel your subscription at any time, no strings attached. Your satisfaction is our priority, and we're here to make your journey as smooth as possible.",
+     "Billing with Humata operates on a straightforward monthly subscription model. We offer a range of plans including Free, Student, Expert, and Team options—all designed to be self-serve. Some plans also include pay-as-you-go features, which are based on your usage, such as the number of pages accessed and questions asked per month.",
+     "What is a \"Free Page\" vs \"Paid Page\"?",
+     "Each subscription comes with a monthly allowance of free pages. Once this limit is surpassed, the cost for additional pages from uploaded PDFs will vary based on your subscription plan: Student & Expert plans are charged at $0.02 per page, while the Team plan incurs a lower charge of $0.01 per page.",
+     "Get started for free"
+    ],
+    "textSample": "Humata Pricing: Choose the Perfect Plan for Your Needs | Pricing | Company | Security | Resources | API | Log in | Sign up | Humata Pricing | Pricing | Find the perfect plan | Simple, transparent pricing that grows with you. Free to start and cheap to scale. | Free | $ | 0 | Basic features for up to 60 free pages of use. | Get Started | Expert | Popular | $ | 9 | 99 | / month | Moderate usage for small professional teams up to three (3) people. | Get Started | Team | $ | 49 | / user / month | Generous usage and tight security for teams up to 10 people. | Get Started | Enterprise | custom | / user / month | Personalized service and enterprise security for large teams. | Chat with Sales | Basic features | GPT-5 support | Users | 1 | 3 | 10 | Unlimited | Free pages (monthly) | 60 | 500 | 5,000 | Custom | Additional pages | — | $0.02 / page | $0.01 / page | Custom | Chat support | — | Enterprise support | — | — | Department level permissions | —"
+   }
+  ]
+ },
+ {
+  "name": "Inciteful",
+  "url": "https://incitefulmed.com/academic/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://incitefulmed.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://incitefulmed.com/pricing/",
+    "bodyBytes": 341269,
+    "signalLines": [
+     "Pricing - Inciteful Med",
+     "Pricing",
+     "Pricing",
+     "Free",
+     "$0",
+     "Get started free",
+     "Your records stay yours. Delete your account and data anytime. Prices in USD, cancel any time.",
+     "You shouldn't have to be your own medical researcher. Once you're on a Personal or Family plan, we explain what's new in your records, watch the medical literature, and bring you what's relevant, personalized automatically.",
+     "We check connected records every 24 hours on every plan. On Personal and Family, new results come with an explanation written for you, without asking.",
+     "The Free plan costs nothing and needs no credit card. Personal is $10 a month. Family is $30 a month and covers as many people as you need. You can cancel any time.",
+     "What do I get with Personal that I don't get with Free?",
+     "Free is for the questions on your mind right now: 5 questions a week and 3 record uploads, every answer cited, and your connected records kept in sync. Personal removes the limits and does the ongoing work for you: we explain new results, watch the new medical literature, prepare you for appointments, and email you when something relevant appears.",
+     "Can I change plans later?",
+     "Yes. Upgrade or downgrade any time from your account settings. Upgrades take effect right away. Downgrades take effect at the end of your billing period, and nothing is deleted: if the new plan covers fewer profiles, the extra ones become read-only, and you choose which profile stays active.",
+     "What happens if I go over my Free plan's limits?",
+     "Yes, a free one, with no credit card. Free gives you 5 questions a week, saves your research, lets you add records to a patient profile and keeps your connected records in sync.",
+     "Still deciding? Start free, upgrade when you need more support.",
+     "Creating an account puts you on Free right away. No credit card required.",
+     "Get started free",
+     "Pricing"
+    ],
+    "textSample": "Pricing - Inciteful Med | Get our Android app | Find it on Google Play | Install | How It Works | Explore | Connect Your Records | Resources | Pricing | How We Compare | Who It's For | Patients | Decode results, prep for appointments, weigh options. | Caregivers & advocates | Carry the research load for someone you love. | Providers & clinicians | Resources for patients in your practice. | Log In | Sign Up | How It Works | Explore | Connect Your Records | Resources | Pricing | How We Compare | Who It's For | Patients | Decode results, prep for appointments, weigh options. | Caregivers & advocates | Carry the research load for someone you love. | Providers & clinicians | Resources for patients in your practice. | Log In | Sign Up | Let Inciteful Med do the research | for you. | Your health changes. So does the science. We keep watch and bring you what matters. | You ask | Free | For the questions on your mind right now | $0 | / month | 5 questions per week | 3 record uploads | 1 patient profile | Record syncing, with an email when something new arrives | Get started free | → | We keep watch | Personal | Ongoing health research, done for you | $10 | / month | Unlimited questions and record uploads | 1 patient profile | Every new result explained for you, automatically | We monitor new research for you | Appointment prep | Start Personal | →"
+   }
+  ]
+ },
+ {
+  "name": "Jenni AI",
+  "url": "https://jenni.ai/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://jenni.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://jenni.ai/pricing",
+    "bodyBytes": 197929,
+    "signalLines": [
+     "Jenni AI Pricing & Plans | Find the Right Plan for Your Writing",
+     "Pricing",
+     "Simple, transparent pricing",
+     "Free",
+     "$0",
+     "/month",
+     "Start for free",
+     "/month",
+     "Everything in free, plus:",
+     "5,000 Autocompletes per month",
+     "500 AI requests per month",
+     "10 Reviews per month",
+     "10 Workflow runs per month",
+     "Pro",
+     "/month",
+     "Get Pro",
+     "Everything in free, plus:",
+     "Pricing in USD. Local currency available in app. Annual plans are billed yearly.",
+     "Plan Comparison",
+     "Free",
+     "$0 /month",
+     "$12 /month",
+     "Pro",
+     "$29 /month",
+     "5,000 per month",
+     "500 per month",
+     "10 per month",
+     "10 per month",
+     "AI Chat, AI Edit and Ask Jenni share one allowance of AI requests: 5 on Free, 500 a month on Plus and unlimited on Pro. Autocomplete, Reviews and Workflows have their own limits.",
+     "Jenni strives to generate content that is 100% plagiarism-free. When Jenni generates a sentence that derives from a web source a citation to attribute the source will be added.",
+     "Start for free",
+     "– it's free",
+     "Pricing"
+    ],
+    "textSample": "Jenni AI Pricing & Plans | Find the Right Plan for Your Writing | Skip to content | Product | Pricing | Teams | Teams | Blog | Log In | Start writing | Simple, transparent pricing | No credit card required, cancel anytime | Monthly | Annual | ✨ Save 60% | Free | $0 | /month | Start for free | 15 AI Autocompletes per day | 5 AI requests | AI Chat, AI Edit and Ask Jenni | 10 PDF uploads | 3 Reviews | 3 Workflow runs | Unlimited citations | Editor content export | 10,000+ citation styles | Plus | $12 | /month | Get Plus | Everything in free, plus: | 5,000 Autocompletes per month | 500 AI requests per month | AI Chat, AI Edit and Ask Jenni | Unlimited PDF uploads | 10 Reviews per month | 10 Workflow runs per month | Full document export | Live chat support | Pro | $29 | /month | Get Pro | Everything in free, plus: | Unlimited AI Autocomplete | Unlimited AI requests | AI Chat, AI Edit and Ask Jenni | Unlimited PDF uploads | Unlimited Reviews | Unlimited Workflow runs | Full document export | Priority support | Pricing in USD. Local currency available in app. Annual plans are billed yearly. | Plan Comparison | Free | $0 /month | Get started | Plus | $12 /month"
+   }
+  ]
+ },
+ {
+  "name": "Litmaps",
+  "url": "https://www.litmaps.com/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.litmaps.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.litmaps.com/pricing",
+    "bodyBytes": 38320,
+    "signalLines": [
+     "Litmaps – Pricing",
+     "Pricing",
+     "Litmaps Pricing",
+     "Free",
+     "Basic Search",
+     "FREE",
+     "Pro",
+     "PRO",
+     "Free",
+     "Basic search",
+     "FREE",
+     "Pro",
+     "Basic + Advanced",
+     "Basic + Advanced",
+     "We offer various discounts and customizable licensing plans to ensure everyone has access to Litmaps.",
+     "Learn more about special discounts and plans for using Litmaps:",
+     "Litmaps Enterprise",
+     "Pricing"
+    ],
+    "textSample": "Litmaps – Pricing | About | About Litmaps | Litmaps for Students | Litmaps for Researchers | Litmaps for Professionals | Litmaps for Teams | Litmaps for Institutions | Teach with Litmaps | Features | Pricing | Company | Blog | Login | Litmaps Pricing | Literature Alerts | Discovery Tools | Visualization | Collaboration | Free | Monthly | Basic Search | Up to 20 inputs | 2 Litmaps | 100 articles per Map | None | FREE | Sign Up | Pro | EDUCATION | COMMERCIAL | Weekly / configurable | Advanced Search | Unlimited inputs | Unlimited articles | Unlimited Litmaps | None | $ | 10* | / | month | *Check discounts for your | country | Annual billing | Monthly billing | Sign Up | Team | Weekly / configurable | Advanced Search | Unlimited inputs | Unlimited articles | Unlimited Litmaps | Team-wide (unlimited) | Sign Up | Literature Alerts | Discovery Tools | Visualization | Collaboration | Team | PRO"
+   }
+  ]
+ },
+ {
+  "name": "NotebookLM",
+  "url": "https://notebook.google.com/",
+  "category": "research",
+  "sub": "notes",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://notebooklm.google.com/",
+    "httpStatus": 200,
+    "finalUrl": "https://notebook.google.com/",
+    "bodyBytes": 516303,
+    "signalLines": [],
+    "textSample": "Gemini Notebook | Sign in | Understand | anything | Your research and thinking partner, grounded in the information you trust, built with the latest Gemini models. | Get the app | Sign in to Gemini Notebook | Turn your files into | Slide decks | Turn your brainstorms into | Mind Maps | Turn Assignments into | Audio Overviews | Turn your textbooks into | Video Overviews | Privacy & Terms"
+   }
+  ]
+ },
+ {
+  "name": "OpenRead",
+  "url": "https://www.openread.academy/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.openread.academy/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.openread.academy/pricing",
+    "bodyBytes": 117069,
+    "signalLines": [
+     "OpenRead | Pricing",
+     "Pricing",
+     "Pricing plans for all needs",
+     "Choose a budget-friendly plan offering a rich set of features to enhance your productivity significantly.",
+     "Free",
+     "A great way to start, but not as powerful as our paid plans.",
+     "$0",
+     "/month",
+     "Answer by Oat (search) & Pro Search × 5 / month",
+     "Basic",
+     "Gain significant research capacity for just the price of a cup of coffee ☕️.",
+     "/month",
+     "Paper Espresso × 100 / month",
+     "Paper Q&A × 300 / month",
+     "Chat with Oat × 300 / month (up to 5 images upload for each chat; no search, or drawing capabilities)",
+     "Answer by Oat (search) & Pro Search × 300 / month",
+     "Related Paper Graph × 300 / month",
+     "Paper Request × 30 / month",
+     "Translate with LLM × 300 / month",
+     "Paper Compare × 30 / month (compare up to 5 papers at a time)",
+     "Premium",
+     "/month",
+     "Unlimited chat with Oat (with image upload, search, and drawing capabilities; access to top-tier models: Gemini 4, Claude Fable, GPT 6.3, Grok 4.7, and more. 10 million free credits each month for premium-model* usage, additional credits available for purchase once your free allocation is exhausted)",
+     "Unlimited usage of Answer by Oat (search) & Pro Search",
+     "* All premium models (except Oat's native engine) consume credits per use. For details on how credits are consumed, see",
+     "Choose from premium models including Gemini 4, Claude Fable, GPT 6.3, Grok 4.7, Flux Kontext, and much more.",
+     "University / Institute / Enterprise Subscription 🎓",
+     "All Premium Plan features",
+     "We gladly accept payments from all major credit and debit card brands, encompassing American Express, Diners Club, Discover, Eftpos Australia, JCB, MasterCard, UnionPay, Visa, and more, granting you access to a seamless payment process. Moreover, we extend our support to Link, Apple Pay, and Google Pay, ensuring a hassle-free and convenient checkout experience.",
+     "What happens when I go over the AI usage limit on a Free Plan?",
+     "When you reach the limit, you will still have access to read, edit, and organize existing papers and notes as usual. However, certain features, such as Paper Espresso, will be unavailable unless you upgrade your plan.",
+     "How do I cancel my paid plan?",
+     "Your OpenRead subscription, whether annual or monthly, is set to renew automatically until you decide to cancel it. To cancel your subscription, simply navigate to the Subscription section within the Personal Center, and click on the \"Change plan\" button. After cancellation, you will retain access to all the paid features until the end of your billing cycle.",
+     "If you wish to request a refund and have a valid reason that does not include: a) accidental subscription, b) auto-renewal, c) dissatisfaction with quality, please feel free to contact us at",
+     ". We may offer a full refund (non-pro-rated) if you downgrade your subscription within 24 hours of signing up. Each case will be considered individually. Please note that",
+     "gpt-5.5-pro",
+     "gpt-5.4-pro",
+     "gpt-5.2-pro",
+     "gpt-5-pro",
+     "o3-pro"
+    ],
+    "textSample": "OpenRead | Pricing | Trending | More | Pricing | Pricing plans for all needs | Choose a budget-friendly plan offering a rich set of features to enhance your productivity significantly. | Monthly | Annually | Save 5% | Free | Subscription | Limited Access: | Get a taste of our diverse research tools without spending a dime. Suitable for curious minds and newcomers. | Introductory Quality: | A great way to start, but not as powerful as our paid plans. | $0 | /month | Paper Espresso × 5 / month | Paper Q&A × 5 / month | Chat with Oat × 5 / month (no image upload, search, or drawing capabilities) | Answer by Oat (search) & Pro Search × 5 / month | Related Paper Graph × 5 / month | Translate with LLM × 5 / month | Paper Request × 3 / month | Unlimited PDF uploads and parsing (max 2MB/PDF) | Basic | Subscription | Boost Your Research: | Gain significant research capacity for just the price of a cup of coffee ☕️. | Value-Packed: | Ideal for students, hobbyists, and casual researchers looking to enhance their productivity. | $5 | /month | Paper Espresso × 100 / month | Paper Q&A × 300 / month | Chat with Oat × 300 / month (up to 5 images upload for each chat; no search, or drawing capabilities) | Answer by Oat (search) & Pro Search × 300 / month | Related Paper Graph × 300 / month | Paper Request × 30 / month | Translate with LLM × 300 / month | Unlimited PDF uploads and parsing | Paper Compare × 30 / month (compare up to 5 papers at a time) | Premium | Subscription | Unlock Unlimited Potential: | Perfect for professionals and power users who demand the best. | Change the World: | With no usage limits, your research can reach new heights. The universe is your only boundary. | $20 | /month | Unlimited usage of Paper Espresso | Unlimited usage of Paper Q&A | Unlimited chat with Oat (with image upload, search, and drawing capabilities; access to top-tier models: Gemini 4, Claude Fable, GPT 6.3, Grok 4.7, and more. 10 million free credits each month for premium-model* usage, additional credits available for purchase once your free allocation is exhausted) | Unlimited usage of Answer by Oat (search) & Pro Search | Unlimited usage of Related Paper Graph | Unlimited usage of Paper Request | Unlimited usage of Translate with LLM | Unlimited PDF uploads and parsing | Unlimited usage of Paper Compare | * All premium models (except Oat's native engine) consume credits per use. For details on how credits are consumed, see"
+   }
+  ]
+ },
+ {
+  "name": "Paperpal",
+  "url": "https://paperpal.com/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://paperpal.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://paperpal.com/pricing",
+    "bodyBytes": 385606,
+    "signalLines": [
+     "Paperpal Pricing & Plans - Find the Right Plan for Your Research",
+     "Pricing",
+     "Bring your Enterprise/Institution on board",
+     "Simplify access management, collaborate through shared libraries, and unlock institution-wide pricing for your teams. Contact us to start your free trial.",
+     "Senior Researcher, Colorado Therapeutic Enterprises, USA",
+     "This freed-up time is now better allocated to essential tasks like securing more work and contracts.\"",
+     "and stress-free collaboration with international partners.\"",
+     "Senior Researcher, Colorado Therapeutic Enterprises, USA",
+     "This freed-up time is now better allocated to essential tasks like securing more work and contracts.\"",
+     "and stress-free collaboration with international partners.\"",
+     "We offer billing in local currencies. We plan to support more currencies and invoicing options in future. Write to us at",
+     "I have a discount code to purchase Paperpal paid plans, how can I apply it?",
+     "Pricing"
+    ],
+    "textSample": "Paperpal Pricing & Plans - Find the Right Plan for Your Research | Features | Chevron down | Pricing | Plugins | Chevron down | Login | Get Started | Get Started | Menu | Paperpal Works Where You Read & Write | No new tabs. No copy-pasting. Just seamless writing support, right where you are. | MS Word Add-in | Chrome Extension | Supports Google Docs and Overleaf | Microsoft Edge | Supports Google Docs and Overleaf | Bring your Enterprise/Institution on board | Simplify access management, collaborate through shared libraries, and unlock institution-wide pricing for your teams. Contact us to start your free trial. | Get in Touch | Why every academic prefers Paperpal | “ | Dimitrios Gkaveras | Professor, Leonteios Nea Smyrni, Greece | \"I can't recommend Paperpal enough for teachers. My students can now | refine writing and grammar without losing their unique style and I can give efficient feedback so they learn faster. | Paperpal has saved time and elevated my classroom assignments.\" | “ | Cristiane Titto | Professor, Université Paris Cité, Sorbonne, Paris | “My article was not that good. | After putting it through Paperpal, now the article has been accepted for publication. | \" | “ | Jenny Dee | Teacher, University of Technology, Sydney | \"Paperpal has revolutionized my writing! It takes my ideas and adds in its magic and makes it so much better. | I can't consider working on my writing without the help of Paperpal. | \" | “ | Cristina Martin | Digital Analyst, e-commerce, Molson Coors, Romania | \"I write about 5-8 emails per day for the US team. | I love how Paperpal makes sentences sound personal, yet academic, unlike ChatGPT, | which makes sentences very hard and formal.\" | “ | Ricardo Cobucci | Professor, Potiguar University, Brazil | \"As a researcher and professor, | I like Paperpal for its editing quality and comprehensive features for writing and submitting journal manuscripts. | I recommend it to my undergraduate and graduate students.\" | “ | Talia Kim | Student, USA | \"Paperpal has saved me from grammar mistakes and possible bad grades as a student. It | doesn’t make mistakes like Grammarly and has always perfectly edited every essay. | I highly recommend Paperpal, it has helped me immensely through high school and college.\" | “ | Angela Jones | Student, Southern New Hampshire University, USA"
+   }
+  ]
+ },
+ {
+  "name": "Research Rabbit",
+  "url": "https://www.researchrabbit.ai/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.researchrabbit.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.researchrabbit.ai/pricing",
+    "bodyBytes": 46984,
+    "signalLines": [
+     "Pricing | ResearchRabbit",
+     "Free",
+     "$0, Forever!",
+     "$10* per month",
+     "$12.5* per month",
+     "Annual plan",
+     "Monthly plan",
+     "Everything in Free Forever",
+     "Is ResearchRabbit free?",
+     "ResearchRabbit has and will always have a free offering to help researchers do their best work. As of 2025, we also have a RR+ for those completing large scale research and discovery.",
+     "Can I complete my literature review for free?",
+     "ResearchRabbit's Free Forever tier has everything you need to complete a literature review including unlimited search, unlimited collections, collaboration, library uploads, and the option to use up to 50 seed articles in your search.",
+     "In RR+ you’ll find features like Analyze, Zotero Sync, Alerts, and more, so you can see your whole literature review come together and make the research process your own. RR+ gives you the freedom to follow your ideas further and build something you’re really proud of.",
+     "Pricing for RR+ depends on what country you live in. The default pricing (which U.S., UK, Canada and other countries fit under) is USD$10 per month. For 100+ countries, RR+ is discounted based on your country's parity group.",
+     "RR+ is a premium subscription with monthly payments. You can unsubscribe at any time. You'll always be able to use your RR+ access until the date the plan ends, even if you cancelled it. You can learn more by managing your subscription in the application.",
+     "Pricing"
+    ],
+    "textSample": "Pricing | ResearchRabbit | About | Features | Help | Guide | Tutorials | Blog | Events | Contact Us | Uses | Login | Sign Up | Get more out of ResearchRabbit | Free | $0, Forever! | From the papers you know to the research you’ve been missing | Search across 320+ million articles | Collaborate by sharing your collections | Search from multiple Seeds | Zotero and reference manager imports | Sign Up | ResearchRabbit+ | $10* per month | $12.5* per month | Annual plan | Monthly plan | Explore boldly and build the foundation for your next big idea | Everything in Free Forever | Analyze | to discover new research directions | Sync with Zotero | for seamless research workflows | Start with even more Seeds | to visualize your entire literature review | Filter | your results to the papers that matter to you | Full Search Histories | to revisit your discoveries whenever you need | Article Risk Indicators | to protect research integrity | Projects | curate your explorations across different topics | Alerts | help you stay on top of the literature as it's published | RR+ support and community | because research is better together | *Special country discount codes available | Sign Up | Institution | Contact Us | Empowering research at scale | Everything in RR+ | Greater volume discounts | Integrate with your research library (LibKey) | Manage thousands of users | Review usage statistics and learn about your researchers | Dedicated support | Contact Us | What our users say | Danielly Fonseca"
+   }
+  ]
+ },
+ {
+  "name": "SciSpace",
+  "url": "https://scispace.com/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://scispace.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://scispace.com/pricing",
+    "bodyBytes": 125795,
+    "signalLines": [
+     "SciSpace Premium - Unlimited access to AI research tools",
+     "Pricing",
+     "Simple and transparent pricing",
+     "You can cancel anytime. All plans have 100% money back guarantee for 24 hours.",
+     "How am I billed when I upgrade my plan?",
+     "Where do I check my plan’s status?",
+     "Does SciSpace Premium include Editor tools and plans?",
+     "SciSpace for Enterprise",
+     "Pricing"
+    ],
+    "textSample": "SciSpace Premium - Unlimited access to AI research tools | Home | Agent Gallery | Templates | Literature Review | View All Tools | Toggle Sidebar | Pricing | Sign up | Simple and transparent pricing | You can cancel anytime. All plans have 100% money back guarantee for 24 hours. | 1 million+ researchers ❤️️ us from around the 🌎 | Here’s what people have to say about us | Reviews | Mushtaq Bilal, PhD | Researcher @ Syddansk Universitet | SciSpace is an incredible (AI-powered) tool to help you understand research papers better. It can explain and elaborate most academic texts in simple words. | Twitter | Olesia Nikulina | PhD Candidate | Academic research gets easier day by day. All thanks to AI tools like @scispace Copilot, Copilot can instantly answer your questions and simply explain scientific concepts as you read | Twitter | Richard Gao | Co-founder evoke-app.com | This is perfect for a layman to scientific information like me. Especially with so much misinformation floating around nowadays, this is great for understanding studies or research others may have misrepresented on purpose or by accident. | Product Hunt | Uttiya Roy | Marketer. | I absolutely adore this product. It's been years since I was in a lab but, I plugged in a study I did way back when and this gets everything right. Equations, hypotheses, and methodologies will be game changers for graduate studies (the current education system severely limits comprehension while encouraging interconnectivity between streams). But, early learners would be able to discover so many papers through this as well. In short, love it | Product Hunt | Livia Burbulea | Copywriter | I'm gonna recommend SciSpace to all of my friends and family that are still studying. And I'll definitely love to give it a try for myself, cause you know, education should never stop when you finish your studies. 😀 | Product Hunt | Sara Botticelli | Product Hunt User. | Wonderful idea! I know this will be used and appreciated by a lot of students, researchers, and lovers of knowledge. Great job, team @saikiranchandha and @shanukumr! | Product Hunt | Divyansh Verma | SVNIT'25 Chemical Engineering | SciSpace, is a website where you can easily conduct research. Its most notable feature, in my opinion, is the presence of a #ai-powered copilot which can #simplify and explain any text you highlight in the paper you're reading. #citations and related papers are easily accessible with each paper. | LinkedIn | TatoSan | Researcher @ VIU | It´s not only the saved time. Reading scientific literature, specially if you are not an expert in the field is a very attention-intensive process. It´s not a task you can maintain for long periods of time. Having them not just smartly summarised but being able to get meaningful answers is a game-changer for a science journalist | Discord | Kalyani Korla, PhD | Product Manager • Healthcare | Upload your pdf and highlight the sections you want to understand. It simplifies those complicated sections of the article in a jiffy. It is not rocket science, but it is always welcome if someone explains the big terms in simpler words. | LinkedIn | See all testimonials | Frequently asked questions | What can I do with SciSpace? | SciSpace is an end-to-end platform for discovering, analyzing, and writing scientific literature. | We offer a cohort of AI tools including Literature Review, Chat with PDF, Paraphraser, AI Detector, and Citation Generator that can be used to perform literature searches, reviews, and paper writing. | What payment methods do you accept? | How am I billed when I upgrade my plan? | How do I cancel my subscription? | Where do I check my plan’s status? | Where can I find my previous invoice?"
+   }
+  ]
+ },
+ {
+  "name": "Semantic Scholar",
+  "url": "https://www.semanticscholar.org/",
+  "category": "research",
+  "sub": "papers",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.semanticscholar.org/",
+    "httpStatus": 200,
+    "finalUrl": "https://www.semanticscholar.org/",
+    "bodyBytes": 182412,
+    "signalLines": [
+     "Create Free Account",
+     "A free, AI-powered research tool for scientific literature",
+     "Semantic Scholar is a free, AI-powered research tool for scientific literature, based at Ai2."
+    ],
+    "textSample": "Semantic Scholar | AI-Powered Research Tool | Skip to search form | Skip to main content | Skip to account menu | Sign In | Create Free Account | Semantic Scholar | Semantic Scholar's Logo | A free, AI-powered research tool for scientific literature | Search 243,386,546 papers from all fields of science | Search | Try: | Nancy Cartwright | Cognition | Classical Economics | New & Improved API for Developers | Our API now includes paper search, better documentation, and increased stability. Join hundreds of other developers and start building your scholarly app today. | Get Started | Introducing Semantic Reader in Beta | Semantic Reader is an augmented reader with the potential to revolutionize scientific reading by making it more accessible and richly contextual. Try it for select papers. | Learn More | G | r | een AI | R | o | y Schwa | r | tz, Jesse Dodge, | N. A. Smith, O | r | en Etzioni | 2020 | C | r | eating efficiency in AI | r | esea | r | ch will | dec | r | ease its carbon footprint and inc | r | ease | its inclusivity as deep learning study should | not | r | equi | r | e the deepest poc | k | ets. | ( | Schwa | r | tz et al.,2020 | ) | ; | Stay Connected With Semantic Scholar"
+   }
+  ]
+ },
+ {
+  "name": "DaVinci Resolve",
+  "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+  "category": "video",
+  "sub": "edit",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "httpStatus": 200,
+    "finalUrl": "https://www.blackmagicdesign.com/products/davinciresolve",
+    "bodyBytes": 341704,
+    "signalLines": [
+     "Free Download Now",
+     "The Fusion page lets you create cinematic visual effects and broadcast quality motion graphics right inside of DaVinci Resolve! Fusion features a node based workflow that makes it faster and easier to create sophisticated effects and animations than you could ever create using a layer based approach. You get hundreds of 2D and 3D tools for visual effects and motion graphics, along with advanced animation curve and keyframe editors that allow you to create incredibly organic and realistic animations. Fusion has everything from point, planar and 3D camera tracking to rotoscope and keying tools for creating photorealistic composites, stunning animated titles, 3D particle systems and more!",
+     "The Fairlight page features hundreds of pro tools for audio post production. It’s like having a professional digital audio workstation (DAW) built into your editing and color system! The Fairlight Audio Core lets you work with up to 2,000 tracks at a time with realtime effects, EQ, and dynamics processing! You get sample accurate editing tools, advanced ADR and Foley,",
+     "With all the different workflows and systems available, you need a post production solution that’s compatible and open enough to handle anything! DaVinci Resolve can be used with any type of storage ranging from direct attached hard drives to NAS and SAN systems. You can extend DaVinci Resolve with third party Open FX and audio plugins, or add third party title and motion graphics templates. New workflow integration and encoding APIs let developers integrate workflow and asset management systems with DaVinci Resolve. Plus, it works with all major file formats and post production software, making it easy to move files between DaVinci Resolve, Final Cut Pro, Media Composer, and Premiere Pro.",
+     "Download DaVinci Resolve Free!",
+     "The best creative tools shouldn’t be limited to Hollywood. That’s why there’s a free version of DaVinci Resolve, so you can learn how to use the same tools that professional Hollywood artists use. DaVinci Resolve is designed to inspire creativity so you can focus on doing your best work. Once you learn the software and start using it for more work, you can purchase DaVinci Resolve Studio which adds tons of additional effects, 3D and more. Adding an editor keyboard, color control panel, or audio console lets you work even faster because you can use both hands at the same time, allowing you to be more creative and do things that are impossible with a mouse!",
+     "DaVinci Resolve is the world’s only all in one solution for editing, color, VFX, motion graphics and audio! The free version works with virtually all 8-bit video formats at up to 60fps in resolutions as high as Ultra HD 3840 x 2160. The free version includes multi-user collaboration and HDR grading!",
+     "Free Download Now",
+     "Includes everything in the free version plus the DaVinci AI Neural Engine, dozens of additional Resolve FX, temporal and AI spatial noise reduction, text based editing, magic mask, film grain, optical blur and more. It also supports",
+     "Free",
+     "Free Download Now",
+     "Full sized traditional QWERTY editor keyboard in a premium metal design. Featuring a metal search dial with clutch, plus extra edit, trim and timecode keys. Can be installed inset for flush mounting.",
+     "premium touch sensitive flying faders, channel LCDs for advanced processing, automation and transport controls plus HDMI for an external graphics display."
+    ],
+    "textSample": "DaVinci Resolve | Blackmagic Design | Products | Resellers | Support | Developer | Company | Media | Splice | Forum | Overview | Overview | What’s New | Photo | Edit | Cut | Color | Fusion | Fairlight | Collaboration | Keyboard | Panels | Consoles | Studio | Media | Training | Tech Specs | Argentina | Australia | Austria | Brazil | Canada | China | Denmark | Finland | France | Germany | Hong Kong SAR, China | India | Italy | Japan | Korea | Mexico | Malaysia | Netherlands | New Zealand | Norway | Poland | Portugal | Singapore | South Africa | Spain | Sweden | Chinese Taipei | Turkey | UAE | Ukraine | United Kingdom | United States | DAVINCI RESOLVE 21 | Argentina"
+   }
+  ]
+ },
+ {
+  "name": "FlexClip",
+  "url": "https://www.flexclip.com/",
+  "category": "video",
+  "sub": "edit",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.flexclip.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.flexclip.com/pricing",
+    "bodyBytes": 53568,
+    "signalLines": [
+     "Pricing - FlexClip",
+     "Freeze Frame",
+     "Pricing",
+     "Pricing"
+    ],
+    "textSample": "Pricing - FlexClip | Templates | Create | Business | Promo Video | Real Estate Video | News Video | Corporate Video | Trailer Video | Tutorial Video | Lifestyle | Birthday Video | Wedding Video | Memorial Video | Anniversary Video | Music Video | Travel Video | Social Media | YouTube Video | Facebook Video | Instagram Video | Twitter Video | TikTok Video | YouTube Intro Video | AI | Video | AI Avatar | New | AI Video BG Remover | AI Video Generator | AI Text to Video | AI Auto Subtitle | AI Long to Shorts | New | Auto Edit | AI Product URL to Video | AI PPT to Video | AI 3D Photo Animation | Image | AI Image to Image | AI Text to Image | AI Image Background Remover | AI Old Photo Restoration | AI Object Remover | AI Headshot Generator | AI Photo Editor | AI Watermark Remover | AI Image Extender | AI Image Upscaler | Audio | AI Voice Cloning | AI Video to SFX | AI Music Generator | AI Sound Effect | AI Text to Speech | Tools | Video | Video Compressor | Video Converter | Video Trimmer"
+   }
+  ]
+ },
+ {
+  "name": "Hailuo",
+  "url": "https://hailuoai.video/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://hailuoai.video/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://hailuoai.video/pricing",
+    "bodyBytes": 700902,
+    "signalLines": [],
+    "textSample": "Hailuo AI Video & Image Generator for Creators Online"
+   },
+   {
+    "pricingUrl": "https://hailuoai.video/pricing/",
+    "httpStatus": 200,
+    "finalUrl": "https://hailuoai.video/pricing",
+    "bodyBytes": 700902,
+    "signalLines": [],
+    "textSample": "Hailuo AI Video & Image Generator for Creators Online"
+   },
+   {
+    "pricingUrl": "https://hailuoai.video/",
+    "httpStatus": 200,
+    "finalUrl": "https://hailuoai.video/",
+    "bodyBytes": 928912,
+    "signalLines": [
+     "/mo",
+     "Free"
+    ],
+    "textSample": "Hailuo AI: MiniMax H3 LIVE NOW. Top-Tier Quality, Versatile References | Home | Design | Hot | Assets | Tools | Video | Image | H3 | Audio | From | /mo | Sign In | Create Video | Create Image | Hailuo Agent | H | 3 | L | I | V | E | N | O | W | B | r | i | n | g | I | n | s | p | i | r | a | t | i | o | n | t | o | C | r | e | a | t | i | o | n | Refs | (0/1) | ﻿ | Omni Reference | 1 | Create | MiniMax H3 Tutorials | Open-Weight Projects, Hands-on Tutorials, and Creative Workflows | MiniMax H3 Image"
+   }
+  ]
+ },
+ {
+  "name": "HeyGen",
+  "url": "https://www.heygen.com/?variant=mcp",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.heygen.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.heygen.com/pricing",
+    "bodyBytes": 1015065,
+    "signalLines": [
+     "Pricing Plans for Creators and Marketers | HeyGen",
+     "Enterprise",
+     "Pricing",
+     "Flexible pricing plans for every creator and team",
+     "Free",
+     "Pro",
+     "2 months free",
+     "Free",
+     "$0/mo",
+     "Free",
+     "2 months free",
+     "Everything in Free, plus:",
+     "2 months free",
+     "Pro",
+     "Pro",
+     "Pro only features",
+     "Avatar 6 Pro",
+     "$29/mo",
+     "Free",
+     "2 months free",
+     "Free",
+     "$0/mo",
+     "Free",
+     "2 months free",
+     "Everything in Free, plus:",
+     "2 months free",
+     "Pro",
+     "Pro",
+     "Pro only features",
+     "Avatar 6 Pro",
+     "$29/mo",
+     "Free",
+     "2 months free",
+     "2x the concurrency of Pro",
+     "5 Custom Video Avatars with Avatar 6 Pro",
+     "Everything in Pro, plus:",
+     "Add team members for $20/seat/month",
+     "2 months free",
+     "Enterprise",
+     "Enterprise"
+    ],
+    "textSample": "Pricing Plans for Creators and Marketers | HeyGen | Skip to main content | | | Platform | Use cases | Developers | Resources | Enterprise | MCP | Research | Pricing | More | Change language | , | EN | Book a demo | Sign in | HeyGen is now in ChatGPT. Install HeyGen Plugin for ChatGPT | Install HeyGen Plugin for ChatGPT | The leading AI video generator | Flexible pricing plans for every creator and team | HeyGen empowers 100,000+ businesses to create, localize, scale, and collaborate on video, no camera or crew needed. Recognized as G2’s #1 Fastest Growing Product of 2025, we make professional video creation easier than ever. | For Individuals | For Businesses | Free | Creator | Pro | Monthly | Yearly | 2 months free | Free | $0/mo | For trying it out | Get started | , | Free | Explore AI video creation | 3 videos a month, watermarked | Videos up to 1 minute each | Access to Avatar 6 and Video Agent | One Custom Video Avatar, plus 500+ ready-made presenters | 30+ languages | Monthly | Yearly | 2 months free | Creator | $29 / mo | For publishing video | Get started | , | Creator | Access to advanced AI video generation | Avatar 6 Turbo, our newest expressive AI Avatar engine | Avatar Lipsync, our proven AI Avatar engine | Video Agent, with expanded access | HeyGen Voice, with up to 10 hours of text to speech | HeyGen Video 1: text, image, and reference to video | Everything in Free, plus: | 600 credits | Export your videos in 1080p"
+   }
+  ]
+ },
+ {
+  "name": "InVideo",
+  "url": "https://invideo.io/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://invideo.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://invideo.io/pricing/",
+    "bodyBytes": 313088,
+    "signalLines": [
+     "Pricing | invideo AI",
+     "on premium plans after signing up",
+     "Nano Banana Pro",
+     "Enterprise",
+     "Pricing",
+     "Pricing",
+     "Not sure which plan?",
+     "Team plans",
+     "Business plans",
+     "Starter",
+     "400 credits/mo.",
+     "400 credits per seat/mo",
+     "400 credits per seat/mo",
+     "Was $20. $10 per seat/mo, billed annually. $120 billed annually for 1 seat.. Billed $120 annually",
+     "per seat/mo, billed annually",
+     "Get Starter",
+     "No guest seats on Starter",
+     "Available models and features depend on the selected plan.",
+     "100 Premium stock footage",
+     "2,000 credits/mo.",
+     "2,000 credits per seat/mo",
+     "2,000 credits per seat/mo",
+     "Was $60. $30 per seat/mo, billed annually. $360 billed annually for 1 seat.. Billed $360 annually",
+     "per seat/mo, billed annually",
+     "FREE",
+     "Lite, Pro, Ultra",
+     "Access to Agent Two Lite, Pro & Ultra",
+     "Available models and features depend on the selected plan.",
+     "200 Premium stock footage",
+     "5,000 credits/mo.",
+     "5,000 credits per seat/mo",
+     "Was $150. $37 per seat/mo, billed annually. $450 billed annually for 1 seat.. $450 today for 1 year. Then $1,800/year",
+     "per seat/mo, billed annually",
+     "FREE",
+     "Lite, Pro, Ultra",
+     "Access to Agent Two Lite, Pro & Ultra",
+     "Available models and features depend on the selected plan.",
+     "500 Premium stock footage",
+     "See all pricing & credits FAQs",
+     "Credits work like currency on our platform and are used for video creation, generative models and across other features, not for downloading content. Generative models are priced differently. All models are available at their original API pricing. You can use your credits however you like across the platform. We reserve the right to update credit costs at any time, without prior notice."
+    ],
+    "textSample": "Pricing | invideo AI | Get an additional discount | on premium plans after signing up | Extra discount | after you sign up | Get discount | Product | invideo Agent Two | invideo Editor | invideo Studio | Context & memory | Multi-agent processing | Prompt engineering & routing | Reference extraction | Self-review & auto-correction | Character consistency | Shot-to-shot continuity | Casting | Production Design | Storyboarding | PDP Assets | Transitions | More workflows → | Filmmaking | Micro-drama | Ad filmmaking | Performance marketing | AI UGC | AI VFX | Pre-viz | Time video editor | Color grading | Audio editing | Video effects | Keyframe animation | Video collaboration | Video feedback tool | Rought cut editing | Multicam editing | Add b-rolls | Edit from reference | Cutdowns and versioning | Semantic search | Youtube videos | Podcast editing | Instagram reels | TikTok videos | Models | Video | Seedance 2.6 | MAGI-2 | Kling 4.5 | MiniMax H3 | Flux 3.1 | Gemini Omni Flash | Runway Gen 4.5 | Muse Video 2 | Image | Nano Banana 3 | GPT Image 2.6"
+   }
+  ]
+ },
+ {
+  "name": "Kling",
+  "url": "https://kling.ai/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://kling.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://kling.ai/pricing",
+    "bodyBytes": 206798,
+    "signalLines": [],
+    "textSample": ""
+   },
+   {
+    "pricingUrl": "https://kling.ai/pricing/",
+    "httpStatus": 200,
+    "finalUrl": "https://kling.ai/pricing/",
+    "bodyBytes": 206798,
+    "signalLines": [],
+    "textSample": ""
+   },
+   {
+    "pricingUrl": "https://kling.ai/",
+    "httpStatus": 200,
+    "finalUrl": "https://kling.ai/",
+    "bodyBytes": 123947,
+    "signalLines": [
+     "Pricing",
+     "Freely arrange and edit nodes at any time, while preserving your creative flow and context throughout, so your ideas never lose momentum.",
+     "Pricing"
+    ],
+    "textSample": "Kling AI: Next-Gen AI Video & Image Generator | Kling AI Video and Image Generator | Creative Studio | API | Resources | Features | About Us | Download | Try Now | Image Generation | Video Generation | Motion Control | Agent | More Tools | Platform Homepage | Pricing | Documentation | Kling AI User Guide | King 4.0 | Kling IMAGE 4.0 | Kling VIDEO 3.0 | Kling IMAGE 3.0 | Release History | Cinema-Grade Native 4K, Now on Kling Al | Kling Al Team Features Now Available | Kling VIDEO 3.0 Motion Control: Major Launch | Blog | World’s First Native 4K Video Model | Kling-Powered L'Ultimo Uomo Reale | Inside Portugal's AI World Cup Film | Video | Video Generation | Text to Video | Image to Video | AI Video Editor | Image | AI Image Generator | Text to Image | Image to Image | AI Photo Editor | Popular | Motion Control | AI Avatar | Affiliate Program | Terms & Policies | Contact Us support@kling.ai | Kling 4.5 Preview Now Available | Create Now | Kling 4.5 Preview | A breakthrough in motion, with more nuanced character performances | We’ve significantly improved how the model handles motion, from fast-moving subjects to large, sweeping actions. Complex camera moves—including tracking shots, orbits, and fly-throughs—remain steady and controlled, giving large-scale scenes greater visual impact while keeping key actions clear. Characters convey shifts in emotion through their expressions, tone, and gestures. In dialogue, they listen, pause, and react naturally to one another. | Try Now | Kling Image 4.0 | True-to-Life Realism | Natural Lighting. Lifelike Results. | Native 8K Ultra HD | Rich Detail. Intricate Textures. | Exceptional Text Rendering | Crisp Small Text. Creative Typography. | Coherent Image Sets"
+   }
+  ]
+ },
+ {
+  "name": "Luma Dream Machine",
+  "url": "https://lumalabs.ai/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://lumalabs.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://lumalabs.ai/pricing",
+    "bodyBytes": 868046,
+    "signalLines": [
+     "Plans & Pricing | Luma",
+     "Pricing",
+     "Enterprise",
+     "Plans & Pricing",
+     "Individual plans",
+     "/month",
+     "Pro",
+     "/month",
+     "/month",
+     "Everything in Pro, with:",
+     "Business plans",
+     "Everything in our regular plans, plus:",
+     "Enterprise",
+     "Everything in our Team plan, plus",
+     "Enterprise commitments",
+     "Reference images: first 5 free, then 14 credits each",
+     "Reference images: 2–4 free, then 7–18 credits each",
+     "Sync Lipsync 2 Pro",
+     "Create/Modify",
+     "Create/Modify",
+     "Create/Modify",
+     "Create/Modify",
+     "Create/Modify",
+     "Nano Banana Pro",
+     "Create/Modify",
+     "Create/Modify",
+     "Seedream 5.0 Pro",
+     "Pricing",
+     "Enterprise"
+    ],
+    "textSample": "Plans & Pricing | Luma | New: Brand Kit & Character Library → | It’s here! Luma is now in Claude and ChatGPT → | Luma company logo | Product | Apps | Pricing | API | Enterprise | MCP | News | Join us | Sign In | Plans & Pricing | Save up to 20% with yearly | Monthly | Yearly | Individual plans | Plus | $30 | /month | $300 billed yearly | Start Now | 10,000 credits | Luma and third-party image and video models | Edit access for guest collaborators | Commercial use | Pro | $90 | /month | $900 billed yearly | Start Now | Everything in Plus, with: | 40,000 credits | 4x usage with the Luma Agents | Ultra | $300 | /month | $3,000 billed yearly | Start Now | Everything in Pro, with: | 150,000 credits | 15x usage with the Luma Agents | Business plans | Team | Contact us | Get in touch | Everything in our regular plans, plus: | Manage and add team members | Projects, team organization, and team-wide sharing | Usage analytics | Shared team credits | SSO | Enterprise | Contact us | Get in touch | Everything in our Team plan, plus | Enterprise commitments | Dedicated education and training | Custom fine-tuning"
+   }
+  ]
+ },
+ {
+  "name": "Lumen5",
+  "url": "https://lumen5.com/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://lumen5.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://lumen5.com/pricing/",
+    "bodyBytes": 281640,
+    "signalLines": [
+     "Lumen5 Pricing: Plans for Creators, Businesses and Teams",
+     "Pricing",
+     "Enterprise",
+     "Lumen5 for Enterprise",
+     "Pricing that scales with your",
+     "Start free, upgrade anytime",
+     "Basic",
+     "per month, billed yearly",
+     "Everything in Free, plus:",
+     "Premium AI models:",
+     "Starter",
+     "per month, billed yearly",
+     "Everything in Basic, plus:",
+     "Premium AI models:",
+     "Pro",
+     "per month, billed yearly",
+     "Everything in Starter, plus:",
+     "Premium AI models:",
+     "For enterprise teams",
+     "Everything in Pro, plus:",
+     "Enterprise-level security",
+     "Free",
+     "5 videos per month",
+     "1000+ premium AI voices",
+     "Free",
+     "$0",
+     "Basic",
+     "/mo",
+     "Starter",
+     "/mo",
+     "Pro",
+     "/mo",
+     "5/mo",
+     "100+ premium templates",
+     "Premium AI images",
+     "No. You can sign up and start creating videos for free without entering any payment details. A credit card is only required when you choose to upgrade to a paid plan.",
+     "Yes. You can cancel your subscription at any time from your account settings. You will retain access to your paid plan features until the end of your current billing period, and all videos you have created remain yours to keep.",
+     "We accept all major credit cards including Visa, Mastercard, and American Express. Team plan customers can also arrange annual invoicing. Reach out to our sales team to learn more.",
+     "Which Lumen5 plan is best for my team?",
+     "It depends on your goals. The Basic and Starter plans are ideal for individual creators who need simple, fast video creation. Pro is best for small businesses that require advanced branding, premium media, and more customization. The Team plan is built for organizations that need custom templates, collaboration features, workflow controls, translations, SSO, and enterprise grade support."
+    ],
+    "textSample": "Lumen5 Pricing: Plans for Creators, Businesses and Teams | Pricing | Features | expand_more | Workflows | Blog to Video | Screenshot to Video | Automatic Translation | Turn Ideas to Videos | Video Collaboration | AI Generation | AI Video Generator | AI Voice Generator | AI Image Generator | AI Clips Generator | AI Script Writing | AI Video Blueprints | Video Editing | Talking Head Videos | In-App Recording | Screen Recording | Custom Branding | Media Library | Video Templates | Enterprise | expand_more | Scale up | Lumen5 for Enterprise | Professional Services | Request a Demo | Discover | Case Studies | Use Cases | Integrations | Solutions | expand_more | Industry | Professional Service Firms | Technology & Telecom | Manufacturing | Banking & Financial | Oil, Gas & Mining | Media & Publishing | Government, Health, NGOs | Colleges & Universities | Use Case | Marketing | Learning & Development | Internal Communications | LinkedIn Videos | Instagram Videos | Learn | expand_more | Blog | Podcast | Resources | Knowledge Base | Online Video Course | Request a demo | Sign up"
+   }
+  ]
+ },
+ {
+  "name": "Pika",
+  "url": "https://pika.art/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://pika.art/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://pika.art/pricing",
+    "bodyBytes": 453527,
+    "signalLines": [
+     "Pika Pricing: Free, Starter, Creator & Fancy Plans",
+     "Pricing",
+     "Enterprise",
+     "Video Studio Pro",
+     "Image Studio Pro",
+     "Video Studio Pro",
+     "Image Studio Pro",
+     "Pricing",
+     "Enterprise",
+     "Pricing",
+     "price",
+     "Plans",
+     "Free",
+     "Free",
+     "Start free",
+     "about Free",
+     "Starter",
+     "/mo",
+     "to Starter",
+     "Free",
+     "Fish Audio S3 Pro",
+     "about Starter",
+     "/mo",
+     "19% off vs Starter",
+     "Free",
+     "Fish Audio S3 Pro",
+     "/mo",
+     "33% off vs Starter",
+     "Free",
+     "Fish Audio S3 Pro",
+     "Early access to new models (from $440/mo)",
+     "For enterprise",
+     "Enterprise",
+     "Compare plans",
+     "Scroll to compare all plans.",
+     "Free",
+     "Start free",
+     "Starter",
+     "to Starter",
+     "Price / mo"
+    ],
+    "textSample": "Pika Pricing: Free, Starter, Creator & Fancy Plans | Skip to main content | AI Video | AI Image | AI Audio | Pricing | Enterprise | Resources | Developers | Login | Try Pika | Video Apps | Video Studio Pro | Dynamic Captions | NEW | Product Ad | Swap Anything | Motion Transfer | Extend Video | All Video Apps | Top Models | Pika H3 Flex | NEW | HappyWan | NEW | Kling | NEW | Seedance 2.6 | NEW | Seedance 2.5 | MiniMax H3 | Wan 3.0 | Gemini Omni 1.1 Flash | Pika 2.5 | Pikaframes | All Video Models | Image Apps | Image Studio Pro | NEW | Edit Image | Character Studio | All Image Apps | Image Models | Nano Banana 3 | NEW | Ideogram 4.5 | NEW | GPT Image 2.6 | Seedream 5.5 | Grok Imagine | Explore Image Apps | Start Creating | Music Studio | Speech Studio | SFX Studio | All Audio Apps | Speech Models | Pika Speech | Eleven Multilingual v2 | Eleven v4 Turbo"
+   }
+  ]
+ },
+ {
+  "name": "Riverside",
+  "url": "https://riverside.com/",
+  "category": "video",
+  "sub": "edit",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://riverside.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://riverside.com/pricing",
+    "bodyBytes": 458603,
+    "signalLines": [
+     "Plans & Pricing - Riverside",
+     "Free tools",
+     "Pricing",
+     "Start for Free",
+     "There’s a plan",
+     "free trial.",
+     "Up to 20% off Yearly plans",
+     "visit the pricing page on the official website.",
+     "Not sure which plan you need?",
+     "Pro",
+     "/month",
+     "Start 14-day free trial",
+     "Pro includes:",
+     "/month",
+     "Start 14-day free trial",
+     "Everything in Pro, plus:",
+     "Plan, host & repurpose webinars",
+     "/month",
+     "Plan, host & repurpose webinars",
+     "Start 14-day free trial",
+     "for pricing and more info",
+     "for pricing & more info",
+     "plans",
+     "Pro",
+     "/mo",
+     "Start free trial",
+     "/mo",
+     "Start free trial",
+     "/mo",
+     "Start free trial",
+     "5 hours per month",
+     "15 hours per month",
+     "Compare plans",
+     "Want to learn more about our different plans?",
+     "price difference",
+     "You will switch to the pro plan for $288 per year.",
+     "Successfully updated your plan, you are being redirected to your dashboard.",
+     "Something went wrong updating your plan, please",
+     "A studio is your dedicated space for a show on Riverside. Each studio has its own recordings, podcast hosting, analytics, and website - so if you run two podcasts, two YouTube channels, or work with two clients, you'd want two separate studios to keep everything organized and independently trackable. Pro gives you 1 studio, Grow gives you 2, Webinar gives you 3, and Business gives you unlimited.",
+     "Separate track downloads (15 hrs on Pro, 20 on Grow, 25 on Webinar) refer to downloading individual audio/video tracks per participant - the studio-quality files. Recording itself is unlimited. If you hit the cap, you can still access your content but won't be able to download new separate tracks until the next billing cycle or if you upgrade."
+    ],
+    "textSample": "Plans & Pricing - Riverside | Skip to main content | Platform | Products | Recording | 4K video and audio recorder. | Editing | AI, text-based video editor. | Live Streaming | For livestreams in full HD. | Webinars | Host, record, and repurpose. | Hosting | Podcast publishing and analytics. | Newsletters | Create and send newsletters. | Features | Agents | Magic Clips | AI Twin | Transcribing | Captions | Magic Audio | AI Show Notes | AI Translation | Social Scheduling | Video Enhancement | AI Tools | All AI Tools | Apps | Mac App | Mobile Apps | MCP | Meet the Agents | Solutions | Use cases | Podcasts | Video testimonials | Webinars | Video marketing | In-person Recording | Learning & Development | Async Recording | Virtual conferences | Internal communications | Tutorial videos | For | Podcasters | Producers | Marketers | Industries | Tech | Finance | Professional Services | Resources | Learn | Riverside University | Blog | What’s New | Free tools"
+   }
+  ]
+ },
+ {
+  "name": "Runway",
+  "url": "https://runway.com/",
+  "category": "video",
+  "sub": "generate",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://runway.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://runway.com/pricing",
+    "bodyBytes": 1509862,
+    "signalLines": [
+     "Runway Pricing",
+     "Enterprise",
+     "Pricing",
+     "Enterprise",
+     "Pricing",
+     "Choose the Right Plan for You",
+     "Trusted by 60M+ creators and leading enterprises",
+     "Team & Enterprise",
+     "Free",
+     "Free forever.",
+     "$0",
+     "/month",
+     "Start Free",
+     "/month",
+     "/mo",
+     "Nano Banana Pro",
+     "Pro",
+     "/month",
+     "/mo",
+     "Get Pro",
+     "Nano Banana Pro",
+     "/month",
+     "/mo",
+     "9500 credits = 791s of Gen-4.5, 791s of Gen-4, 1900s of Gen-4 Turbo, 1187 Gen-4 Images (1080p), or 475 Nano Banana Pro images (2K).",
+     "Nano Banana Pro",
+     "Compare models across plans",
+     "Pro",
+     "/month",
+     "Pro",
+     "/month",
+     "Get Pro",
+     "/month",
+     "Can I change my plan after subscribing?",
+     "Yes. You can upgrade at any time and the change takes effect immediately — upgrades are prorated, so you only pay the time-adjusted difference and receive the additional credits right away. If you downgrade, the unused balance is applied as a credit toward your next billing cycle and your current plan stays active until then.",
+     "Credits are the unit you spend to generate images, video, and audio on Runway. Each model uses a set number of credits per generation depending on the model, duration, and resolution — for example, Gen-4.5 uses 12 credits per second of generated video. Paid plans include a monthly credit allotment, and the Free plan includes a one-time deposit of 125 credits that doesn't expire.",
+     "If you need more credits, you can purchase additional credits from the Plans & Billing page in your dashboard. The minimum purchase is 1,000 credits.",
+     "On the Standard and Pro plans, monthly credits don't roll over — they reset within 24 hours of your billing date each cycle. On the Max plan, up to one month of unused credits rolls over to the following month. Any additional credits you purchase never expire.",
+     "Pricing",
+     "Pricing",
+     "Enterprise"
+    ],
+    "textSample": "Runway Pricing | Runway app for iPhone | Runway app for Android | Create anything, anytime. | Try app | (opens in a new tab) | Try app | (opens in a new tab) | Platform | Products | Agent | Your 24/7 creative agent | Runway Ads | Performance marketing engine | App Studio | Build your own creative apps | Integrations | ChatGPT plugin | Create images and videos | MCP | Connect Runway to your agents | Plugins | Runway in your creative tools | Mobile | iOS app | Android app | Developers | Product | Runway Dev | All the best models in one API platform | Models | The best models from Runway and other labs | Model Router | The right model for each request, by rules you set | Recipes | Prebuilt endpoints for production-ready assets | Workflows | Chain models and tasks into your own endpoint | Licensing | Model licensing | License our model weights to fine-tune and self-host | Developer resources | Documentation | Guides and API reference | MCP | Connect your coding agent to Runway Dev | CLI | Run Runway's API from your terminal | (opens in a new tab) | Runway | OpenAI | Kling | Seedance | HappyWan | ElevenLabs | Nano Banana | FLUX | Solutions | By industry | Media and entertainment"
+   }
+  ]
+ },
+ {
+  "name": "Veed.io",
+  "url": "https://www.veed.io/",
+  "category": "video",
+  "sub": "captions",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.veed.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.veed.io/pricing",
+    "bodyBytes": 143472,
+    "signalLines": [
+     "Pricing - VEED.IO",
+     "Everything you need to edit, convert, subtitle and transcribe video - fast, free to try and right in your browser.",
+     "Enterprise",
+     "Pricing",
+     "Pricing",
+     "Start for free",
+     "Do you offer a trial for paid plans?",
+     "We offer a free trial for enterprise customers. You will need a minimum of 3 users. To set this up please",
+     "Yes, absolutely. If you want to cancel your plan, simply go to your dashboard and select 'Team Billing' in the top left dropdown and click on 'Turn off auto-renewal'. If you do cancel, you will continue to have access to all the premium features until the end of your billing cycle.",
+     "Prices are listed in your local currency if available, and if not they are listed in USD. We accept all major debit and credit cards and accept alternative payment methods like PayPal and Google and Apple Pay in specific countries. Our payment system uses the latest security technology and is powered by Stripe, one of the world’s most reliable payment companies. If you have any trouble with paying by card, please contact us.",
+     "Can I add more AI credits to my plan?",
+     "Yes. You can move to a higher credit allowance on your current plan. It works like a normal subscription upgrade, giving your workspace more credits each billing period.",
+     "Your plan includes a set amount of AI credits each month or year to spend on AI generations. Your full allowance refreshes when your subscription renews, so you get a fresh batch to use. Credits do not carry over, and you can move to a higher plan whenever you need more.",
+     "All paid plans include unlimited subtitle generation, subject to a fair use limit of 50 hours per month. The subtitle styles and customization options available depend on your plan, with more advanced styles unlocked on higher tiers.",
+     "Translations are minute-based and count toward your plan's allowance.",
+     "Limits are set monthly or yearly depending on your billing cycle. Any unused minutes do not roll over to the next cycle. If you need more flexibility in when you use translation minutes, a yearly plan may be a better fit.",
+     "Our plans are charged on a 'per seat' basis so the amount of the plan is multiplied by the number of editors in your workspace. You will be charged when you invite new users into the workspace.",
+     "Do you offer plans for educational institutions?",
+     "Yes we do. We offer bespoke education plans for faculty wide use. Please contact sales via",
+     "Pricing",
+     "Enterprise"
+    ],
+    "textSample": "Pricing - VEED.IO | Veed | Create with AI | Create with AI | Generate videos, voices, avatars and images from a simple prompt. No filming, no studio - just type and create. | AI Video | AI Video Generator | Text to Video | VideoGPT | Image to Video | AI Video Editor | AI Clip Generator | AI Script Generator | AI Avatars & Lip Sync | AI Avatars | AI Lip Sync | Eye Contact AI | Talking Photo | AI Voice & Audio | AI Voice Generator | AI Voice Cloning | Text to Speech | AI Music Generator | AI Voice Cleaner | Remove Background Noise from Audio | Remove Background Noise from Video | AI Image | AI Image Generator | AI Image Editor | AI Background Remover | Image Upscaler | AI Art Generator | Ads & templates | Ads & templates | Make scroll-stopping video ads in minutes. Start from a template, customize for any platform and scale what works. | Explore all | Make Ads | Video Ad Maker | AI Ad Generator | AI UGC Ads | AI Reel Generator | Templates | Video Templates | Ad Templates | Intro Maker | Social Banner Maker | By Platform | Instagram Video Maker | TikTok Video Maker | YouTube Video Maker | Repurpose Video | Scale & Workflow | Fabric API | VEED for Teams | Video APIs | Tools | Tools | Everything you need to edit, convert, subtitle and transcribe video - fast, free to try and right in your browser. | Explore all | Edit Video"
+   }
+  ]
+ },
+ {
+  "name": "Wisecut",
+  "url": "https://wisecut.ai/",
+  "category": "video",
+  "sub": "edit",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://wisecut.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://wisecut.ai/pricing",
+    "bodyBytes": 189597,
+    "signalLines": [
+     "AI video editor plans and pricing | Wisecut",
+     "View plans",
+     "View plans",
+     "on all annual and monthly plans",
+     "View plans",
+     "View plans",
+     "on all annual and monthly plans",
+     "View plans",
+     "View plans",
+     "Pricing",
+     "Pricing",
+     "Every plan includes",
+     ". Plus plans add",
+     "Starter+",
+     "/mo",
+     "300 credits/month · 5h Editor · 2.5h Autopilot",
+     "Go Starter+",
+     "/mo",
+     "Everything in Starter+, plus:",
+     "1,200 credits/month · 20h Editor · 10h Autopilot",
+     "Free",
+     "/mo",
+     "Always free",
+     "30 min/month · 480p resolution",
+     "Start for free",
+     "Looking for editing-only or enterprise plans?",
+     "Explore plans without Autopilot and Social Hub, or contact us for custom volume.",
+     "Compare plans in detail",
+     "Compare other plans",
+     "Free",
+     "Starter+",
+     "Credits/month",
+     "Start free",
+     "Starter+",
+     "/ credits per month",
+     "Continue beyond your plan limits without changing your subscription.",
+     "Pricing",
+     "Enterprise plan",
+     "Pricing",
+     "Enterprise plan"
+    ],
+    "textSample": "AI video editor plans and pricing | Wisecut | 11.11 | 11% off annual | Code | wisecut11 | View plans | 11.11 | View plans | 11% off annual | wisecut11 | Only today | Black Friday | 50% OFF | on all annual and monthly plans | Code | wisecut50 | View plans | Only today | Black Friday | View plans | 50% off | on all annual and monthly plans | Code | wisecut50 | Black Friday | 30% off annual | Code | wisecut30 | 15% off first month | Code | wisecut15 | View plans | Black Friday | View plans | 30% off annual | wisecut30 | 15% first month | wisecut15 | Features | Business | Pricing | EN | Log in | Get started | Products | Wish | Autopilot | MCP | Live Clipping | Features | Highlights | Clean Edit | Captions | Autocut Silence | Auto Reframe | Auto Punch-in/out | Hook Title | Studio Voice | Smart Background Music | Thumbnail creation"
+   }
+  ]
+ },
+ {
+  "name": "Bolt.new",
+  "url": "https://bolt.new/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://bolt.new/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://bolt.new/pricing",
+    "bodyBytes": 202201,
+    "signalLines": [
+     "Plans & pricing: Bolt’s AI powered website and app builder",
+     "Pricing",
+     "Pricing",
+     "Enterprise",
+     "Explore plans",
+     "Start for free. Upgrade as you grow.",
+     "Free",
+     "$0",
+     "Build for free with usage and hosting limits.",
+     "Start free",
+     "1M tokens/month",
+     "Pro",
+     "Get Pro",
+     "10M tokens/month with rollover",
+     "Get everything in Pro, plus collaboration tools.",
+     "10M tokens/month with rollover",
+     "Enterprise",
+     "Custom pricing",
+     "Unlimited tokens, priced by usage",
+     "Enterprise-grade security and compliance certifications",
+     "Free",
+     "Pro",
+     "Enterprise",
+     "Pro",
+     "plan comparison",
+     "Free",
+     "Start free",
+     "Pro",
+     "Get Pro",
+     "Enterprise",
+     "Tokens are how Bolt measures the work it does on your project. Bolt uses tokens when it reads your prompts and project files, makes a plan, or writes code. Your plan includes a monthly token allowance, and you can check your balance on the",
+     "How do Teams plans work?",
+     "Can I change my plan later?",
+     "What are the token limits on the Free plan?",
+     "enterprise",
+     "Enterprise",
+     "Pricing"
+    ],
+    "textSample": "Plans & pricing: Bolt’s AI powered website and app builder | Back | Solutions | Resources | Careers | Pricing | Sign in | Get Started | Solutions | Resources | Careers | Pricing | AI for Small Business | → | Custom apps for your business, built in an afternoon — no code, no developer, no $100K project. | Top Use Cases | AI App Builder | AI Website Builder | SaaS Dev | Prototyping | All Use Cases | Business Type | Entrepreneurs | Small Business | Agencies | Enterprise | All Solutions | Bolt Templates | → | Production-ready starting points — dashboards, storefronts, portfolios, and more. Fork one and make it yours. | Support | Community | Help Center | Security & Trust | Build and Learn | Blog | Templates | Get Started | Sign in | Explore plans | Start for free. Upgrade as you grow. | Yearly | Save up to 28% | Monthly | Free | $0 | / month | Build for free with usage and hosting limits. | Start free | 1M tokens/month | 300K daily token limit (~3 prompts) | Public and private projects | Up to 3 collaborators | Unlimited databases | Website hosting | Not included: | Custom domains | Not included: | Limited hosting capacity | Not included:"
+   }
+  ]
+ },
+ {
+  "name": "Framer",
+  "url": "https://www.framer.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.framer.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.framer.com/pricing",
+    "bodyBytes": 1251412,
+    "signalLines": [
+     "Framer: Pricing",
+     "Enterprise",
+     "Pricing",
+     "Start free, then scale your site",
+     "Start free, then scale your site",
+     "Free",
+     "Try for free",
+     "$0",
+     "Free Framer domain",
+     "Start for Free",
+     "Basic",
+     "per month",
+     "Free custom domain",
+     "Start with Basic",
+     "Pro",
+     "per month",
+     "Free custom domain",
+     "Start with Pro",
+     "Enterprise",
+     "Enterprise-grade security",
+     "Request Trial",
+     "Enterprise",
+     "Custom limits, enterprise security, and dedicated support.",
+     "Request Trial",
+     "and viewers are free.",
+     "Basic",
+     "Pro",
+     "Enterprise",
+     "1,000 per month",
+     "3,000 per month",
+     "Free",
+     "Free",
+     "Free",
+     "Pro Experts",
+     "Free",
+     "Free",
+     "Free",
+     "Free",
+     "Free",
+     "Pro Experts"
+    ],
+    "textSample": "Framer: Pricing | ')\"> | Framer | Platform | Solutions | Resources | Enterprise | Pricing | Log in | Sign up | Copy logo SVG | Brand guidelines | ')\"> | Framer | Log in | Sign up | Start free, then scale your site | Start free, then scale your site | Yearly billing | Free | Try for free | $0 | €0 | Free Framer domain | 500 AI credits / month | Design pages | MCP server | 5 GB bandwidth | 1 automation | Start for Free | Basic | Creative personal sites | $10 | €10 | per month | Free custom domain | 1,000 AI credits / month | 2× AI credits first month | 2 CMS collections | 50 GB bandwidth | 3 automations | Built-in SEO | Localization | (add-on) | Start with Basic | Pro | Growing professional sites | $30 | €30 | per month | Free custom domain | 3,000 AI credits / month | 2× AI credits first month | 10 CMS collections | 100 GB bandwidth | 10 automations | Site redirects | Staging environment | Branching with previews | Advanced hosting"
+   }
+  ]
+ },
+ {
+  "name": "Hostinger AI",
+  "url": "https://www.hostinger.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": false,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.hostinger.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.hostinger.com/pricing",
+    "bodyBytes": 1284604,
+    "signalLines": [
+     "Hostinger pricing: AI Builder, web hosting & VPS plans",
+     "Pricing",
+     "One plan, any AI automation app. Switch anytime.",
+     "Compare prices across 500+ extensions.",
+     "Free domain",
+     "Get a free domain with selected hosting plans.",
+     "One plan, any AI automation app. Switch anytime.",
+     "Build with your AI coding assistant using starter templates.",
+     "Build with your AI coding assistant using starter templates.",
+     "Free tool to check if AI can access and read your website.",
+     "Pricing",
+     "Plans & pricing",
+     "All plans include:",
+     "48 months plan",
+     "Premium",
+     "/mo",
+     "Choose plan",
+     "Today you pay $143.52 for 48 months. Renews at $10.99/mo for 12 months. Cancel anytime.",
+     "Domain - free for 1 year",
+     "Free weekly backups",
+     "2 mailboxes per website - free for 1 year",
+     "/mo",
+     "Choose plan",
+     "Today you pay $191.52 for 48 months. Renews at $16.99/mo for 12 months. Cancel anytime.",
+     "Domain - free for 1 year",
+     "Ecommerce - free for 1 year",
+     "mailboxes per website - free for 1 year",
+     "AI email marketing - free for 1 year",
+     "Why this plan?",
+     "Pro",
+     "/mo",
+     "Choose plan",
+     "Today you pay $383.52 for 48 months. Renews at $25.99/mo for 12 months. Cancel anytime.",
+     "Domain - free for 1 year",
+     "Ecommerce - free for 1 year",
+     "Unlimited mailboxes per website - free for 1 year",
+     "AI email marketing - free for 1 year",
+     "All plans are paid upfront. The monthly rate reflects the total plan price divided by the number of months in your plan.",
+     "Compare plans",
+     "- free for 1 year"
+    ],
+    "textSample": "Hostinger pricing: AI Builder, web hosting & VPS plans | We care about your privacy | This website uses cookies that are needed for the site to work properly and to get data on how you interact with it, as well as for marketing purposes. By accepting, you agree to store cookies on your device for ad targeting, personalization, and analytics as described in our | Cookie policy | . | Loading | Accept all | Loading | Reject all | Loading | Cookie settings | Pricing | Products | Solutions | Developers | Resources | AI and automation | Hosting | Domains | Websites and apps | Ecommerce | Email and marketing | Hostinger Agent | New | AI personal assistant for your daily business tasks | OpenClaw | Personal, always-on AI assistant for everyday automation. | Hermes Agent | New | Persistent, context-aware AI agent for continuous automations. | Self-hosted n8n | Custom, node-based AI workflows with full control. | AI automation apps | One plan, any AI automation app. Switch anytime. | Agentic Mail | Email built for AI agents and workflows. | Create and grow | AI Builder | Popular | Describe what you need and AI will build it. No tech skills needed. | Email marketing | Create and send AI powered email campaigns. | Web hosting | Fast, reliable shared hosting. | Managed hosting for WordPress | Managed WordPress with AI tools and auto updates. | WooCommerce hosting | Optimized for online stores with pre-installed checkout. | Cloud hosting | Dedicated resources for high-traffic sites. | Agency hosting | Manage 300 client sites, white-label dashboards. | VPS and apps | VPS hosting | AMD EPYC CPUs, NVMe SSDs, Docker, and full root access. | AI-managed VPS | Run a VPS in plain language, no tech skills required. | GPU hosting | Rent high-performance cloud GPUs by the hour. | Web apps hosting"
+   }
+  ]
+ },
+ {
+  "name": "Jimdo AI",
+  "url": "https://www.jimdo.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.jimdo.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.jimdo.com/pricing/",
+    "bodyBytes": 1097119,
+    "signalLines": [
+     "Jimdo pricing: plans for your business and website",
+     "Pricing and plans",
+     "Pricing and Plans",
+     "Pricing",
+     "Start for free",
+     "Start for free",
+     "Pricing",
+     "Pricing and plans",
+     "Pricing and Plans",
+     "Start for free",
+     "Pick a plan and get the peace of mind of knowing exactly what you’ll pay: no credits or tokens to add, no sales commissions.",
+     "Jimdo Companion AI in every plan, even Free:",
+     "Free",
+     "/mo",
+     ": get help planning and executing",
+     "What you get for free:",
+     "Start for free",
+     "/mo",
+     "Free domain for your first 12 months",
+     ": get help planning and executing",
+     "Everything in Free, plus:",
+     ", free for the first term",
+     "/mo",
+     "Free domain for your first 12 months",
+     ": get help planning and executing",
+     "/mo",
+     "Free domain for your first 12 months",
+     ": get help planning and executing",
+     "Product variants, sale prices and discount codes",
+     "/mo",
+     "Free domain for your first 12 months",
+     ": get help planning and executing",
+     "worth $5/mo",
+     "Prices shown are per month for a 12-month term and paid in advance for the full term. Taxes, where applicable, are added at checkout. Other terms are priced differently.",
+     "* Choose your domain from 11 extensions, including .de, .com or .net. Your domain is free for the first 12 months, after which regular domain prices apply. For all available extensions and further details, see “Compare all plans and features” below.",
+     "Compare all plans",
+     "Companion AI comes with every plan, even Free. It helps take the business admin off your hands, from planning your next steps to following up, so you have more time for the work you love.",
+     "Works with what’s available in your pricing plan",
+     "Included in every plan · No credits/tokens to buy · You approve every change",
+     "Try it free"
+    ],
+    "textSample": "Jimdo pricing: plans for your business and website | Website | Our Website Builder | Create a website | Pricing and plans | Website examples | Your own domain | Founder Stories | Useful tools for your website | Warning-proof legal texts | For privacy policy & Co | Business listings | For Google, Facebook & Co. | Online booking | Directly via your website | Social media integration | Promote on Facebook & Instagram | For your industry | Online portfolio | Restaurant websites | Coaches | Musicians & Bands | Real estate agents | Doctors & practices | Online Store | Our Online Store Builder | Create an online store | Pricing and Plans | Online store examples | Your own domain | Founder Stories | Useful tools for your store | Warning-proof legal texts | For general terms and conditions, privacy policy & Co | Business listings | For Google, Facebook & Co | Social media integration | Sell on Facebook & Instagram | Solutions | Get Found | NEW | Jimdo Local | Google Business, Facebook & Co. | Social Media integration | Promote your Facebook and Instagram | Your own domain | A website that fits your brand | Get Booked | NEW | Online bookings | Take appointments via your website | Smart forms | Create a contact form for any occasion | Get Paid | NEW | Payment links | Share a link, get paid | Sell on Facebook & Instagram | Reach buyers where they scroll | More useful tools"
+   }
+  ]
+ },
+ {
+  "name": "Lovable",
+  "url": "https://lovable.dev/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://lovable.dev/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://lovable.dev/pricing",
+    "bodyBytes": 315157,
+    "signalLines": [
+     "Lovable Pricing",
+     "Enterprise",
+     "Pricing",
+     "Pricing",
+     "Start for free. Upgrade to get the capacity that exactly matches your team's needs.",
+     "Plans",
+     "2 months free",
+     "Free",
+     "$0",
+     "Free grants",
+     "Pro",
+     "Free grants",
+     "Everything in Free, plus",
+     "Pro credits",
+     "Credits roll over for 1 month on monthly plans, or until one month after the end of your annual plan.",
+     "Free grants",
+     "Everything in Pro, plus",
+     "Enterprise",
+     "pricing",
+     "GitHub Enterprise, cloud or self-hosted",
+     "Verify student status and get access to up to 50% off Lovable Pro.",
+     "Enterprise-grade security and compliance certifications",
+     "Credits are units Lovable uses to measure and pay for usage across your workspace. Credits let you build apps, run deployed apps, and power AI features from one balance. The value of a credit and the rate at which they are consumed for a given action depend on your subscription plan and the feature used, and credits are not necessarily equal in value across different plans.",
+     "Paid plans have access to a credit balance. Credits from your balance can be used in Lovable for building by sending messages to Lovable, hosting with Cloud, and offering AI features to users as part of your app.",
+     "In addition to your credit balance, Pro and Business subscriptions include grants for building, hosting with Cloud, AI features in your apps, and connectors billed by Lovable. The connector grant is 1 credit a month.",
+     "For building, pricing varies by mode:",
+     "Plan Mode:",
+     "Yes. If unused, monthly plan credits expire two (2) months after they're issued, and annual plan credits expire one (1) month after your annual period ends. Top-up credits last twelve (12) months from purchase. Included grants of daily build credits expire at the end of each day and don't roll over.",
+     "If you cancel your plan, you can keep using your remaining credits until the end of your current billing period. After that, your plan switches to Free and you only have access to grants included in the free plan. If your workspace has unused paid credits left, they will reactivate if you re-subscribe to any plan at any point before expiry.",
+     "What is included in free and paid plans?",
+     "Starting to build on Lovable is free.",
+     "The free plan includes a daily grant of 5 build credits (up to 30 a month), plus a monthly grant of 20 Cloud credits. It also grants monthly credits for AI features in your apps, so you can try them before you subscribe. It also grants 1 credit a month for connectors billed by Lovable.",
+     "Paid subscribers get their plan's credits added to their balance monthly. This balance can be used flexibly to cover building, Cloud, AI features in your apps, and connectors billed by Lovable. On top, Pro and Business subscriptions include a daily grant of 5 build credits (some regional plans cap these at 30 per month), plus monthly grants of 20 Cloud credits, 4 credits for AI features in your apps, and 1 credit for connectors billed by Lovable.",
+     "Every Lovable plan belongs to a workspace, and everyone you invite into that workspace shares its credits. To fund a group of people, upgrade one workspace to a plan with enough monthly credits for everyone, then invite the whole group. Everyone builds from the shared credit pool on one subscription and one invoice, and each member can work on as many of their own projects as they want.",
+     "This works the same for companies, classrooms, and communities. For large organizations, the Enterprise plan offers volume-based credit pricing.",
+     "No. Workspaces support unlimited members on all plans, and plans are priced by the credits they include, not by seats. Inviting more people doesn't change your subscription cost; what changes is how quickly the group uses the workspace's shared credits.",
+     "Why is the Business plan more expensive?",
+     "The higher price reflects the additional features Business adds on top of Pro for teams and larger organizations.",
+     "Important: The cost for running their app and for AI features built into apps is the same for Business and Pro subscribers and not more expensive on the business plan. Since credits are priced higher on business plans, user who switch from Pro to Business plans will therefore see a decrease in credit usage for Run and AI cost in plan usage details.",
+     "Plans and credits"
+    ],
+    "textSample": "Lovable Pricing | Skip to main content | Solutions | Resources | Community | Enterprise | Pricing | Security | Log in | Get started | Pricing | Start for free. Upgrade to get the capacity that exactly matches your team's needs. | Plans | Monthly | Yearly | 2 months free | Free | Discover what Lovable can do for you | $0 | Get started | No credit card needed | Free grants | Unlimited collaborators | 5 lovable.app domains | Invite-only publishing | Publish websites that only people you invite can open. Invite up to 10 people per project. | SSO | Cloud | Community support | Pro | Designed for fast-moving teams building together in real time. | $25 | / month | 100 monthly credits | Get started | Unlimited | users | Free grants | Everything in Free, plus | 100 | Pro credits | Credit rollovers | Credits roll over for 1 month on monthly plans, or until one month after the end of your annual plan. | On-demand credit top-ups | Unlimited lovable.app domains | Custom domains | User roles & permissions | SSO | Per-member credit limits | Remove the Lovable badge | Email support | Design systems | Business | Advanced controls and power features for growing departments | $50 | / month | 100 monthly credits | Get started | Unlimited | users"
+   }
+  ]
+ },
+ {
+  "name": "Relume",
+  "url": "https://www.relume.ai/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.relume.ai/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.relume.ai/pricing",
+    "bodyBytes": 309241,
+    "signalLines": [
+     "Relume Pricing: AI Website Builder Plans, Free to Start",
+     "available in the free plan.",
+     "Downgrade to Free",
+     "Your payment method has expired. Update your billing details to regain access to premium features.",
+     "Pricing",
+     "Start for free",
+     "Start for free",
+     "Pricing",
+     "Starter Plan"
+    ],
+    "textSample": "Relume Pricing: AI Website Builder Plans, Free to Start | By downgrading you will instantly lose access to all Relume components | You will only have access to the | 30 components | available in the free plan. | If you wish to cancel your membership without losing access to all Relume components go to | account settings | . | Cancel | Downgrade to Free | We're performing some maintenance. If you're experiencing any issues please reach out via Slack | Go to Slack | Your payment method has expired. Update your billing details to regain access to premium features. | Manage Billing | Products | Publish | Take your project live and grow it | Studio | On-brand imagery, every time | Beta | Export | Build to export to Figma, Webflow or React | Relume MCP | Build with Relume, right inside your AI tools | React Library | 1,000+ React components ready to use | what’s new | Publish | Component System Update, Shared Views & More | Bentos, Contact Modals, Audience Fit, Offering Catalog, Shared Views & More | Component Day | December 10, 2026 | Component System Update, Shared Views & More | View All | Pricing | Learn | Hire a Web Designer | icon-mode-light | Log in | Start for free | Log out | Launch Builder | icon-arrow-external | icon-mode-light | Start for free | Launch Builder | Product | Relume Publish | New | Relume MCP | Relume Whitelabel | Relume Studio | Relume Export | Library MCP | Relume Library | React Library | Claude Design Export | Style Guide | Figma Kit | Chrome Extension"
+   }
+  ]
+ },
+ {
+  "name": "Replit",
+  "url": "https://replit.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://replit.com/pricing",
+    "httpStatus": 403,
+    "finalUrl": "https://replit.com/pricing",
+    "bodyBytes": 5904,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://replit.com/pricing/",
+    "httpStatus": 403,
+    "finalUrl": "https://replit.com/pricing/",
+    "bodyBytes": 5903,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   },
+   {
+    "pricingUrl": "https://replit.com/",
+    "httpStatus": 403,
+    "finalUrl": "https://replit.com/",
+    "bodyBytes": 5863,
+    "signalLines": [],
+    "textSample": "Just a moment..."
+   }
+  ]
+ },
+ {
+  "name": "TeleportHQ",
+  "url": "https://teleporthq.io/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://teleporthq.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://teleporthq.io/pricing",
+    "bodyBytes": 1079818,
+    "signalLines": [
+     "TeleportHQ Pricing | Plans for Websites, Web Apps & Online Stores",
+     "Pricing",
+     "Start for free",
+     "Pricing",
+     "Start for free",
+     "Pricing",
+     "Start for free",
+     "Plans & PRICING",
+     "Start with a 7 day free trial - no credit card required.",
+     "7 Day trial",
+     "Start free",
+     "Pro",
+     "/month",
+     "Choose Pro",
+     "Premium",
+     "/month",
+     "Go Premium",
+     "7 Day trial",
+     "All Premium features for",
+     "Pro",
+     "Pro includes",
+     "Premium",
+     "Everything in Pro, plus",
+     "Plans your campaigns and writes the copy",
+     "Trial",
+     "Pro",
+     "Premium",
+     "Build and publish free for 7 days, then upgrade to Pro or add a slot ($19.99 / month)",
+     "Free for 7 days per project, then Pro or a slot for $19.99 / month or $179.99 / year.",
+     "Slot included in the Trial.",
+     "Slot included in the Trial.",
+     "Slot included in the Trial.",
+     "Slot included in the Trial.",
+     "Free for 7 days per project, then Pro or a slot for $19.99 / month or $179.99 / year.",
+     "+25,000 when you subscribe during the trial",
+     "100,000 / month",
+     "150,000 / month",
+     "Free for 7 days per project, then Pro or a slot for $19.99 / month or $179.99 / year.",
+     "Slot included in the Trial.",
+     "Slot included in the Trial."
+    ],
+    "textSample": "TeleportHQ Pricing | Plans for Websites, Web Apps & Online Stores | Platform | Solutions | Integrations | Resources | Pricing | English | Arabic | German | English | Spanish | French | Italian | Japanese | Polish | Login | Start for free | Platform | Solutions | Integrations | Resources | Pricing | en | Arabic | German | English | Spanish | French | Italian | Japanese | Polish | Login | Start for free | Platform | Solutions | Integrations | Resources | Pricing | en | Arabic | German | English | Spanish | French | Italian | Japanese | Polish | Login | Start for free | Plans & PRICING | Build more. Ship your way. | Start with a website, scale into complete web apps, stores, and content experiences. | Start with a 7 day free trial - no credit card required. | Billed Monthly | Billed Yearly | SAVE 33% | 7 Day trial | $ | 0 | For testing the platform, no credit card needed."
+   }
+  ]
+ },
+ {
+  "name": "Uizard",
+  "url": "https://uizard.io/",
+  "category": "website",
+  "sub": "design",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://uizard.io/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://uizard.io/pricing/",
+    "bodyBytes": 475223,
+    "signalLines": [
+     "Uizard Pricing | Explore Our Pricing Plans | Uizard",
+     "Enterprise",
+     "Pricing",
+     "Sign up for free",
+     "Sign up for free",
+     "Pricing",
+     "Free",
+     "Free for everyone",
+     "$0",
+     "Get started with Free",
+     "Unlimited free viewers /commenters",
+     "3 AI generations per month",
+     "10 free templates",
+     "Pro",
+     "per month",
+     "Get started with Pro",
+     "Unlimited free viewers/commenters",
+     "500 AI generations per month",
+     "per month",
+     "Everything from Pro",
+     "5,000 AI generations per month",
+     "Enterprise",
+     "Pro",
+     "Pro",
+     "$12 per month",
+     "Get Pro",
+     "Get Pro",
+     "Pro",
+     "Pro",
+     "$12 per month",
+     "Get Pro",
+     "Get Pro",
+     "Pro",
+     "Free",
+     "Free for everyone",
+     "Get Free",
+     "Get Free",
+     "Pro",
+     "Pro",
+     "$12 per month"
+    ],
+    "textSample": "Uizard Pricing | Explore Our Pricing Plans | Uizard | Autodesigner 2.0 is here. The most popular UI generator just got even better! | Product | UI Design | AI-powered UI design | UX Design | UX design simplified | Wireframing | Easy online wireframing | Mockups | Digital product mockups | Prototyping | Prototyping made easy | AI Design | Design Assistant | Explore Uizard's magical AI features | Autodesigner 2.0 | NEW | Generate projects, screens, and themes | Screenshot Scanner | Turn screenshots into editable mockups | Wireframe Scanner | Digitize your hand-drawn wireframes | Templates | Mobile App Design | Mobile app design made easy | Website Design | Web design simplified | Web App Design | Design a web app in seconds | Tablet App Design | Create stunning tablet designs | App Wireframes | Kickstart an app wireframe | Website Wireframes | Website wireframing made easy | Solutions | Product Managers & Product Teams | Create mockups in seconds | Designers & UX Pros | Design and iterate ideas in minutes | Marketers | Deliver for clients at speed | Startup Founders | Bring your startup MVP to life | Consultants & Agencies | Turn ideas into interactive mockups | Developers | The perfect launchpad for your project | Enterprise | Uizard for large businesses | Blog | Pricing | Contact sales | Log in | Sign up for free | Sign up for free | Pricing | Go from idea to design in minutes with the power of AI! | Free"
+   }
+  ]
+ },
+ {
+  "name": "Vercel v0",
+  "url": "https://v0.app/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://v0.app/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://v0.app/pricing",
+    "bodyBytes": 275356,
+    "signalLines": [
+     "Enterprise",
+     "Pricing",
+     "Plans and Pricing",
+     "Free",
+     "$0",
+     "/month",
+     "Free access to v0",
+     "/user/month",
+     "Everything from Free",
+     "$2 of free daily credits on login per user",
+     "Select Plan",
+     "/user/month",
+     "$2 of free daily credits on login per user",
+     "Select Plan",
+     "Enterprise",
+     "All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes. Taxes are calculated based on your billing address and added to your invoice where required by law.",
+     "Model pricing",
+     "$0.10/1M",
+     "$0.125/1M",
+     "$0.01/1M",
+     "$0.50/1M",
+     "Pro",
+     "$0.10/1M",
+     "$0.20/1M",
+     "$0.40/1M",
+     "v0 Mini pricing above 272K input tokens: $0.20 input, $0.02 cache read, $0.25 cache write, and $0.75 output per 1M tokens.",
+     "Input tokens are measured based on what you send and output tokens are measured based on what v0 returns. Every time you send a prompt or receive output from v0, it is broken into tokens and measured. Pricing is based on how many of each are processed.",
+     "How do I cancel my plan?",
+     "When does my plan's included usage renew?",
+     "What happened to the Ultra plan?",
+     "Enterprise",
+     "Pricing"
+    ],
+    "textSample": "v0 by Vercel | Home | Templates | Enterprise | Pricing | iOS | Students | FAQ | Get Started | Plans and Pricing | Free | $0 | /month | Includes | Free access to v0 | Deploy apps to Vercel | Edit visually with Design Mode | Sync with GitHub | 7 message/day limit | Start Building | Plus | Popular | $30 | $ | 90 | /user/month | Everything from Free | Access to all models | $30 of included monthly credits per user | $2 of free daily credits on login per user | Purchase additional credits outside of your monthly usage shared across your team | Centralized billing on | vercel.com | Share chats and collaborate with your team | Select Plan | Business | $100 | /user/month | Everything from Plus | Access to all models | $30 of included monthly credits per user | $2 of free daily credits on login per user | Training opt-out by default | Purchase additional credits outside of your monthly usage shared across your team | Centralized billing on | vercel.com | Share chats and collaborate with your team | Select Plan | Enterprise | Custom | Everything from Business | Access to all models | Your data is never used for training | SAML SSO | Role-based access control | Priority access for better performance and no queues | Guaranteed customer support SLAs | Contact Us | All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes. Taxes are calculated based on your billing address and added to your invoice where required by law. | Learn more about taxes"
+   }
+  ]
+ },
+ {
+  "name": "Webflow",
+  "url": "https://webflow.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://webflow.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://webflow.com/pricing",
+    "bodyBytes": 1193026,
+    "signalLines": [
+     "Plans & pricing | Webflow",
+     "Freelancers",
+     "Enterprise",
+     "Advanced collaboration workflows and enterprise-grade scalability.",
+     "Learn more about Enterprise",
+     "Enterprise",
+     "Pricing",
+     "Start for free",
+     "Start for free",
+     "Start for free",
+     "Our pricing",
+     "Toggle between yearly and monthly pricing",
+     "Site plans",
+     "Start building with Webflow's AI-native platform for free. Upgrade any time to unlock advanced features.",
+     "Starter",
+     "Free",
+     "Start for free",
+     "Free Starter Workspace",
+     "Basic",
+     "/mo",
+     "Add plan",
+     "Free Starter Workspace",
+     "Premium",
+     "/mo",
+     "Add plan",
+     "Everything in Basic, plus:",
+     "Platform plans",
+     "/mo",
+     "Everything in Premium, plus:",
+     "/mo",
+     "Everything in Premium, plus:",
+     "Enterprise",
+     "Enterprise-ready scale",
+     "Site plans",
+     "Start building with Webflow's AI-native platform for free. Upgrade any time to unlock advanced features.",
+     "Starter",
+     "Free",
+     "Start for free",
+     "Free Starter Workspace",
+     "Basic"
+    ],
+    "textSample": "Plans & pricing | Webflow | Skip to Main Content | Webflow | Platform | → | Platform | ← | Back | Build | Design | Edit content | Interactions | Collaboration | Page building | Manage | CMS | Hosting | Localize | Security | Shared Libraries | Convert | Analyze | Optimize | SEO | AEO | Campaigns | new | Extend | Apps | Figma to Webflow | Webflow Cloud | DevLink | MCP | Platform Overview | Explore the power of the Webflow platform | Learn more about Platform | Webflow AI | Elevate web experiences with the power of AI | Learn more about Ai | I'm a | Marketer | Marketer | Designer | Developer | Agency | Appearance | Light mode | Dark mode | Auto (OS) | Source | Solutions | → | Solutions | ← | Back | Marketing | Brand | Performance | Digital Experience | Ops"
+   }
+  ]
+ },
+ {
+  "name": "Wix AI",
+  "url": "https://www.wix.com/",
+  "category": "website",
+  "sub": "build",
+  "catalogFree": true,
+  "attempts": [
+   {
+    "pricingUrl": "https://www.wix.com/pricing",
+    "httpStatus": 200,
+    "finalUrl": "https://www.wix.com/pricing",
+    "bodyBytes": 6492,
+    "signalLines": [
+     "Wix Pricing Information | Upgrade to a Premium Plan | Wix.com"
+    ],
+    "textSample": "Wix Pricing Information | Upgrade to a Premium Plan | Wix.com"
+   }
+  ]
+ }
+]
