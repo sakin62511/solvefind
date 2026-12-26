@@ -3,7 +3,7 @@
 // S01-S12 / BN01-BN10 are the QA probe queries (S06/S07/S12 were the
 // fabricated Verified-5 cases). Niche problems = the 20 problems on the
 // site (4 sub-intents x 5 categories) — each must return exactly 5.
-const { search } = require('./search.js');
+const { search, isGenuine, tokenize, detectCategory, detectSub } = require('./search.js');
 const { answerLink } = require('./search.js');
 
 let pass = 0, fail = 0;
@@ -487,6 +487,102 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
   // Empty results carry no flag-bearing rows.
   checkData('P16e', search('asdfghjkl').results.length === 0,
     `empty query: no results, no flags`);
+}
+
+// --- P1-7 "Show all verified matches": the allGenuine array ---
+// The expansion is a view over the same ranking: the top 5 and their
+// order must be byte-identical to the pre-change run (SA4 baseline in
+// beat-taaft/p1-7-sa4-before.txt, embedded below as EXPECTED_TOP5).
+function trueGenuineCount(query) {
+  const tokens = tokenize(query);
+  const cat = detectCategory(tokens);
+  const sub = detectSub(cat, tokens, query.toLowerCase());
+  const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
+  const seen = new Set();
+  let n = 0;
+  for (const t of TOOLS) {
+    if (t.verified === false || !isGenuine(t, tokens, cat, sub)) continue;
+    const h = hostOf(t.url);
+    if (seen.has(h)) continue;
+    seen.add(h);
+    n++;
+  }
+  return n;
+}
+{
+  // SA1 — Excel formula: allGenuine is the true deduped genuine list
+  // (24), its first 5 are the Verified-5 in order, results unchanged.
+  const r = search('Excel formula problem');
+  const expectedTop5 = ['GPTExcel', 'Formula Bot', 'ChatGPT', 'Claude', 'AI Excel Translator'];
+  const trueCount = trueGenuineCount('Excel formula problem');
+  checkData('SA1', Array.isArray(r.allGenuine) && r.allGenuine.length === trueCount && trueCount === 24 &&
+    r.allGenuine.slice(0, 5).map(x => x.name).join('|') === expectedTop5.join('|') &&
+    r.results.map(x => x.name).join('|') === expectedTop5.join('|') &&
+    r.count === 5 && r.genuineCount === 5 && r.filledCount === 0,
+    `'Excel formula problem': allGenuine=${r.allGenuine ? r.allGenuine.length : 'n/a'} (true=${trueCount}), first 5 = Verified-5 — ${r.allGenuine ? r.allGenuine.slice(0, 5).map(x => x.name).join(', ') : ''}`);
+  // SA2 — thin genuine pools have no button: allGenuine <= 5.
+  const rCanva = search('canva');
+  const rClean = search('Clean messy data');
+  checkData('SA2', rCanva.allGenuine.length === 1 && rClean.allGenuine.length === 3 &&
+    rCanva.allGenuine.length <= 5 && rClean.allGenuine.length <= 5,
+    `'canva': allGenuine=${rCanva.allGenuine.length}; 'Clean messy data': allGenuine=${rClean.allGenuine.length} — both <= 5, no button`);
+  // SA3 — every allGenuine entry is genuine + verified; no fill tool
+  // (and no unverified tool) appears in the expansion, on a query with
+  // fill ('Clean messy data': 3 exact + 2 related) and without.
+  function allGenuineClean(query) {
+    const rr = search(query);
+    const tokens = tokenize(query);
+    const cat = detectCategory(tokens);
+    const sub = detectSub(cat, tokens, query.toLowerCase());
+    const fillUrls = new Set(rr.results.filter(x => x.genuine === false).map(x => x.url));
+    const hosts = new Set();
+    let dupHost = false;
+    for (const x of rr.allGenuine) {
+      if (!isGenuine({ name: x.name, url: x.url, category: x.category, sub: x.sub, desc: x.desc, best: '' }, tokens, cat, sub)) return { ok: false, why: x.name + ' fails isGenuine' };
+      if (x.verified === false) return { ok: false, why: x.name + ' unverified' };
+      if (x.genuine !== true) return { ok: false, why: x.name + ' genuine flag not true' };
+      if (fillUrls.has(x.url)) return { ok: false, why: x.name + ' is a fill tool' };
+      let h; try { h = new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { h = x.url; }
+      if (hosts.has(h)) dupHost = true;
+      hosts.add(h);
+    }
+    return { ok: !dupHost, why: dupHost ? 'duplicate host in allGenuine' : '' };
+  }
+  const sa3a = allGenuineClean('Excel formula problem');
+  const sa3b = allGenuineClean('Clean messy data');
+  checkData('SA3', sa3a.ok && sa3b.ok,
+    `allGenuine genuine+verified, no fill, one host one slot — Excel: ${sa3a.ok ? 'ok' : sa3a.why}; Clean: ${sa3b.ok ? 'ok' : sa3b.why}`);
+  // SA4 — top-5 regression: all 20 niche problems identical to the
+  // pre-change run (captured 26 Dec 2026 in p1-7-sa4-before.txt).
+  const EXPECTED_TOP5 = {
+    'N-excel-formula': 'GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator',
+    'N-excel-clean': 'SheetAI ; Arcwise AI ; AskCSV ; AI Excel Translator ; Excel Master',
+    'N-excel-dashboard': 'Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI',
+    'N-excel-automate': 'Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel',
+    'N-website-build': 'Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI',
+    'N-website-fix': 'Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine',
+    'N-website-seo': 'CrakSEO Search Console MCP ; PageGenie ; LogNorm ; MyClever AI Website Builder ; Vercel v0',
+    'N-website-design': 'Uizard ; Landing AI ; BiglyPage ; Wib AI ; Landing Genie',
+    'N-video-edit': 'CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside',
+    'N-video-captions': 'Captions ; Submagic ; Veed.io ; I Love Captions ; EazyCaptions',
+    'N-video-generate': 'Runway ; InVideo ; Luma Dream Machine ; HeyGen ; Synthesia',
+    'N-video-repurpose': 'Munch ; OpusClip ; Vizard ; BityClips ; AiClips.co',
+    'N-design-logo': 'LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker',
+    'N-design-image': 'Stockimg AI ; Midjourney ; Leonardo AI ; Ideogram ; Adobe Firefly',
+    'N-design-social': 'Microsoft Designer ; Canva ; Kittl ; VistaCreate ; Placeit',
+    'N-design-photo': 'Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI',
+    'N-research-papers': 'Connected Papers ; Research Rabbit ; Elicit ; Consensus ; Semantic Scholar',
+    'N-research-summarize': 'ChatPDF ; AskYourPDF ; Humata ; Explainpaper ; Scholarcy',
+    'N-research-search': 'Perplexity ; You.com ; Arc Search ; Arcmira: YouTube Transcript Search ; Brave Search',
+    'N-research-notes': 'NotebookLM ; LibreAI ; Genei ; Perplexity ; Elicit',
+  };
+  const bad = [];
+  for (const [id, q, cat, sub] of NICHE) {
+    const got = search(q).results.map(x => x.name).join(' ; ');
+    if (got !== EXPECTED_TOP5[id]) bad.push(id + ': got ' + got);
+  }
+  checkData('SA4', bad.length === 0,
+    `top-5 regression across all 20 niche problems: ${bad.length === 0 ? 'identical to pre-change run' : bad.join(' | ')}`);
 }
 
 console.log(`\n${pass} passed, ${fail} failed`);

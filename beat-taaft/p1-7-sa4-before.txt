@@ -1,0 +1,20 @@
+N-excel-formula | GPTExcel ; Formula Bot ; ChatGPT ; Claude ; AI Excel Translator
+N-excel-clean | SheetAI ; Arcwise AI ; AskCSV ; AI Excel Translator ; Excel Master
+N-excel-dashboard | Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI
+N-excel-automate | Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel
+N-website-build | Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI
+N-website-fix | Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine
+N-website-seo | CrakSEO Search Console MCP ; PageGenie ; LogNorm ; MyClever AI Website Builder ; Vercel v0
+N-website-design | Uizard ; Landing AI ; BiglyPage ; Wib AI ; Landing Genie
+N-video-edit | CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside
+N-video-captions | Captions ; Submagic ; Veed.io ; I Love Captions ; EazyCaptions
+N-video-generate | Runway ; InVideo ; Luma Dream Machine ; HeyGen ; Synthesia
+N-video-repurpose | Munch ; OpusClip ; Vizard ; BityClips ; AiClips.co
+N-design-logo | LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker
+N-design-image | Stockimg AI ; Midjourney ; Leonardo AI ; Ideogram ; Adobe Firefly
+N-design-social | Microsoft Designer ; Canva ; Kittl ; VistaCreate ; Placeit
+N-design-photo | Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI
+N-research-papers | Connected Papers ; Research Rabbit ; Elicit ; Consensus ; Semantic Scholar
+N-research-summarize | ChatPDF ; AskYourPDF ; Humata ; Explainpaper ; Scholarcy
+N-research-search | Perplexity ; You.com ; Arc Search ; Arcmira: YouTube Transcript Search ; Brave Search
+N-research-notes | NotebookLM ; LibreAI ; Genei ; Perplexity ; Elicit

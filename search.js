@@ -73,6 +73,11 @@ const GENERAL_TAGS = { // extra searchable tags per flagship name (lowercase)
 // list used to be rebuilt inside nameTagHelpers/isTopical on every call.
 const TLD_WORDS = new Set(['com', 'org', 'net', 'io', 'ai', 'co', 'me', 'tv', 'app', 'dev', 'xyz', 'online', 'site', 'info', 'blog', 'pro', 'web']);
 const GENERAL_TAG_VALUES = Object.values(GENERAL_TAGS).flat();
+// P1-7: the answer size is a parameter, default 5 — if the owner picks
+// 10, only this changes (the answer becomes the Verified-10, the
+// show-all button appears only when genuine > 10, the expansion still
+// renders up to 20). Used everywhere the answer size was a literal 5.
+const VERIFIED_COUNT = 5;
 const ROMAN_BANGLA_MAP = {
   // Romanised Bangla (SF-15): visitors type Bangla in Latin letters.
   // Applied as whole-word replacement before tokenizing. Words that carry
@@ -330,19 +335,19 @@ function search(query, opts = {}) {
   // than 5 genuine tools exist. Fill never runs without a detected
   // category, so nonsense / no-match queries stay honestly empty.
   const genuine = scored.filter(x => isGenuine(x.t, tokens, cat, sub));
-  let top = genuine.slice(0, 5);
+  let top = genuine.slice(0, VERIFIED_COUNT);
   let filled = [];
-  if (top.length < 5 && cat) {
+  if (top.length < VERIFIED_COUNT && cat) {
     const inTop = new Set(top.map(x => x.t.url));
-    filled = scored.filter(x => x.t.category === cat && !inTop.has(x.t.url)).slice(0, 5 - top.length);
+    filled = scored.filter(x => x.t.category === cat && !inTop.has(x.t.url)).slice(0, VERIFIED_COUNT - top.length);
     top = top.concat(filled);
   }
   // S-P4: no genuine tool at all means no answer — never present 5 fill
   // tools as a Verified-5 for a problem nothing genuinely solves
   // ('data' / 'data recovery' used to return 5 Excel fill tools).
   if (genuine.length === 0) {
-    return { query, tokens, category: cat, sub, ambiguous: false, count: 0, total: 5,
-             genuineCount: 0, filledCount: 0, results: [] };
+    return { query, tokens, category: cat, sub, ambiguous: false, count: 0, total: VERIFIED_COUNT,
+             genuineCount: 0, filledCount: 0, results: [], allGenuine: [] };
   }
   // S-P11: one Verified-5, one hostname — drop later duplicates of a host
   // already used (www. normalised), backfilling from the same category so
@@ -353,16 +358,28 @@ function search(query, opts = {}) {
     const seenHosts = new Set();
     const deduped = [];
     for (const x of top) { const h = hostOf(x.t.url); if (seenHosts.has(h)) continue; seenHosts.add(h); deduped.push(x); }
-    if (deduped.length < 5 && cat) {
+    if (deduped.length < VERIFIED_COUNT && cat) {
       const usedUrls = new Set(deduped.map(x => x.t.url));
       for (const x of scored) {
-        if (deduped.length >= 5) break;
+        if (deduped.length >= VERIFIED_COUNT) break;
         if (x.t.category !== cat || usedUrls.has(x.t.url) || seenHosts.has(hostOf(x.t.url))) continue;
         usedUrls.add(x.t.url); seenHosts.add(hostOf(x.t.url)); deduped.push(x);
       }
     }
     top = deduped;
   }
+  // P1-7: the full deduped genuine list in rank order — the "Show all
+  // verified matches" expansion. Same host rule as S-P11, WITHOUT fill
+  // backfill and WITHOUT the S-P11 backfill tools (those are fill, not
+  // genuine). `top` above is untouched, so the Verified-5 and its order
+  // are byte-identical to before. allGenuine is never re-sorted by votes.
+  const genuineDeduped = [];
+  {
+    const hostOf = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } };
+    const seenHosts = new Set();
+    for (const x of genuine) { const h = hostOf(x.t.url); if (seenHosts.has(h)) continue; seenHosts.add(h); genuineDeduped.push(x); }
+  }
+  const allGenuine = genuineDeduped.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: true }));
   const genuineCount = top.filter(x => genuineUrls.has(x.t.url)).length;
   // P1-6: per-result genuine flag so the comparison view can mark filled
   // ("related") slots without guessing from position — under Most-voted
@@ -392,9 +409,9 @@ function search(query, opts = {}) {
         .map(x => x.r);
     }
   }
-  return { query, tokens, category: cat, sub, ambiguous: false, count: results.length, total: 5,
+  return { query, tokens, category: cat, sub, ambiguous: false, count: results.length, total: VERIFIED_COUNT,
            genuineCount, filledCount: top.length - genuineCount,
-           results };
+           results, allGenuine };
 }
 if (require.main === module) {
   const q = process.argv.slice(2).join(' ') || 'Excel formula problem';
