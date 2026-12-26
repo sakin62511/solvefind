@@ -42,7 +42,8 @@ button{font-family:inherit;cursor:pointer}
 .topbar nav{margin-left:auto;display:flex;align-items:center;gap:8px}
 .topbar nav a,.topbar nav button{background:transparent;border:1px solid rgba(245,241,232,.28);color:#F5F1E8;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;text-decoration:none;min-height:36px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .topbar nav a:hover,.topbar nav button:hover{border-color:#F5F1E8}
-@media(max-width:560px){ .topbar .tag{display:none} .topbar nav a.lbl span{display:none} }
+.topbar nav a.lbl .verify-short{display:none}
+@media(max-width:560px){ .topbar .tag{display:none} .topbar nav a.lbl .verify-full{display:none} .topbar nav a.lbl .verify-short{display:inline} }
 
 /* ---------- hero: ink-black band ---------- */
 .hero{background:var(--dark);color:#F5F1E8;padding:64px 0 0;position:relative}
@@ -277,7 +278,7 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <span class="tag">Verified-5 · No paid placements — ever</span>
     <nav>
       <button type="button" id="savedBtn" aria-pressed="false">★ Saved <span id="savedCount">(0)</span></button>
-      <a class="lbl" href="#methodology"><span>How we verify</span><span aria-hidden="true"> ↗</span></a>
+      <a class="lbl" href="#methodology" aria-label="How we verify"><span class="verify-full">How we verify</span><span class="verify-short" aria-hidden="true">Verify</span><span aria-hidden="true"> ↗</span></a>
     </nav>
   </div>
 </header>
@@ -430,7 +431,7 @@ function answerLink(query,base){const b=String(base==null?location.href:base).re
 /* ---------- votes (port of votes.js) ---------- */
 const STORAGE_KEY='solvefind-votes-v1';
 function baseFromVotesJson(tools,votesJson){const base={};const arr=(votesJson&&votesJson.tools)||[];arr.forEach((n,i)=>{if(tools[i]&&n)base[tools[i].url]=n;});return base;}
-function defaultStorage(){if(typeof localStorage!=='undefined'){return{get(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');}catch(e){return[];}},set(urls){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(urls));}catch(e){}};}let mem=[];return{get:()=>mem.slice(),set:urls=>{mem=urls.slice();}};}
+function defaultStorage(){if(typeof localStorage!=='undefined'){return{get(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');}catch(e){return[];}},set(urls){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(urls));}catch(e){}}};}let mem=[];return{get:()=>mem.slice(),set:urls=>{mem=urls.slice();}};}
 function createVoteStore(baseByUrl,storage){const base=baseByUrl||{};const store=storage||defaultStorage();let voted=new Set(store.get().filter(u=>typeof u==='string'));function save(){store.set([...voted]);}return{count(url){return(base[url]||0)+(voted.has(url)?1:0);},hasVoted(url){return voted.has(url);},toggle(url){if(voted.has(url))voted.delete(url);else voted.add(url);save();return this.count(url);},votedUrls(){return[...voted];},totalVotes(){return Object.values(base).reduce((a,b)=>a+b,0)+voted.size;}};}
 function communityPick(results,voteStore){let pick=null,best=0;for(const r of results){const v=voteStore.count(r.url);if(v>best){best=v;pick=r;}}return pick;}
 function sortMostVoted(results,voteStore){return results.map((r,i)=>({r,i})).sort((a,b)=>voteStore.count(b.r.url)-voteStore.count(a.r.url)||a.i-b.i).map(x=>x.r);}
