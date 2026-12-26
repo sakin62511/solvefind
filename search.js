@@ -369,17 +369,22 @@ function search(query, opts = {}) {
   // change WHICH 5 tools are shown — 'most-voted' only re-ranks the same 5,
   // and the Community pick badge goes to the top-voted result when any
   // votes exist (ties keep Best-match order).
+  // P0-4: ranking is by the Wilson lower bound (voteStore.wilson), not the
+  // raw count — one vote can never crown a tool. Display stays raw.
   const voteStore = opts.voteStore || null;
   if (voteStore) {
+    const wilsonOf = voteStore.wilson
+      ? (u => voteStore.wilson(u))
+      : (u => voteStore.count(u));
     results.forEach(r => { r.votes = voteStore.count(r.url); });
     const voted = results.filter(r => r.votes > 0);
     if (voted.length) {
-      const pick = voted.reduce((a, b) => (b.votes > a.votes ? b : a), voted[0]);
+      const pick = voted.reduce((a, b) => (wilsonOf(b.url) > wilsonOf(a.url) ? b : a), voted[0]);
       pick.communityPick = true;
     }
     if (opts.sort === 'most-voted') {
       results = results.map((r, i) => ({ r, i }))
-        .sort((a, b) => b.r.votes - a.r.votes || a.i - b.i)
+        .sort((a, b) => wilsonOf(b.r.url) - wilsonOf(a.r.url) || a.i - b.i)
         .map(x => x.r);
     }
   }

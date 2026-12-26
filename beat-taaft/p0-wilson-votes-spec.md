@@ -301,3 +301,80 @@ everything.
    — both are new scope, not part of this spec.
 4. **Top-100 gate** — `totalVotes ≥ 50` across ≥ 10 tools is the spec's
    number; the parent may raise/lower it. It gates P1-8 only, not this spec.
+
+### Findings — P0-4 website build, 26 Dec 2026 ~23:50 Dhaka (builder report)
+
+1. **App origin: STILL UNKNOWN — searched and not found.** No public URL
+   for `solvefind-app` exists in the repo, in `spaces.spaces` /
+   `spaces.shares` (no share row at all for either slug), in
+   `space.json`, in the deploy manifests, or in the probe-ui sessions.
+   A prior search (memory, 26 Dec) already recorded the same result.
+   The live-mode fetch test in Q2 could therefore NOT be run from a
+   browser — there is no origin to POST to. The website patch ships
+   with `APP_ORIGIN = null` (live mode dormant, fallback (B) active,
+   honestly labelled); setting the constant engages live mode with no
+   other change. **Parent must supply the origin.**
+2. **CORS: FAIL by worker source (stronger than a live test).** The
+   deployed app worker (`.space-build-cloudflare/worker.js`, built
+   26 Dec 17:25 UTC) contains zero occurrences of `Access-Control-*`
+   and no `OPTIONS` handling — it never sends
+   `Access-Control-Allow-Origin`. The app's own client POSTs to
+   `./actions` same-origin, so it never needed CORS. A cross-origin
+   `fetch` with `Content-Type: application/json` from the website
+   origin will fail the preflight. Per Q2, **fallback (B) is the
+   standing design and (A) is closed until the platform allows the
+   website's origin** — do not hack around it.
+3. **signalCounts HAS landed in the app source** (`server/src/actions.ts`,
+   public no-auth, returns `{counts: [{url, slug, votes, saves}],
+   totalVotes, totalSaves, generatedAt}`) — but the deployed build
+   (17:25 UTC) predates the source edit (17:49 UTC), so it is NOT
+   confirmed live yet. The website's `fetchServerVotes` is written
+   against this exact shape.
+4. **Two spec corrections from the real app code** (the website patch
+   already uses the real shapes):
+   - The vote action is named **`toggleVote`**, not `vote`
+     (args `{toolId, browserToken}`, response `{toolId, voted,
+     vote_count}`).
+   - `signalCounts` entries carry **no tool id** — only `{url, slug,
+     votes, saves}`. The website cannot POST a vote by URL alone, so
+     live mode engages only when entries carry `id`. **App builder:
+     add `id` to each signalCounts entry (one line); until then the
+     website stays read-live / write-local even with an origin.**
+5. **Website patch status:** the live artifact could NOT be edited in
+   this session — the subagent's artifact toolset exposed only
+   `artifact.restore` (no edit/status/get). The complete, verified
+   patch is ready at `beat-taaft/p0-wilson-votes-live.patch`
+   (applier: `beat-taaft/p0-wilson-votes-live-patch.py`, all 12 anchors
+   match the live file exactly once) and must be applied through the
+   artifact tools by the parent. Repo mirrors (`votes.js`,
+   `search.js`) are updated and tested; `votes.json` is rewritten in
+   the new URL-keyed format (empty votes/saves, generated 2026-12-26).
+   Verification: 23 repo tests + 15 patched-copy tests + 7 fallback
+   end-to-end tests + 3 live-mode simulation tests, all passing
+   (see `beat-taaft/p0-wilson-votes-test.js`,
+   `p0-wilson-votes-patched-test.js`,
+   `p0-wilson-votes-fallback-test.js`,
+   `p0-wilson-votes-live-sim-test.js`).
+
+### P0-4 record — app builder, 26 Dec 2026 (app side done in source, live publish pending)
+
+- **App public origin URL: NONE — the app is unpublished.** A repo-wide
+  search (26 Dec 2026) found no public origin for `solvefind-app`
+  anywhere; `qa-report-2026-12-26.md` already recorded "No public URL
+  exists for either Space (unpublished; publishing needs the owner's
+  Share-link tap)". Do NOT invent an origin. The website builder therefore
+  **cannot** call `<app-origin>/actions` yet, and the CORS test in §3
+  cannot be run until the app is published. Until then mode (A) is
+  unwireable and fallback (B) is the standing design: a scheduled job
+  calls the new public `signalCounts` action (below) server-side and
+  regenerates `votes.json` in the URL-map format. The app-side P0-4 work
+  is complete in source (`~/workspace/ts-spaces/solvefind-app/`):
+  `signalCounts` action added to `server/src/actions.ts`, `wilsonLower`
+  in `client/src/search.ts`, Wilson sort/pick/leaderboard + honest copy
+  in `client/src/App.tsx`; typecheck passes; Wilson regression table
+  asserted (0→0.095, 1→0.208, 5→0.487, 10→0.646, 95→0.944); Excel
+  Verified-5 unchanged. Live publish needs `artifact.edit` on slug
+  `solvefind-app` from a session that has the artifact tools (subagents
+  only have `artifact.restore`) — the exact dispatch is in the P0-4
+  builder's report to the parent. After publish, re-run the §3 CORS
+  one-line fetch test and record the origin here.
