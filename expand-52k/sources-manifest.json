@@ -1,0 +1,551 @@
+{
+ "build_script": "expand-52k/phase2_build.py",
+ "cc_by_attribution": [
+  {
+   "license": "CC-BY-SA-4.0",
+   "name": "aitoolbuzz/ai-tools-database-25k-aitoolbuzz",
+   "note": "Fresh descriptions written from Task facts only; verbatim descriptions never copied.",
+   "url": "https://huggingface.co/datasets/aitoolbuzz/ai-tools-database-25k-aitoolbuzz"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "everyinfra/global-16k-ai-tools-directory-dataset",
+   "url": "https://huggingface.co/datasets/everyinfra/global-16k-ai-tools-directory-dataset"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "ToolDirectory/ai-tools-and-ai-graveyard",
+   "url": "https://huggingface.co/datasets/ToolDirectory/ai-tools-and-ai-graveyard"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "sultan57/ai-tools-and-agents",
+   "url": "https://huggingface.co/datasets/sultan57/ai-tools-and-agents"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "agipicks/ai-tools",
+   "url": "https://huggingface.co/datasets/agipicks/ai-tools"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "jqzdev/meetnewai-ai-tools-catalog",
+   "url": "https://huggingface.co/datasets/jqzdev/meetnewai-ai-tools-catalog"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "aiusecases-dev/ai-tools-ranked",
+   "url": "https://huggingface.co/datasets/aiusecases-dev/ai-tools-ranked"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "safelegalaidata/legal-ai-tools",
+   "url": "https://huggingface.co/datasets/safelegalaidata/legal-ai-tools"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "ComparEdge/ai-tools-pricing-2026",
+   "url": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "i4ubusiness/ai-tools-germany",
+   "url": "https://huggingface.co/datasets/i4ubusiness/ai-tools-germany"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "vincentcouey/ai-gtm-tools-2026",
+   "url": "https://huggingface.co/datasets/vincentcouey/ai-gtm-tools-2026"
+  },
+  {
+   "license": "CC-BY-4.0",
+   "name": "ikaijua/Awesome-AITools",
+   "url": "https://github.com/ikaijua/Awesome-AITools"
+  }
+ ],
+ "dedupe_keys": {
+  "blocked_hosts": "merge.py BLOCKED_HOSTS (31 hosts, incl. aimochi1.com, makelanding.ai, softr.io, picassopix.com, tablesmith.io, codewp.ai); also rejected: directory/listing hosts (aitoolbuzz.com, tooldirectory.ai, intelloro.com, agipicks.com, meetnewai.com, zerocostai.pro, safelegalai.com, i4u.business, qngsvipai.com)",
+  "canonical_url": "https scheme; host lowercased, www. stripped, trailing dot stripped; path lowercased with trailing slash stripped; query string and fragment dropped; Wayback (web.archive.org) snapshot URLs unwrapped to the live URL they point at; URLs whose path ends in a file extension (.pdf/.jpg/.zip/.csv/.json/.mp4/...) rejected",
+  "categories": "curate.py CATS scoring (phrase +3, word +1, cat_boost +1; score >= 2) else source-category keyword map else 'research'; sub via merge.py SUB_KW scoring; desc via make_desc (<=14 words) else generic 'AI tool for <sublabel>.'; best/limits/steps via merge.py generators; free=None, verified=false, checked=null for every new tool",
+  "dedupe_scope": "global: canonical URL + lowercase name across ALL sources listed here + the 692 verified tools (tools.json) + the Phase 1 base set (base-new-tools.json); first source in the order below wins",
+  "name_key": "lowercase display name, whitespace-collapsed, underscores converted to spaces, surrounding quotes stripped",
+  "negative_list": "ToolDirectory ai-graveyard.csv: 467 dead-tool names + 8 dead domains; any candidate matching either is dropped"
+ },
+ "excluded_kaggle": {
+  "how_to_merge_later": "For the two small sets below only: download the CSV once signed in to Kaggle, then run the same pipeline (canonicalise URLs, dedupe canonical URL + TLD-normalised lowercase name against tools-extended.json, respect BLOCKED_HOSTS + the graveyard negative list, CATS categories else keyword map else 'research', tag source 'kaggle', verified=false, checked=null). Next migration number after 0011.",
+  "reason": "Downloading the 19k set needed a free Kaggle account sign-in, which this build does not have. No Kaggle account was created or signed into. UPDATE 26 Dec 2026 ~20:20: the 19k set was in fact downloadable WITHOUT sign-in via the public API endpoint and has now been merged — 0 new tools (see kaggle_merge). The two small sets below remain unmerged (Kaggle sign-in still required for them; each is <1,100 rows).",
+  "sets": [
+   {
+    "estimate_new": "400-600",
+    "license": "CC-BY-4.0",
+    "name": "airightfit/ai-tools-pricing-dataset-1001-tools",
+    "rows": 1001
+   },
+   {
+    "estimate_new": "small",
+    "license": "CC-BY-4.0",
+    "name": "writetested/writetested-ai-tools-benchmark-2026",
+    "rows": 124
+   }
+  ]
+ },
+ "generated": "2026-12-26",
+ "outputs": {
+  "migration-0007.sql": {
+   "inserts": 26,
+   "tools": 13000
+  },
+  "migration-0008.sql": {
+   "inserts": 26,
+   "tools": 13000
+  },
+  "migration-0009.sql": {
+   "inserts": 18,
+   "tools": 8582
+  },
+  "phase2-new-tools.json": {
+   "note": "full 12-field Phase 2 records (audit artifact)",
+   "records": 18566
+  },
+  "tools-extended.json": {
+   "fields": [
+    "name",
+    "url",
+    "category",
+    "sub",
+    "free",
+    "desc",
+    "source",
+    "verified",
+    "checked"
+   ],
+   "records": 35274
+  },
+  "tools.json": {
+   "note": "byte-identical to ~/workspace/solvefind/tools.json",
+   "records": 692,
+   "sha256": "93a4b17aa0f6044ef3c116a706928109559ab416680c2fd7bbff61bea05bf785"
+  },
+  "migration-0011.sql": {
+   "inserts": 0,
+   "note": "comment-only no-op stub (0 new tools)",
+   "tools": 0
+  },
+  "kaggle-new-tools.json": {
+   "note": "empty list — 0 Kaggle tools were new (audit artifact)",
+   "records": 0
+  },
+  "kaggle-diag.json": {
+   "note": "drop counts and totals for the Kaggle merge"
+  }
+ },
+ "phase1": {
+  "file": "expand-52k/base-new-tools.json",
+  "in_final_outputs": 16016,
+  "kept": 16017,
+  "license": "CC-BY-4.0",
+  "name": "everyinfra/global-16k-ai-tools-directory-dataset (HF base)",
+  "note": "One record ('AI Mochi 1', https://aimochi1.com) excluded from final outputs: host is in BLOCKED_HOSTS. base-new-tools.json itself left untouched.",
+  "per_category": {
+   "design": 3671,
+   "excel": 1915,
+   "research": 4160,
+   "video": 1373,
+   "website": 4898
+  },
+  "raw_records": 16762,
+  "url": "https://huggingface.co/datasets/everyinfra/global-16k-ai-tools-directory-dataset"
+ },
+ "phase2_sources_in_merge_order": [
+  {
+   "dropped": {
+    "bad_name": 30,
+    "dup_name": 787,
+    "dup_url": 6969,
+    "graveyard": 100,
+    "no_url": 15
+   },
+   "format": "JSON array; fields handle/website/description; no category",
+   "kept": 11565,
+   "license": "MIT",
+   "name": "lakey009/AI-Tools-List",
+   "notes": "Display name derived from handle slug (domain suffix stripped). No liveness field.",
+   "raw": 19466,
+   "tag": "lakey009",
+   "url": "https://raw.githubusercontent.com/lakey009/AI-Tools-List/main/AIToolsList.json"
+  },
+  {
+   "dropped": {
+    "bad_name": 20,
+    "dup_name": 1104,
+    "dup_url": 20085,
+    "graveyard": 175,
+    "no_url": 25
+   },
+   "format": "CSV; fields No./Name/Link/Logo/Website/Status/Task/Short Description",
+   "kept": 3595,
+   "license": "CC-BY-SA-4.0",
+   "name": "aitoolbuzz/ai-tools-database-25k-aitoolbuzz",
+   "notes": "Website used as canonical URL, NOT Link. Fresh descriptions written from Task only; Short Description never copied (share-alike). ~2,558 rows already dead at capture (Jan 2026).",
+   "raw": 25004,
+   "tag": "aitoolbuzz",
+   "url": "https://huggingface.co/datasets/aitoolbuzz/ai-tools-database-25k-aitoolbuzz/resolve/main/ai_tools_database_25k_aitoolbuzz.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 250,
+    "dup_url": 1067,
+    "graveyard": 169,
+    "no_url": 6
+   },
+   "format": "CSV; fields name/url/visitURL/description/pricingModel/categories",
+   "kept": 1091,
+   "license": "CC-BY-4.0",
+   "name": "ToolDirectory/ai-tools-and-ai-graveyard",
+   "notes": "visitURL used as canonical URL. Sibling ai-graveyard.csv (467 rows) used as NEGATIVE list only, never added.",
+   "raw": 2583,
+   "tag": "tooldirectory",
+   "url": "https://huggingface.co/datasets/ToolDirectory/ai-tools-and-ai-graveyard/resolve/main/data/ai-tools.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 127,
+    "dup_url": 542,
+    "graveyard": 34,
+    "no_url": 1
+   },
+   "format": "JSONL; fields slug/name/url/website_url/tagline/category_id/taskCategories/pricing_type",
+   "kept": 617,
+   "license": "CC-BY-4.0",
+   "name": "sultan57/ai-tools-and-agents (Intelloro data)",
+   "notes": "website_url used as canonical URL.",
+   "raw": 1321,
+   "tag": "intelloro",
+   "url": "https://huggingface.co/datasets/sultan57/ai-tools-and-agents/resolve/main/intelloro-data.jsonl"
+  },
+  {
+   "dropped": {
+    "dup_name": 107,
+    "dup_url": 483,
+    "graveyard": 38
+   },
+   "format": "JSONL; fields slug/name/url/website/category/categories/pricingModel",
+   "kept": 407,
+   "license": "CC-BY-4.0",
+   "name": "agipicks/ai-tools",
+   "notes": "No description field; desc built from category words.",
+   "raw": 1035,
+   "tag": "agipicks",
+   "url": "https://huggingface.co/datasets/agipicks/ai-tools/resolve/main/tools.jsonl"
+  },
+  {
+   "dropped": {
+    "dup_name": 245,
+    "dup_url": 338,
+    "graveyard": 17,
+    "no_url": 70
+   },
+   "format": "CSV; fields id/name/slug/category/description/pricing_tier/verified_no_card/official_url",
+   "kept": 319,
+   "license": "MIT",
+   "name": "zerocostaipro/free-ai-tools-2026",
+   "notes": "description is review-site boilerplate ('pricing breakdown, free tier limits...'); those rows got generic category descriptions instead.",
+   "raw": 989,
+   "tag": "zerocost",
+   "url": "https://huggingface.co/datasets/zerocostaipro/free-ai-tools-2026/resolve/main/tools.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 76,
+    "dup_url": 246,
+    "graveyard": 27
+   },
+   "format": "JSONL; fields slug/name/kind/category/categoryName/url/pricing/tags",
+   "kept": 258,
+   "license": "CC-BY-4.0",
+   "name": "jqzdev/meetnewai-ai-tools-catalog",
+   "raw": 607,
+   "tag": "meetnewai",
+   "url": "https://huggingface.co/datasets/jqzdev/meetnewai-ai-tools-catalog/resolve/main/listings.jsonl"
+  },
+  {
+   "dropped": {
+    "dup_name": 86,
+    "dup_url": 226,
+    "graveyard": 19,
+    "no_url": 1
+   },
+   "format": "JSONL; fields id/name/description (Chinese)/url/categories/tags",
+   "kept": 237,
+   "license": "MIT",
+   "name": "Scq598588/ai-tools-china",
+   "notes": "Chinese descriptions NEVER shipped. Fresh English one-liners from name + categories. 169 rows have Chinese-only names: the source's English id slug was used as the display name (Tongyi, Doubao, Kling, CapCut...); 142 survived dedupe. 0 CJK text in outputs.",
+   "raw": 569,
+   "tag": "ai-china",
+   "url": "https://huggingface.co/datasets/Scq598588/ai-tools-china/resolve/main/data.jsonl"
+  },
+  {
+   "dropped": {
+    "dup_name": 46,
+    "dup_url": 170,
+    "graveyard": 24
+   },
+   "format": "JSON {use_cases, tools, rank, at}; per tool slug/name/tagline/use_cases/pricing/url",
+   "kept": 17,
+   "license": "CC-BY-4.0",
+   "name": "aiusecases-dev/ai-tools-ranked",
+   "raw": 257,
+   "tag": "ai-ranked",
+   "url": "https://huggingface.co/datasets/aiusecases-dev/ai-tools-ranked/resolve/main/data.json"
+  },
+  {
+   "dropped": {
+    "dup_name": 3,
+    "dup_url": 38,
+    "graveyard": 2
+   },
+   "format": "CSV; fields id/url/name/vendor/website/category/subcategories/description/status",
+   "kept": 88,
+   "license": "CC-BY-4.0",
+   "name": "safelegalaidata/legal-ai-tools",
+   "notes": "website used as canonical URL. One Wayback snapshot URL unwrapped to the live URL.",
+   "raw": 131,
+   "tag": "legal-ai",
+   "url": "https://huggingface.co/datasets/safelegalaidata/legal-ai-tools/resolve/main/csv/tools.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 28,
+    "dup_url": 41,
+    "graveyard": 11,
+    "no_url": 1
+   },
+   "format": "CSV; fields Category/Name/URL/Description",
+   "kept": 85,
+   "license": "MIT",
+   "name": "joylarkin/AI-Coding-Tools",
+   "notes": "URLs carry utm_source params; stripped by canonicalisation.",
+   "raw": 166,
+   "tag": "ai-coding",
+   "url": "https://huggingface.co/datasets/joylarkin/AI-Coding-Tools/resolve/main/aicodingtools.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 149,
+    "dup_url": 72,
+    "graveyard": 12,
+    "no_url": 1
+   },
+   "format": "per-tool JSON; AW_MAP category mapping + merge.py filters",
+   "kept": 1,
+   "license": "MIT",
+   "name": "mahseema/awesome-ai-tools (already on disk)",
+   "notes": "Only 235 of 512 files map to a SolveFind category (AW_MAP covers 9 of 19 categories). Of those, all but 1 were already claimed by earlier Phase 2 sources — net contribution 1, not 224 as the research estimate suggested.",
+   "raw": 235,
+   "tag": "awesome",
+   "url": "~/workspace/solvefind/awesome-full/ (512 per-tool JSON files)"
+  },
+  {
+   "dropped": {
+    "dup_name": 34,
+    "dup_url": 136,
+    "graveyard": 6,
+    "no_url": 7
+   },
+   "format": "README markdown links",
+   "kept": 137,
+   "license": "CC0-1.0",
+   "name": "filipecalegario/awesome-generative-ai",
+   "notes": "Filtered to actual tools: article/model/paper/directory/course headings skipped; labels with '?' or ' | ' or 7+ words skipped; non-tool hosts (github/huggingface/arxiv/wikipedia/youtube/medium/twitter/...) skipped.",
+   "raw": 320,
+   "tag": "awesome",
+   "url": "https://raw.githubusercontent.com/filipecalegario/awesome-generative-ai/main/README.md"
+  },
+  {
+   "dropped": {
+    "dup_name": 174,
+    "dup_url": 49,
+    "graveyard": 2
+   },
+   "format": "README markdown table links",
+   "kept": 51,
+   "license": "CC-BY-4.0",
+   "name": "ikaijua/Awesome-AITools",
+   "notes": "Same README filters as filipecalegario.",
+   "raw": 276,
+   "tag": "awesome",
+   "url": "https://raw.githubusercontent.com/ikaijua/Awesome-AITools/main/README.md"
+  },
+  {
+   "dropped": {
+    "bad_name": 1,
+    "dup_name": 15,
+    "dup_url": 78,
+    "graveyard": 8
+   },
+   "format": "README markdown links",
+   "kept": 84,
+   "license": "CC0-1.0",
+   "name": "jamesmurdza/awesome-ai-devtools",
+   "notes": "Same README filters as filipecalegario.",
+   "raw": 186,
+   "tag": "awesome",
+   "url": "https://raw.githubusercontent.com/jamesmurdza/awesome-ai-devtools/main/README.md"
+  },
+  {
+   "dropped": {
+    "dup_name": 21,
+    "dup_url": 70,
+    "graveyard": 9
+   },
+   "format": "CSV; fields name/category/description/free_plan/website",
+   "kept": 4,
+   "license": "CC-BY-4.0",
+   "name": "ComparEdge/ai-tools-pricing-2026",
+   "raw": 104,
+   "tag": "comparedge",
+   "url": "https://huggingface.co/datasets/ComparEdge/ai-tools-pricing-2026/resolve/main/ai-tools-2026.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 12,
+    "dup_url": 34,
+    "graveyard": 3
+   },
+   "format": "JSON array; fields id/name/slug/description/website/category/pricing",
+   "kept": 1,
+   "license": "MIT",
+   "name": "haseeb788/ai-tools-dataset",
+   "raw": 50,
+   "tag": "haseeb",
+   "url": "https://huggingface.co/datasets/haseeb788/ai-tools-dataset/resolve/main/tools.json"
+  },
+  {
+   "dropped": {
+    "dup_name": 9,
+    "dup_url": 28,
+    "graveyard": 2
+   },
+   "format": "CSV; fields slug/name/category/category_label/purpose/vendor_url/source_url/offer_url",
+   "kept": 9,
+   "license": "CC-BY-4.0",
+   "name": "i4ubusiness/ai-tools-germany",
+   "notes": "vendor_url used as canonical URL (offer_url is an affiliate redirect).",
+   "raw": 48,
+   "tag": "ai-germany",
+   "url": "https://huggingface.co/datasets/i4ubusiness/ai-tools-germany/resolve/main/data/tools/en.csv"
+  },
+  {
+   "dropped": {
+    "dup_name": 2,
+    "dup_url": 25,
+    "graveyard": 3
+   },
+   "format": "JSON {tools:[{name, vertical, job, entryUsdMonthly, priceModel, pricingUrl, note}]}",
+   "kept": 0,
+   "license": "CC-BY-4.0",
+   "name": "vincentcouey/ai-gtm-tools-2026",
+   "notes": "No homepage URL in the file; homepage derived from pricingUrl host root. All 30 already in the catalog — 0 new.",
+   "raw": 30,
+   "tag": "ai-gtm",
+   "url": "https://huggingface.co/datasets/vincentcouey/ai-gtm-tools-2026/resolve/main/data.json"
+  }
+ ],
+ "report": "expand-52k/BUILD-REPORT.md",
+ "totals": {
+  "all_new_in_outputs": 34582,
+  "grand_total": 35274,
+  "phase1_base_new": 16017,
+  "phase1_excluded_blocked": 1,
+  "phase2_new": 18566,
+  "shortfall_vs_target": 16726,
+  "target": 52000,
+  "verified_692": 692,
+  "kaggle_19k_new": 0,
+  "note": "Kaggle 19k merge (26 Dec 2026) added 0 tools: all 19,329 rows dedupe against the existing catalog. Grand total and shortfall unchanged from Phase 1+2."
+ },
+ "verification_plan": {
+  "checks_per_daily_run": 2500,
+  "days_first_pass": 14,
+  "order": "Phase 1 first (~2,650 non-Active rows most likely dead), then lakey009 (no liveness field), then aitoolbuzz (~2,558 dead at capture), then the rest",
+  "pending_unverified": 34582
+ },
+ "kaggle_merge": {
+  "build_script": "expand-52k/kaggle_build.py",
+  "date": "2026-12-26",
+  "download": {
+   "method": "Public Kaggle API endpoint, NO sign-in (the research note said sign-in was required — it was not: the unauthenticated download endpoint returned HTTP 200)",
+   "url": "https://www.kaggle.com/api/v1/datasets/download/harshlakhani2005/ai-tool-directory-2026-10000-real-world-tools",
+   "bytes": 1558961,
+   "zip_contents": [
+    "AI_Landscape_10k_Tools_2026.csv (10,000 rows)",
+    "AI_Landscape_19k_Tools_2026.csv (19,329 rows; the 10k file is a subset)"
+   ],
+   "file_used": "AI_Landscape_19k_Tools_2026.csv (19,329 rows)",
+   "raw_files": [
+    "expand-52k/src/kaggle-19k.csv",
+    "expand-52k/src/kaggle-10k.csv"
+   ]
+  },
+  "source": {
+   "name": "harshlakhani2005/ai-tool-directory-2026-10000-real-world-tools",
+   "title": "AI Tool Directory 2026: 19,000+ Real-World Tools",
+   "license": "CC0: Public Domain",
+   "url": "https://www.kaggle.com/datasets/harshlakhani2005/ai-tool-directory-2026-10000-real-world-tools",
+   "fields": [
+    "AI_Name",
+    "Developer",
+    "Release_Year",
+    "Intelligence_Type",
+    "Primary_Domain",
+    "Key_Functionality",
+    "Pricing_Model",
+    "API_Availability",
+    "Context_Window",
+    "Accessibility",
+    "Popularity_Votes",
+    "Website_URL"
+   ]
+  },
+  "result": "0 new tools",
+  "raw_rows": 19329,
+  "kept": 0,
+  "dropped": {
+   "dup_url": 18461,
+   "dup_name": 724,
+   "bad_name": 30,
+   "graveyard": 100,
+   "no_url": 14
+  },
+  "tld_stripped": 997,
+  "why_zero": [
+   "The Kaggle 19k set is the same collection as the lakey009 / aitoolbuzz sources already merged: 18,461 of 19,329 rows dedupe by canonical URL alone (95.5%).",
+   "Kaggle AI_Name values are domain-derived handles ('Mappedin Com', 'Vidyard Com', 'Soulgen Net' — 4,910 of 19,329 end in a bare-TLD word). Names were normalised BEFORE dedupe (trailing bare-TLD word stripped, as Phase 2's handle_to_name did for lakey009 handles); the remaining 724 rows then dedupe by normalised name — every one is the same tool already in the catalog under a homepage vs subpage URL, an alternate TLD, or an affiliate/referral URL (e.g. 'Mappedin Com' -> mappedin.com vs existing 'Mappedin' -> mappedin.com/maker; 'Soulgen Net' -> soulgen.net vs verified 'SoulGen' -> soulgen.ai; 'Deepai Org' -> deepai.org vs verified 'DeepAI').",
+   "Keeping the suffixed names would have added 52 near-duplicate rows ('Mappedin' + 'Mappedin Com') for the same tool — rejected per the one-row-per-tool rule; the dupe-cleanup sibling would have had to remove them.",
+   "3 further rows stripped to graveyard names and were dropped as dead tools."
+  ],
+  "implication": "The research estimate (+5,700-9,500) was wrong: the Kaggle 19k overlap was unmeasurable without the download and turned out to be ~100%, not 50-70%. The 52,000 target stays 16,726 short; no other verified free 10k-scale source exists (see sources-52k-research-2026-12-26.md).",
+  "outputs": {
+   "tools-extended.json": {
+    "records": 35274,
+    "change": "none — 0 new tools, file unchanged in content"
+   },
+   "kaggle-new-tools.json": {
+    "records": 0,
+    "note": "empty list (audit artifact)"
+   },
+   "kaggle-diag.json": {
+    "note": "drop counts and totals for this merge"
+   },
+   "migration-0011.sql": {
+    "inserts": 0,
+    "note": "comment-only no-op stub: 0 new tools, no INSERTs, no catalog_version bump. Reserved number; nothing to apply."
+   }
+  },
+  "app_migration": {
+   "applied": false,
+   "reason": "0 new tools — nothing to apply.",
+   "dupe_cleanup_signal": "Sibling migration 0010 HAS landed (verified 26 Dec 2026 ~20:22 Dhaka: migration-0010.sql exists on disk, app DB total 35,273 -> 35,171, catalog_version 8 -> 9). The corrected landing signal (0010 file on disk AND DB total dropped) was used, NOT the version number alone."
+  }
+ }
+}

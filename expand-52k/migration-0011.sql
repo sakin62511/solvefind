@@ -1,0 +1,9 @@
+-- migration-0011: SolveFind Kaggle merge, 'AI Tool Directory 2026' (harshlakhani2005, CC0, 26 Dec 2026).
+-- RESULT: 0 new tools. All 19,329 rows dedupe against the existing
+-- catalog after TLD-suffix name normalisation (see kaggle-diag.json).
+-- NO-OP: no INSERTs, no catalog_version bump. Do not apply; there
+-- is nothing to apply. Number 0011 is reserved for this merge.
+-- NOTE (26 Dec 2026 ~20:22 Dhaka): sibling dupe-cleanup migration 0010 HAS
+-- since landed (migration-0010.sql on disk; app DB total 35,273 -> 35,171,
+-- catalog_version 8 -> 9). That changes nothing here: 0 new tools means
+-- there is still nothing to apply from this merge.

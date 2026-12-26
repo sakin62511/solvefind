@@ -1,0 +1,23 @@
+{
+ "kaggle_raw_rows_19k_file": 19329,
+ "kaggle_10k_file_rows": 10000,
+ "kaggle_kept_new": 0,
+ "dropped": {
+  "raw": 19329,
+  "dup_url": 18461,
+  "tld_stripped": 997,
+  "dup_name": 724,
+  "bad_name": 30,
+  "graveyard": 100,
+  "no_url": 14
+ },
+ "per_category_kaggle": {},
+ "extended_total": 35274,
+ "verified_692": 692,
+ "unverified": 34582,
+ "migration_file": "migration-0011.sql",
+ "migration_inserts": 0,
+ "migration_applied": false,
+ "migration_apply_note": "Nothing to apply from this merge — 0 new tools; migration-0011.sql is a no-op stub. Sibling migration 0010 HAS landed (verified 26 Dec 2026 ~20:22 Dhaka: migration-0010.sql exists on disk, app DB total 35,273 -> 35,171, catalog_version 8 -> 9). Landing signal used was the 0010 file on disk AND the DB total drop, NOT the version number alone (v8 came from an unrelated demotion).",
+ "shortfall_vs_target": 16726
+}
