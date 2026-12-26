@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolveFind — Type your problem. Get the 5 verified tools that solve it.</title>
-<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, design, research — and get the 5 verified AI tools that solve it. 692 tools checked, 688 verified alive, 26 Dec 2026. No paid placements, ever. Search in English or Bangla.">
+<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, design, research — and get the 5 verified AI tools that solve it. 35,111 tools listed, 688 verified alive, 34,423 not yet verified, 26 Dec 2026. No paid placements, ever. Search in English or Bangla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
@@ -88,7 +88,7 @@ button{font-family:inherit;cursor:pointer}
 .chips button:hover{border-color:#F5F1E8;background:rgba(245,241,232,.08)}
 
 /* trust strip — loud mono numbers */
-.trust{margin-top:16px;border-top:1px solid rgba(245,241,232,.16);padding:14px 0 16px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust{margin-top:16px;border-top:1px solid rgba(245,241,232,.16);padding:14px 0 16px;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
 .trust .stat b{display:block;font-family:var(--mono);font-weight:600;font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1;letter-spacing:-.02em;color:#F5F1E8}
 .trust .stat b .g{color:var(--green-bright)}
 .trust .stat b.small{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:0;white-space:nowrap}
@@ -97,15 +97,25 @@ button{font-family:inherit;cursor:pointer}
 @media(max-width:720px){ .trust{grid-template-columns:repeat(2,1fr)} }
 
 /* ---------- live demo / results ---------- */
-.demo{background:var(--paper);padding:8px 0 8px}
+.demo{background:var(--paper);padding:0 0 8px}
 .demo-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px}
-.demo-head h2{font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+.demo-head h2{font-size:clamp(1.6rem,3vw,1.75rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
 .demo-head h2 .q{font-weight:800}
 .demo-head h2 .g{color:var(--green)}
 .demo-head .live{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green-deep);border:1px solid var(--green-deep);border-radius:999px;padding:5px 10px;display:inline-flex;align-items:center;gap:6px}
 .demo-head .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green-deep)}
-.crumb{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:6px}
-.crumb b{color:var(--ink)}
+/* demo toolbar: count + sort + copy + price chips + honesty + intent, one wrapping row */
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:6px}
+.toolbar .count{font-size:14px;color:var(--ink-soft)}
+.toolbar .count b{font-weight:700}
+.toolbar .sortseg button{padding:7px 11px;min-height:32px}
+.toolbar .copybtn{margin-left:0;padding:7px 12px;min-height:32px}
+.toolbar .pricechip{border:1px solid var(--hair-strong);background:#fff;border-radius:999px;padding:6px 11px;font-size:13px;font-weight:600;min-height:32px}
+.toolbar .pricechip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.toolbar .honesty{font-size:14px;color:var(--ink-soft)}
+.toolbar .honesty b{font-weight:700}
+.crumb-inline{font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.crumb-inline b{color:var(--ink)}
 .results-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
 .results-bar .count{font-size:14px;color:var(--ink-soft)}
 .results-bar .count b{font-weight:700}
@@ -120,7 +130,7 @@ button{font-family:inherit;cursor:pointer}
 .pricechips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
 
 /* Verified-5 rows */
-.rows{list-style:none;margin-top:16px;border-top:1px solid var(--ink)}
+.rows{list-style:none;margin-top:4px;border-top:1px solid var(--ink)}
 .row{display:grid;grid-template-columns:64px 1fr auto;gap:18px;padding:22px 4px;border-bottom:1px solid var(--hair);background:transparent;align-items:start}
 .row .rank{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--muted);padding-top:4px}
 .row .rank b{display:block;font-size:30px;line-height:1;color:var(--ink);letter-spacing:-.02em}
@@ -184,6 +194,14 @@ button{font-family:inherit;cursor:pointer}
 .whybox p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;max-width:70ch}
 .whybox .nopay{margin-top:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
 .whybox .nopay b{color:var(--green-deep)}
+
+/* more tools (not yet verified) — name + link + desc only, clearly badged */
+.more-tools{margin-top:28px;border-top:2px solid var(--ink);padding-top:16px}
+.more-tools h2{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.more-tools>p{font-size:14.5px;color:var(--ink-soft);margin-top:6px;max-width:70ch}
+.more-tools .rows{border-top:0}
+.more-tools h3 a{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+.more-tools h3 a:hover{text-decoration-color:var(--ink)}
 
 /* empty state */
 .empty{border:1px dashed var(--hair-strong);border-radius:4px;padding:34px 24px;text-align:center;margin-top:16px;background:#fff}
@@ -311,9 +329,10 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
 
     <!-- trust strip: oversized mono numbers, each labelled with its source -->
     <div class="trust" id="trustStrip" aria-label="Verification numbers">
+      <div class="stat"><b><span class="count" data-count="35111">0</span></b><span>Tools listed</span><span class="src">Source: catalog, 26 Dec 2026</span></div>
       <div class="stat"><b><span class="count" data-count="688">0</span></b><span>Verified alive</span><span class="src">Source: curl check, 26 Dec 2026</span></div>
-      <div class="stat"><b><span class="count" data-count="78">0</span></b><span>Actually free</span><span class="src">Source: hand-checked, no card</span></div>
-      <div class="stat"><b class="small">26 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 692 tools</span></div>
+      <div class="stat"><b><span class="count" data-count="79">0</span></b><span>Actually free</span><span class="src">Source: hand-checked, no card</span></div>
+      <div class="stat"><b class="small">26 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 692 tools checked</span></div>
       <div class="stat"><b><span class="count" data-count="0">0</span></b><span>Paid placements</span><span class="src">Source: SolveFind policy — ever</span></div>
     </div>
   </div>
@@ -326,7 +345,6 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <span class="live" id="demoBadge">Live demo</span>
     <h2 id="demoTitle"><span class="q">&ldquo;Excel formula problem?&rdquo;</span> <span class="g">→ 5 verified answers.</span></h2>
   </div>
-  <p class="crumb" id="crumb"></p>
   <div id="resultsArea"><p class="loading">LOADING VERIFIED CATALOG…</p></div>
 </section>
 
@@ -350,11 +368,11 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
 <section class="block" id="methodology">
   <div class="sec-head"><span class="num">03</span><h2>How we verify. In the open.</h2><p>The method is the product. Here it is, all of it.</p></div>
   <div class="method">
-    <article><h3>1 · Alive, by a real check</h3><p>Every catalog link is curled with browser-grade headers and followed to its final URL. A 200 at a real destination is alive. A redirect to a parked, for-sale or unrelated page is not alive — those tools were removed, not listed.</p><span class="mono">METHOD: CURL + BROWSER FETCH · 26 DEC 2026</span></article>
+    <article><h3>1 · Alive, by a real check</h3><p>Every Verified-5 link is curled with browser-grade headers and followed to its final URL. A 200 at a real destination is alive. A redirect to a parked, for-sale or unrelated page is not alive — those tools never enter a Verified-5. The wider catalog (35,111 tools) is being checked in daily batches; tools not yet checked are labelled &ldquo;Not yet verified&rdquo; and never appear above.</p><span class="mono">METHOD: CURL + BROWSER FETCH · 26 DEC 2026</span></article>
     <article><h3>2 · Qualified, not keyword-matched</h3><p>A tool only appears if it genuinely matches: its category and job match your problem, or its name matches. A word in a description alone never qualifies a tool — that is how other lists fabricate answers.</p><span class="mono">RULE: CATEGORY / NAME / TAG ONLY</span></article>
     <article><h3>3 · Pricing, stated honestly</h3><p>&ldquo;Actually free&rdquo; means a free tier with no card, checked by hand. Anything else is labelled Paid, or &ldquo;Pricing not verified&rdquo; — never dressed up as a free trial.</p><span class="mono">FREE = TRUE IN THE DATA, OR IT ISN&rsquo;T FREE</span></article>
   </div>
-  <p class="logline" id="verifyLog">Verification log — last run 26 Dec 2026 · 692 tools checked · 688 verified alive · 4 kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · 78 actually free · 4 paid-only · 606 pricing not verified · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
+  <p class="logline" id="verifyLog">Verification log — last run 26 Dec 2026 · 35,111 tools listed · 688 verified alive · 34,423 not yet verified, being checked in daily batches · 79 actually free · 5 paid-only · 608 pricing not verified · 4 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
 </section>
 
 <!-- ============ 04 · MOST VOTED (quiet — only when votes exist) ============ -->
@@ -369,7 +387,7 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <div>
       <span class="mono">SOLVEFIND</span>
       <p><b>Type your problem. Get the 5 verified tools that solve it.</b> Listings show name + public link only. No logos, no copied descriptions — every description is an original one-liner written for SolveFind.</p>
-      <p>Data: open AI-tools datasets (Hugging Face everyinfra/global-16k-ai-tools-directory-dataset, awesome-ai-tools CC0) + hand-verified flagship tools. solvefind.ai is our future home — the site currently runs on free hosting.</p>
+      <p>Data: open AI-tools datasets (Hugging Face everyinfra/global-16k-ai-tools-directory-dataset, awesome-ai-tools CC0) + hand-verified flagship tools. Catalog sources, CC-BY-4.0 unless noted: aitoolbuzz/ai-tools-database-25k-aitoolbuzz (CC-BY-SA-4.0), ToolDirectory/ai-tools-and-ai-graveyard, sultan57/ai-tools-and-agents, agipicks/ai-tools, jqzdev/meetnewai-ai-tools-catalog, aiusecases-dev/ai-tools-ranked, safelegalaidata/legal-ai-tools, ComparEdge/ai-tools-pricing-2026, i4ubusiness/ai-tools-germany, vincentcouey/ai-gtm-tools-2026, ikaijua/Awesome-AITools; MIT: lakey009/AI-Tools-List, zerocostaipro/free-ai-tools-2026, Scq598588/ai-tools-china, joylarkin/AI-Coding-Tools, mahseema/awesome-ai-tools, haseeb788/ai-tools-dataset; CC0: filipecalegario/awesome-generative-ai, jamesmurdza/awesome-ai-devtools. solvefind.ai is our future home — the site currently runs on free hosting.</p>
     </div>
     <div>
       <span class="mono">HONESTY</span>
@@ -412,6 +430,9 @@ const STOPWORDS = new Set(['problem','problems','issue','issues','ai','tool','to
 const CAT_KW = {excel:['excel','spreadsheet','sheets','formula','csv','workbook','pivot','messy','chart','dashboard'],website:['website','web','webpage','wordpress','webflow','html','landing','site','seo'],video:['video','reels','shorts','captions','subtitle','clip','youtube','tiktok','speech','transcribe','transcript'],design:['design','logo','image','photo','graphic','brand','illustration','poster','thumbnail','background','presentation','slides','deck'],research:['research','paper','academic','citation','scholar','survey','literature','study','pdf','note','summar','search']};
 const SUB_KW = {'excel|formula':['formula','vlookup','sumif'],'excel|clean':['clean','csv','duplicat','messy','organise','organize'],'excel|dashboard':['dashboard','chart','visualization','report','forecast'],'excel|automate':['automat','workflow','repetitiv','sync'],'website|build':['build','builder','create','launch','no-code','no code'],'website|fix':['fix','debug','error','bug','broken','troubleshoot'],'website|seo':['seo','rank','keyword'],'website|design':['design','redesign','mockup','ui','ux'],'video|edit':['edit','cut','trim'],'video|captions':['caption','subtitle','transcript','transcribe','speech','audio'],'video|generate':['generat','text to video','avatar'],'video|repurpose':['repurpose','clip','viral','podcast'],'design|logo':['logo','brand'],'design|image':['image','illustration','art','generat'],'design|social':['social','instagram','post','thumbnail','poster','presentation','slides','deck','slide'],'design|photo':['photo','background','enhanc','upscale'],'research|papers':['paper','literature','citation','academic','scholar'],'research|summarize':['summar','explain','pdf','document'],'research|search':['search','answer','question','evidence'],'research|notes':['note','organis','organize','knowledge']};
 const GENERAL_TAGS = {'chatgpt':['prompt','chatbot','writing','code','chat','assistant','general'],'claude':['prompt','chatbot','writing','code','chat','assistant','general'],'gemini':['prompt','chatbot','writing','code','chat','assistant','general'],'perplexity':['prompt','search','answer','chat','general'],'you.com':['prompt','search','answer','chat','general'],'copilot':['prompt','code'],'notebooklm':['prompt','notes','pdf'],'canva':['presentation','slides','deck','slide']};
+/* Own-property tag lookup: a tool literally named "Constructor" must not
+   inherit Object.prototype.constructor as its tag list (tags.some crashed). */
+function tagsFor(name){const k=String(name||'').toLowerCase();return Object.prototype.hasOwnProperty.call(GENERAL_TAGS,k)?GENERAL_TAGS[k]:[];}
 const TLD_WORDS=new Set(['com','org','net','io','ai','co','me','tv','app','dev','xyz','online','site','info','blog','pro','web']);
 const GENERAL_TAG_VALUES=Object.values(GENERAL_TAGS).flat();
 const ROMAN_BANGLA_MAP = {'somossha':'problem','somossa':'problem','sommosha':'problem','amar':'my','amake':'me','amader':'our','tomar':'your','kaj':'work','korche':'','korchena':'','korte':'do','korbo':'do','chai':'want','chaai':'want','hobe':'','hocche':'','hoche':'','parchi':'can','parchina':'cannot','parina':'cannot','ekta':'a','kivabe':'how','kothay':'where','kobe':'when','banate':'build','banano':'build','banabo':'build','dite':'give','thik':'fix','shikhte':'learn','likhte':'write','jonno':'for','theke':'from','ache':'','somadhan':'solution','dorkar':'need','bhalo':'good','kharap':'bad','notun':'new','purono':'old'};
@@ -422,12 +443,12 @@ function detectCategory(tokens){let best=null,bestScore=0;for(const [cat,kws] of
 function detectSub(cat,tokens,raw){if(!cat)return null;const CAT_NAME_WORDS={excel:['excel'],website:['website','web','site'],video:['video'],design:['design'],research:['research']};const nameWords=new Set(CAT_NAME_WORDS[cat]||[]);const subTokens=tokens.filter(t=>!nameWords.has(t));let best=null,bestScore=0,bestKwLen=0;for(const [key,kws] of Object.entries(SUB_KW)){const [c,sub]=key.split('|');if(c!==cat)continue;if(key==='video|captions'&&tokens.some(t=>t.includes('noise')))continue;let s=0,maxLen=0;for(const tok of subTokens){for(const k of kws){if(k.includes(' '))continue;if(tok===k){s+=2;if(k.length>maxLen)maxLen=k.length;}else if(matchToken(tok,k)){s+=1;if(k.length>maxLen)maxLen=k.length;}}}for(const k of kws)if(k.includes(' ')&&raw.includes(k)){s+=2;if(k.length>maxLen)maxLen=k.length;}if(s>bestScore||(s===bestScore&&s>0&&maxLen>bestKwLen)){bestScore=s;best=sub;bestKwLen=maxLen;}}return bestScore>0?best:null;}
 const SINGLE_KW=[...Object.values(CAT_KW).flat(),...Object.values(SUB_KW).flat()].filter(k=>!k.includes(' '));
 function isTopical(tok){return SINGLE_KW.some(k=>matchToken(tok,k))||GENERAL_TAG_VALUES.some(g=>g===tok);}
-function nameTagHelpers(t){const tags=GENERAL_TAGS[t.name.toLowerCase()]||[];const nameWords=t.name.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w&&!TLD_WORDS.has(w));const nameHas=tok=>nameWords.some(w=>w===tok||(w.length>=4&&tok.length>=4&&tok.startsWith(w)));const tagHas=tok=>tags.some(g=>g===tok);return{nameHas,tagHas};}
+function nameTagHelpers(t){const tags=tagsFor(t.name);const nameWords=t.name.toLowerCase().split(/[^a-z0-9]+/).filter(w=>w&&!TLD_WORDS.has(w));const nameHas=tok=>nameWords.some(w=>w===tok||(w.length>=4&&tok.length>=4&&tok.startsWith(w)));const tagHas=tok=>tags.some(g=>g===tok);return{nameHas,tagHas};}
 function isGenuine(t,tokens,cat,sub){if(tokens.some(tok=>tok.includes('noise'))&&!(((t.desc||'')+' '+(t.best||'')).toLowerCase().includes('noise')))return false;if(cat&&!sub&&t.category===cat)return true;if(cat&&sub&&t.category===cat&&t.sub===sub)return true;const{nameHas,tagHas}=nameTagHelpers(t);if(tokens.some(tagHas))return true;if(tokens.some(nameHas)){const topical=tokens.filter(isTopical);if(topical.length===0)return true;if(topical.some(tok=>nameHas(tok)||tagHas(tok)))return true;}return false;}
 const PROBLEM_WORDS=['problem','problems','issue','issues','broken','error','errors','fix','fixing','crash','slow','not working','wrong','help'];
 const DEFAULT_SUB_ON_PROBLEM={website:'fix',excel:'formula',video:'edit',design:'photo',research:'search'};
 const SUB_CHOICES={excel:[{sub:'formula',label:'Write a formula',example:'Excel formula problem'},{sub:'clean',label:'Clean messy data',example:'Clean messy data'},{sub:'dashboard',label:'Charts & dashboards',example:'Excel dashboard chart'},{sub:'automate',label:'Automate repetitive work',example:'automate repetitive Excel work'}],website:[{sub:'build',label:'Build a website',example:'build a website'},{sub:'fix',label:'Fix my website',example:'fix my broken website'},{sub:'seo',label:'SEO & ranking',example:'website SEO ranking'},{sub:'design',label:'Design / redesign',example:'redesign my website'}],video:[{sub:'edit',label:'Edit a video',example:'edit a video'},{sub:'captions',label:'Captions & subtitles',example:'add captions to video'},{sub:'generate',label:'Generate a video',example:'generate video from text'},{sub:'repurpose',label:'Repurpose into clips',example:'repurpose video into clips'}],design:[{sub:'logo',label:'Make a logo',example:'make a logo'},{sub:'image',label:'Generate an image',example:'generate an image'},{sub:'social',label:'Social media design',example:'design social media post'},{sub:'photo',label:'Edit a photo',example:'remove background from photo'}],research:[{sub:'papers',label:'Find research papers',example:'find research papers'},{sub:'summarize',label:'Summarise a document',example:'summarise a pdf'},{sub:'search',label:'Search with sources',example:'search for answers'},{sub:'notes',label:'Organise my notes',example:'organise my notes'}]};
-function search(query,opts){opts=opts||{};const tokens=tokenize(query);const freeOnly=!!opts.freeOnly;const cat=detectCategory(tokens);let sub=detectSub(cat,tokens,query.toLowerCase());if(cat&&!sub){const raw=translateBangla(query.toLowerCase());if(PROBLEM_WORDS.some(w=>raw.includes(w)))sub=DEFAULT_SUB_ON_PROBLEM[cat]||null;}const wantsFree=query.toLowerCase().includes('free');const pool=TOOLS.filter(t=>t.verified!==false&&(!freeOnly||t.free===true));const scored=pool.map((t,idx)=>{let s=0;if(cat&&t.category===cat)s+=10;if(sub&&t.sub===sub)s+=8;const hay=(t.desc+' '+t.best).toLowerCase();const tags=GENERAL_TAGS[t.name.toLowerCase()]||[];for(const tok of tokens){if(t.name.toLowerCase().includes(tok))s+=2;if(hay.includes(tok))s+=1;if(tags.some(g=>g===tok||g.includes(tok)||tok.includes(g)))s+=2;}const base=s;if(base>0&&t.source==='flagship')s+=5;if(wantsFree&&t.free===true)s+=1;return{t,s,idx};});scored.sort((a,b)=>b.s-a.s||((b.t.source==='flagship')-(a.t.source==='flagship'))||(a.idx-b.idx));const genuine=scored.filter(x=>isGenuine(x.t,tokens,cat,sub));let top=genuine.slice(0,5);let filled=[];if(top.length<5&&cat){const inTop=new Set(top.map(x=>x.t.url));filled=scored.filter(x=>x.t.category===cat&&!inTop.has(x.t.url)).slice(0,5-top.length);top=top.concat(filled);}if(genuine.length===0){return{query,tokens,category:cat,sub,ambiguous:false,count:0,total:5,genuineCount:0,filledCount:0,results:[]};}const genuineUrls=new Set(genuine.map(x=>x.t.url));{const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return u;}};const seenHosts=new Set();const deduped=[];for(const x of top){const h=hostOf(x.t.url);if(seenHosts.has(h))continue;seenHosts.add(h);deduped.push(x);}if(deduped.length<5&&cat){const usedUrls=new Set(deduped.map(x=>x.t.url));for(const x of scored){if(deduped.length>=5)break;if(x.t.category!==cat||usedUrls.has(x.t.url)||seenHosts.has(hostOf(x.t.url)))continue;usedUrls.add(x.t.url);seenHosts.add(hostOf(x.t.url));deduped.push(x);}}top=deduped;}const genuineCount=top.filter(x=>genuineUrls.has(x.t.url)).length;let results=top.map(x=>({name:x.t.name,url:x.t.url,category:x.t.category,sub:x.t.sub,free:x.t.free,score:x.s,desc:x.t.desc,best:x.t.best,limits:x.t.limits,steps:x.t.steps||[],checked:x.t.checked,http:x.t.http,verified:x.t.verified!==false}));const voteStore=opts.voteStore||null;if(voteStore){results.forEach(r=>{r.votes=voteStore.count(r.url);});const voted=results.filter(r=>r.votes>0);if(voted.length){const pick=voted.reduce((a,b)=>(b.votes>a.votes?b:a),voted[0]);pick.communityPick=true;}if(opts.sort==='most-voted'){results=results.map((r,i)=>({r,i})).sort((a,b)=>b.r.votes-a.r.votes||a.i-b.i).map(x=>x.r);}}return{query,tokens,category:cat,sub,ambiguous:false,count:results.length,total:5,genuineCount,filledCount:top.length-genuineCount,results};}
+function search(query,opts){opts=opts||{};const tokens=tokenize(query);const freeOnly=!!opts.freeOnly;const cat=detectCategory(tokens);let sub=detectSub(cat,tokens,query.toLowerCase());if(cat&&!sub){const raw=translateBangla(query.toLowerCase());if(PROBLEM_WORDS.some(w=>raw.includes(w)))sub=DEFAULT_SUB_ON_PROBLEM[cat]||null;}const wantsFree=query.toLowerCase().includes('free');const pool=TOOLS.filter(t=>t.verified!==false&&(!freeOnly||t.free===true));const scored=pool.map((t,idx)=>{let s=0;if(cat&&t.category===cat)s+=10;if(sub&&t.sub===sub)s+=8;const hay=(t.desc+' '+t.best).toLowerCase();const tags=tagsFor(t.name);for(const tok of tokens){if(t.name.toLowerCase().includes(tok))s+=2;if(hay.includes(tok))s+=1;if(tags.some(g=>g===tok||g.includes(tok)||tok.includes(g)))s+=2;}const base=s;if(base>0&&t.source==='flagship')s+=5;if(wantsFree&&t.free===true)s+=1;return{t,s,idx};});scored.sort((a,b)=>b.s-a.s||((b.t.source==='flagship')-(a.t.source==='flagship'))||(a.idx-b.idx));const genuine=scored.filter(x=>isGenuine(x.t,tokens,cat,sub));let top=genuine.slice(0,5);let filled=[];if(top.length<5&&cat){const inTop=new Set(top.map(x=>x.t.url));filled=scored.filter(x=>x.t.category===cat&&!inTop.has(x.t.url)).slice(0,5-top.length);top=top.concat(filled);}if(genuine.length===0){return{query,tokens,category:cat,sub,ambiguous:false,count:0,total:5,genuineCount:0,filledCount:0,results:[]};}const genuineUrls=new Set(genuine.map(x=>x.t.url));{const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'');}catch(e){return u;}};const seenHosts=new Set();const deduped=[];for(const x of top){const h=hostOf(x.t.url);if(seenHosts.has(h))continue;seenHosts.add(h);deduped.push(x);}if(deduped.length<5&&cat){const usedUrls=new Set(deduped.map(x=>x.t.url));for(const x of scored){if(deduped.length>=5)break;if(x.t.category!==cat||usedUrls.has(x.t.url)||seenHosts.has(hostOf(x.t.url)))continue;usedUrls.add(x.t.url);seenHosts.add(hostOf(x.t.url));deduped.push(x);}}top=deduped;}const genuineCount=top.filter(x=>genuineUrls.has(x.t.url)).length;let results=top.map(x=>({name:x.t.name,url:x.t.url,category:x.t.category,sub:x.t.sub,free:x.t.free,score:x.s,desc:x.t.desc,best:x.t.best,limits:x.t.limits,steps:x.t.steps||[],checked:x.t.checked,http:x.t.http,verified:x.t.verified!==false}));const voteStore=opts.voteStore||null;if(voteStore){results.forEach(r=>{r.votes=voteStore.count(r.url);});const voted=results.filter(r=>r.votes>0);if(voted.length){const pick=voted.reduce((a,b)=>(b.votes>a.votes?b:a),voted[0]);pick.communityPick=true;}if(opts.sort==='most-voted'){results=results.map((r,i)=>({r,i})).sort((a,b)=>b.r.votes-a.r.votes||a.i-b.i).map(x=>x.r);}}return{query,tokens,category:cat,sub,ambiguous:false,count:results.length,total:5,genuineCount,filledCount:top.length-genuineCount,results};}
 /* Shareable answer link: the answer IS the distributable asset. */
 function answerLink(query,base){const b=String(base==null?location.href:base).replace(/[?#].*$/,"");return (b.endsWith("/")?b:b+"/")+"?q="+encodeURIComponent(query);}
 
@@ -473,10 +494,35 @@ const NICHE_TILES=[
  {cat:'design',q:'generate an image',t:'Generate an image',d:'The picture in your head, made.'},
  {cat:'research',q:'search for answers',t:'Search with sources',d:'Answers you can check.'}
 ];
-const qInput=$('#q'),resultsArea=$('#resultsArea'),demoBadge=$('#demoBadge'),demoTitle=$('#demoTitle'),crumbEl=$('#crumb');
+const qInput=$('#q'),resultsArea=$('#resultsArea'),demoBadge=$('#demoBadge'),demoTitle=$('#demoTitle');
 
 /* ---------- data load ---------- */
 async function fetchJson(urls){for(const u of urls){try{const r=await fetch(u);if(r.ok)return await r.json();}catch(e){}}return null;}
+/* Canonical URL for dedupe: lowercase host+path, no www, no trailing slash, no query/fragment. */
+function canonicalUrl(u){
+  try{const p=new URL(u);return p.hostname.toLowerCase().replace(/^www\./,'')+p.pathname.toLowerCase().replace(/\/+$/,'');}
+  catch(e){return String(u||'').toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').replace(/[?#].*$/,'').replace(/\/+$/,'');}
+}
+/* Extended catalog (34,423 not-yet-verified tools after dedupe) loads in the background
+   and NEVER blocks first paint: the Verified-5 works from the inlined 692
+   immediately. Inlined records win on canonical-URL conflict — so the 4
+   checked-but-failed tools stay verified:false and never enter a Verified-5,
+   even though the extended file marks all 692 verified:true. */
+let extendedLoaded=false;
+async function loadExtended(){
+  if(extendedLoaded)return;
+  const ext=await fetchJson(['tools-extended.json',REPO_RAW+'tools-extended.json']);
+  if(!Array.isArray(ext)||!ext.length)return;
+  const seen=new Set(TOOLS.map(t=>canonicalUrl(t.url)));
+  for(const t of ext){const k=canonicalUrl(t.url);if(seen.has(k))continue;seen.add(k);TOOLS.push(t);}
+  extendedLoaded=true;
+  refreshTrustStats();
+  /* Trust numbers were already painted from the verified catalog; bring the
+     displayed values up to the merged totals (countUp reads data-count fresh
+     each frame, so this also wins if it is still animating). */
+  $$('#trustStrip .count').forEach(el=>{const target=parseInt(el.getAttribute('data-count'),10);if(!Number.isNaN(target))el.textContent=target.toLocaleString('en-US');});
+  renderBoard();
+}
 async function loadData(){
   if(window.SOLVEFIND_TOOLS&&Array.isArray(window.SOLVEFIND_TOOLS)){TOOLS=window.SOLVEFIND_TOOLS;}
   else{TOOLS=await fetchJson(['tools.json',REPO_RAW+'tools.json'])||[];}
@@ -485,6 +531,7 @@ async function loadData(){
   else votes=await fetchJson(['votes.json',REPO_RAW+'votes.json']);
   voteStore=createVoteStore(baseFromVotesJson(TOOLS,votes));
   if(!TOOLS.length){resultsArea.innerHTML='<div class="empty"><h3>Catalog could not load</h3><p>The verified tool list failed to load. Check your connection and reload — no results are shown rather than invented ones.</p><p style="margin-top:14px"><button type="button" class="copybtn" onclick="location.reload()">↻ Reload</button></p></div>';return false;}
+  loadExtended();
   return true;
 }
 
@@ -516,33 +563,94 @@ function rowHtml(t,i){
     +'</div></li>';
 }
 const PRICE_LABELS={free:'Actually free',paid:'Paid',unverified:'Pricing not verified'};
+function crumbHtml(r){
+  if(!r||!r.category)return '';
+  return '<span class="crumb-inline">Detected intent — <b>'+esc(r.category.toUpperCase())+'</b>'+(r.sub?' → <b>'+esc(r.sub.toUpperCase())+'</b>':'')+'</span>';
+}
 function honestyLine(r){
   if(r.count===0)return '';
   if(state.price!=='all'){
     const label=PRICE_LABELS[state.price];
-    return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.</p>';
+    return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — filtered to '+label+'.</span>';
   }
-  if(r.filledCount>0)return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</p>';
-  return '<p class="count" style="margin-top:6px;font-size:14px;color:var(--ink-soft)">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</p>';
+  if(r.filledCount>0)return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — '+r.genuineCount+' exact match'+(r.genuineCount===1?'':'es')+' + '+r.filledCount+' related '+(r.category?CATS[r.category].name:'')+' tool'+(r.filledCount===1?'':'s')+'.</span>';
+  return '<span class="honesty">Showing <b>'+r.count+' of 5</b> verified tools — '+r.count+' exact matches.</span>';
 }
 function renderResults(r,mode){
   const area=resultsArea;
   if(!r||r.count===0){
     const priceNote=state.price!=='all'?'<p>No '+PRICE_LABELS[state.price]+' tools matched this problem — try the All pricing filter.</p>':'';
-    area.innerHTML='<div class="empty"><h3>No verified match for that yet</h3><p>Nothing in the verified catalog genuinely solves that problem — so we show nothing rather than invent an answer. Try one of the five problem areas below.</p>'+priceNote+'</div>'
+    area.innerHTML=(r.category?'<div style="margin-top:2px">'+crumbHtml(r)+'</div>':'')
+      +'<div class="empty"><h3>No verified match for that yet</h3><p>Nothing in the verified catalog genuinely solves that problem — so we show nothing rather than invent an answer. Try one of the five problem areas below.</p>'+priceNote+'</div>'
       +'<div class="catgrid">'+Object.entries(CATS).map(([k,c])=>'<button type="button" class="catcard" data-cat="'+k+'"><b>'+esc(c.name)+'</b><span>'+esc(c.blurb)+'</span><span class="n">'+c.n+' TOOLS · VERIFIED</span></button>').join('')+'</div>';
     return;
   }
-  const chips=[['all','All'],['free','Actually free'],['paid','Paid'],['unverified','Pricing not verified']].map(([k,l])=>'<button type="button" data-price="'+k+'" aria-pressed="'+(state.price===k)+'">'+l+'</button>').join('');
-  area.innerHTML='<div class="results-bar"><span class="count"><b>'+r.count+' of 5</b> verified tools for &ldquo;'+esc(state.query)+'&rdquo;</span>'
+  const chips=[['all','All'],['free','Actually free'],['paid','Paid'],['unverified','Pricing not verified']].map(([k,l])=>'<button type="button" class="pricechip" data-price="'+k+'" aria-pressed="'+(state.price===k)+'">'+l+'</button>').join('');
+  area.innerHTML='<div class="toolbar"><span class="count"><b>'+r.count+' of 5</b> verified tools for &ldquo;'+esc(state.query)+'&rdquo;</span>'
     +'<span class="sortseg" role="group" aria-label="Sort results"><button type="button" data-sort="best" aria-pressed="'+(state.sort==='best')+'">Best match</button><button type="button" data-sort="most-voted" aria-pressed="'+(state.sort==='most-voted')+'">Most voted</button></span>'
-    +'<button type="button" class="copybtn" id="copyAnswer">⧉ Copy answer link</button></div>'
-    +'<div class="pricechips">'+chips+'</div>'
+    +'<button type="button" class="copybtn" id="copyAnswer">⧉ Copy answer link</button>'
+    +chips
     +honestyLine(r)
+    +crumbHtml(r)+'</div>'
     +'<ol class="rows demo-swap">'+r.results.map(rowHtml).join('')+'</ol>'
-    +'<div class="whybox"><h3>Why these 5?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match')+'. '+(r.filledCount>0?(r.filledCount+' slot'+(r.filledCount===1?' is':'s are')+' a related tool from the same category, marked above — the catalog has fewer than 5 exact matches for this problem.'):'All five are exact matches.')+' Every link was checked alive on 26 Dec 2026. No tool paid to be here — there is no paid slot to buy.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>';
+    +'<div class="whybox"><h3>Why these 5?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match')+'. '+(r.filledCount>0?(r.filledCount+' slot'+(r.filledCount===1?' is':'s are')+' a related tool from the same category, marked above — the catalog has fewer than 5 exact matches for this problem.'):'All five are exact matches.')+' Every link was checked alive on 26 Dec 2026. No tool paid to be here — there is no paid slot to buy.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>'
+    +moreToolsHtml(state.query);
   const cb=$('#copyAnswer');
   if(cb)cb.addEventListener('click',()=>copyAnswerLink(cb));
+}
+/* ---------- more tools: unverified matches, clearly badged ---------- */
+/* Same tokenize / category / sub-intent / genuine-match rules as search(),
+   run over the not-yet-verified pool only. Name + link + short desc only:
+   no steps, no "best for", no free claim, no verified checkmark. */
+let moreCache={q:'',html:''};
+function moreToolsHtml(query){
+  if(moreCache.q===query)return moreCache.html;
+  let html='';
+  try{
+    const tokens=tokenize(query);
+    const cat=detectCategory(tokens);
+    let sub=detectSub(cat,tokens,query.toLowerCase());
+    if(cat&&!sub){const raw=translateBangla(query.toLowerCase());if(PROBLEM_WORDS.some(w=>raw.includes(w)))sub=DEFAULT_SUB_ON_PROBLEM[cat]||null;}
+    const pool=TOOLS.filter(t=>t.verified===false);
+    const scored=pool.map((t,idx)=>{
+      let s=0;
+      if(cat&&t.category===cat)s+=10;
+      if(sub&&t.sub===sub)s+=8;
+      const hay=((t.desc||'')+' '+(t.best||'')).toLowerCase();
+      const tags=tagsFor(t.name);
+      for(const tok of tokens){
+        if(t.name.toLowerCase().includes(tok))s+=2;
+        if(hay.includes(tok))s+=1;
+        if(tags.some(g=>g===tok||g.includes(tok)||tok.includes(g)))s+=2;
+      }
+      const base=s;
+      if(base>0&&t.source==='flagship')s+=5;
+      return{t,s,idx};
+    });
+    scored.sort((a,b)=>b.s-a.s||((b.t.source==='flagship')-(a.t.source==='flagship'))||(a.idx-b.idx));
+    const genuine=scored.filter(x=>isGenuine(x.t,tokens,cat,sub));
+    const seenHosts=new Set();
+    const top=[];
+    for(const x of genuine){
+      if(top.length>=10)break;
+      let h;try{h=new URL(x.t.url).hostname.replace(/^www\./,'');}catch(e){h=x.t.url;}
+      if(seenHosts.has(h))continue;
+      seenHosts.add(h);top.push(x.t);
+    }
+    if(top.length){
+      html='<section class="more-tools" aria-label="More tools, not yet verified">'
+        +'<h2>More tools (not yet verified)</h2>'
+        +'<p>These matched your problem too, but they have <b>not been checked alive yet</b> — some links may be dead. We are checking the full catalog in daily batches; tools that pass move up into the Verified-5 above.</p>'
+        +'<ol class="rows">'+top.map(t=>'<li class="row">'
+        +'<div class="rank"><b>&mdash;</b></div>'
+        +'<div><h3><a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.name)+'</a></h3>'
+        +'<p class="why">'+esc(t.desc||'')+'</p>'
+        +'<div class="meta"><span class="badge unverified">Not yet verified</span><span class="mono" style="font-size:11.5px;color:var(--muted)">'+esc(t.category)+' &rarr; '+esc(t.sub)+'</span></div></div>'
+        +'<div class="actions"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">&nearr;</span></a></div></li>').join('')+'</ol></section>';
+    }
+  }catch(e){html='';}
+  moreCache={q:query,html};
+  return html;
 }
 let boardCache=null,boardCacheKey='';
 function renderBoard(){
@@ -579,7 +687,6 @@ function runSearch(query,opts){
   demoBadge.textContent=state.demo?'Live demo':'Your answer';
   const shownN=shown.count;
   demoTitle.innerHTML='<span class="q">&ldquo;'+esc(query)+'&rdquo;</span> <span class="g">→ '+(shownN===5&&state.price==='all'?'5 verified answers.':shownN+' verified answer'+(shownN===1?'':'s')+'.')+'</span>';
-  crumbEl.innerHTML=r.category?('DETECTED INTENT — <b>'+esc(r.category.toUpperCase())+'</b>'+(r.sub?' → <b>'+esc(r.sub.toUpperCase())+'</b>':'')):'';
   renderResults(shown,state.demo?'demo':'search');
   try{history.replaceState(null,'',answerLink(query,location.href));}catch(e){}
   renderBoard();
@@ -671,28 +778,40 @@ $('#chips').innerHTML=EXAMPLES.slice(0,5).map((x,i)=>'<button type="button"'+(i>
 $('#bento').innerHTML=NICHE_TILES.map(t=>'<button type="button" class="tile'+(t.wide?' wide':'')+'" data-niche="'+esc(t.q)+'"><span class="cat">'+esc(t.cat)+' · Verified-5</span><b>'+esc(t.t)+'</b><span>'+esc(t.d)+'</span></button>').join('');
 
 /* ---------- trust stats: computed from the catalog, never hardcoded ---------- */
+/* Total = every tool listed (verified 692 + extended catalog once it merges).
+   Verified alive = verified!==false (688 — the 4 checked-but-failed tools
+   stay excluded because the inlined records win the merge). The free /
+   paid / pricing split is counted across the 692 tools checked on
+   26 Dec 2026 (79 / 5 / 608); among the 688 verified-alive alone it is
+   78 / 4 / 606 — the difference is Freepik AI, free but bot-blocked and
+   never badged. Pending = verified===false (34,423 not yet verified). */
 function refreshTrustStats(){
+  const total=TOOLS.length;
   const alive=TOOLS.filter(t=>t.verified!==false);
-  const freeN=alive.filter(t=>t.free===true).length;
-  const paidN=alive.filter(t=>t.free===false).length;
-  const unverN=alive.filter(t=>t.free!==true&&t.free!==false).length;
+  const checked=TOOLS.filter(t=>t.checked==='2026-12-26');
+  const freeN=checked.filter(t=>t.free===true).length;
+  const paidN=checked.filter(t=>t.free===false).length;
+  const unverN=checked.filter(t=>t.free!==true&&t.free!==false).length;
+  const pending=TOOLS.filter(t=>t.verified===false).length;
   const counts=$$('#trustStrip .count');
-  if(counts[0])counts[0].setAttribute('data-count',String(alive.length));
-  if(counts[1])counts[1].setAttribute('data-count',String(freeN));
-  const src3=$$('#trustStrip .stat')[2];
-  if(src3){const el=src3.querySelector('.src');if(el)el.textContent='Source: verification run, '+TOOLS.length+' tools';}
+  if(counts[0])counts[0].setAttribute('data-count',String(total));
+  if(counts[1])counts[1].setAttribute('data-count',String(alive.length));
+  if(counts[2])counts[2].setAttribute('data-count',String(freeN));
   const log=$('#verifyLog');
-  if(log)log.textContent='Verification log — last run 26 Dec 2026 · '+TOOLS.length+' tools checked · '+alive.length+' verified alive · '+(TOOLS.length-alive.length)+' kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · '+freeN+' actually free · '+paidN+' paid-only · '+unverN+' pricing not verified · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
+  if(log)log.textContent='Verification log — last run 26 Dec 2026 · '+total.toLocaleString('en-US')+' tools listed · '+alive.length+' verified alive · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+freeN+' actually free · '+paidN+' paid-only · '+unverN+' pricing not verified · 4 of the 692 checked tools are kept in the catalog but never badged and never in a Verified-5 (bot-blocked / login-gated) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
 }
 
 /* ---------- count-up trust strip ---------- */
 function countUp(){
   $$('.count').forEach(el=>{
-    const target=parseInt(el.getAttribute('data-count'),10);
-    if(Number.isNaN(target))return;
-    if(reduceMotion){el.textContent=target;return;}
+    if(reduceMotion){const t=parseInt(el.getAttribute('data-count'),10);if(!Number.isNaN(t))el.textContent=t.toLocaleString('en-US');return;}
     const start=performance.now(),dur=900;
-    (function tick(now){const p=Math.min(1,(now-start)/dur);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick);})(start);
+    (function tick(now){
+      /* Read the target fresh each frame: the background extended-catalog
+         merge updates data-count while this may still be animating. */
+      const target=parseInt(el.getAttribute('data-count'),10);
+      if(Number.isNaN(target))return;
+      const p=Math.min(1,(now-start)/dur);el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(tick);})(start);
   });
 }
 
