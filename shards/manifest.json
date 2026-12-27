@@ -3,20 +3,20 @@
   "catalogVersion": 35107,
   "totals": {
     "total": 35107,
-    "alive": 733,
-    "pending": 34374,
-    "inlinedUnverified": 5,
-    "shardedUnverified": 34369,
-    "freeN": 86,
-    "paidN": 21,
-    "unverN": 625,
-    "checkedTotal": 738,
+    "alive": 750,
+    "pending": 34357,
+    "inlinedUnverified": 8,
+    "shardedUnverified": 34349,
+    "freeN": 101,
+    "paidN": 23,
+    "unverN": 628,
+    "checkedTotal": 758,
     "overdue": {
       "count": 6,
       "oldestDated": null,
       "undated": 6
     },
-    "asOf": "2026-12-26"
+    "asOf": "2026-12-27"
   },
   "minisearch": {
     "version": "7.3.0",

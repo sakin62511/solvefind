@@ -5205,5 +5205,145 @@
   "final": "https://updf.com/",
   "checked_at": "2026-12-26T21:59:40+06:00",
   "method": "curl"
+ },
+ "https://coverler.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://coverler.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://coverdoc.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://coverdoc.ai",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://coverletter-ai.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://coverletter-ai.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://aicoverlettercreator.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://aicoverlettercreator.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://lazyapply.com/cover-letter-generator": {
+  "alive": true,
+  "code": 200,
+  "final": "https://lazyapply.com/cover-letter-generator",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://deepl.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://deepl.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://immersivetranslate.com/en": {
+  "alive": true,
+  "code": 200,
+  "final": "https://immersivetranslate.com/en",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://doc2lang.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://doc2lang.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://aitranslatedocs.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://aitranslatedocs.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://laratranslate.com/translate": {
+  "alive": true,
+  "code": 200,
+  "final": "https://laratranslate.com/translate",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://loom.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://loom.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://obsproject.com": {
+  "alive": true,
+  "code": 200,
+  "final": "https://obsproject.com",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://screenapp.io": {
+  "alive": true,
+  "code": 200,
+  "final": "https://screenapp.io",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://screenstory.io": {
+  "alive": true,
+  "code": 200,
+  "final": "https://screenstory.io",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://gemoo.com/focusee": {
+  "alive": true,
+  "code": 200,
+  "final": "https://gemoo.com/focusee",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://podcast.adobe.com/enhance": {
+  "alive": true,
+  "code": 200,
+  "final": "https://podcast.adobe.com/enhance",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://audo.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://audo.ai",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://noiseremoval.net": {
+  "alive": true,
+  "code": 200,
+  "final": "https://noiseremoval.net",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://voicecleaner.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://voicecleaner.ai",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
+ },
+ "https://crystalsound.ai": {
+  "alive": true,
+  "code": 200,
+  "final": "https://crystalsound.ai",
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "method": "browser-fetch"
  }
 }

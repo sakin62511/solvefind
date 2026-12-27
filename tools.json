@@ -11031,7 +11031,7 @@
   "checked": "2026-12-26",
   "http": 200,
   "checked_at": "2026-12-26T02:43:38+06:00",
-  "verified": true,
+  "verified": false,
   "verified_via": "curl",
   "pricingCheckedAt": null,
   "pricingUrl": null,
@@ -14088,7 +14088,7 @@
   "checked": "2026-12-26",
   "http": 200,
   "checked_at": "2026-12-26T02:57:43+06:00",
-  "verified": true,
+  "verified": false,
   "verified_via": "curl",
   "pricingCheckedAt": null,
   "pricingUrl": null,
@@ -18886,7 +18886,7 @@
   "checked": "2026-12-26",
   "http": 200,
   "checked_at": "2026-12-26T21:59:40+06:00",
-  "verified": true,
+  "verified": false,
   "verified_via": "curl+browser-fetch",
   "pricingCheckedAt": null,
   "pricingUrl": null,
@@ -21492,6 +21492,595 @@
    "web",
    "ios",
    "android"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Coverler",
+  "url": "https://coverler.com",
+  "category": "business",
+  "sub": "resume",
+  "free": false,
+  "desc": "AI cover-letter generator that turns a job description and your experience into a tailored letter in under a minute.",
+  "best": "A tailored cover letter for one specific job",
+  "limits": "Paid-only — 7-day trial $2.95, then $24.95 a month; trial places are limited, ask support for one.",
+  "steps": [
+   "Open Coverler and paste the job description into the form.",
+   "Add your experience by uploading a resume or LinkedIn profile.",
+   "Let the AI tailor a letter for that role.",
+   "Pick a template and adjust the length and tone.",
+   "Download the letter as a PDF and send it with your application."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://coverler.com/pricing",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "CoverDoc",
+  "url": "https://coverdoc.ai",
+  "category": "business",
+  "sub": "resume",
+  "free": true,
+  "desc": "Job-search helper that turns one listing into a researched cover letter, a project idea and outreach drafts.",
+  "best": "A cover letter built from real research on the company",
+  "limits": "Free trial covers 2 job guides with no card, then a free Starter plan; Pro is $9.99 a month for 20 guides.",
+  "steps": [
+   "Open CoverDoc and paste the job listing.",
+   "Read the fit analysis — skill gaps and dealbreakers — before you write.",
+   "Take the cover-letter draft it builds from your resume.",
+   "Edit it in your own words and check the Originality score.",
+   "Send the letter yourself — CoverDoc never applies for you."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://coverdoc.ai",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Cover Letter AI",
+  "url": "https://coverletter-ai.com",
+  "category": "business",
+  "sub": "resume",
+  "free": true,
+  "desc": "Cover-letter generator that writes a letter from your CV and the job, with style settings you can tune.",
+  "best": "A first cover-letter draft from your CV in minutes",
+  "limits": "Free plan gives 1 generation credit, no card; credits never expire, more cost from €9.60 for 60.",
+  "steps": [
+   "Open Cover Letter AI and upload your CV.",
+   "Paste the job description for the role you want.",
+   "Set the style — tone and creativity — to fit the job.",
+   "Generate the letter and read it through.",
+   "Edit the draft so it sounds like you, then send it with your application."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://coverletter-ai.com/pricing",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "AI Cover Letter Creator",
+  "url": "https://aicoverlettercreator.com",
+  "category": "business",
+  "sub": "resume",
+  "free": null,
+  "desc": "Simple cover-letter maker: give it your CV and the job description and it writes a personalised letter.",
+  "best": "A quick personalised cover letter from a CV and a job ad",
+  "limits": "Pricing not verified — no pricing page found, check the site before you pay.",
+  "steps": [
+   "Open AI Cover Letter Creator.",
+   "Drop in your CV as a PDF.",
+   "Paste the job description.",
+   "Pick a tone and whether to keep it short.",
+   "Generate the letter and read it through before you send it."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null,
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "LazyApply",
+  "url": "https://lazyapply.com/cover-letter-generator",
+  "category": "business",
+  "sub": "resume",
+  "free": true,
+  "desc": "Free cover-letter generator that writes a letter for each job from the title, company and recipient you give it.",
+  "best": "Free cover letters, five a day, for every application",
+  "limits": "Free — 5 personalised cover letters a day; unlimited needs the paid plan.",
+  "steps": [
+   "Open LazyApply's cover-letter generator.",
+   "Fill in the job title, your name, the company and the recipient.",
+   "Pick a tone — convincing is the default.",
+   "Generate the letter and read it through.",
+   "Download it as a PDF or email it to yourself."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://lazyapply.com/cover-letter-generator",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "DeepL",
+  "url": "https://deepl.com",
+  "category": "language",
+  "sub": "translate",
+  "free": null,
+  "desc": "High-accuracy translator for text and documents, built on a model trained for translation.",
+  "best": "Accurate translations of text and documents",
+  "limits": "Pricing not verified — the Pro page read on 27 Dec shows paid plans and a trial only; a free account is claimed elsewhere, not on the vendor pricing page.",
+  "steps": [
+   "Open DeepL and paste your text, or drop in a document.",
+   "Pick the languages.",
+   "Read the translation and check names, numbers and dates.",
+   "Try the alternative wordings it offers where the meaning is unclear.",
+   "Download the translated file."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null,
+  "platforms": [
+   "web",
+   "api",
+   "chrome"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Immersive Translate",
+  "url": "https://immersivetranslate.com/en",
+  "category": "language",
+  "sub": "translate",
+  "free": true,
+  "desc": "Browser extension that translates whole web pages, PDFs and video subtitles side by side with the original.",
+  "best": "Reading foreign pages and PDFs in your own language",
+  "limits": "Free plan is free to use with a daily request limit; Pro adds top-tier models and PDF Pro.",
+  "steps": [
+   "Install the Immersive Translate extension in your browser.",
+   "Open the page or PDF you need to read.",
+   "Turn on bilingual view to see both languages side by side.",
+   "Use the PDF tool for documents — it keeps the layout.",
+   "Hover any paragraph for a quick translation while you read."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://immersivetranslate.com/pricing",
+  "platforms": [
+   "web",
+   "chrome"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Doc2Lang",
+  "url": "https://doc2lang.com",
+  "category": "language",
+  "sub": "translate",
+  "free": true,
+  "desc": "Document translator that returns your file in the same format with its layout, tables and formulas intact.",
+  "best": "Translating a whole file without breaking its layout",
+  "limits": "Free plan gives 50 credits a month, enough for one small file; full files are pay-per-file from $2.90.",
+  "steps": [
+   "Open Doc2Lang and upload your file — no account needed for a preview.",
+   "Pick the languages and a plan.",
+   "Check the free preview — up to 3 pages for a PDF — and the exact price.",
+   "Pay only for the full file if you need it.",
+   "Download the translated file and check the layout before you send it."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://doc2lang.com",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "AI TranslateDocs",
+  "url": "https://aitranslatedocs.com",
+  "category": "language",
+  "sub": "translate",
+  "free": true,
+  "desc": "Online document translator for PDF, Word, Excel and PowerPoint in 130+ languages, layout kept.",
+  "best": "Translating a document and getting the same layout back",
+  "limits": "First 10,000 characters free; after that one-time packs from $9.99 for 100,000 characters.",
+  "steps": [
+   "Open AI TranslateDocs and upload a PDF, Word or Excel file.",
+   "Pick the language to translate into.",
+   "Translate the first 10,000 characters free.",
+   "Check names, numbers and headings in the result.",
+   "Download the translated file in its original format."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://aitranslatedocs.com",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Lara Translate",
+  "url": "https://laratranslate.com/translate",
+  "category": "language",
+  "sub": "translate",
+  "free": true,
+  "desc": "Professional AI translator for text, documents, images and audio in 200+ languages, with glossaries and translation memory.",
+  "best": "Serious document translation that learns your wording",
+  "limits": "Free plan, no credit card required; paid plans are consumption-based per character.",
+  "steps": [
+   "Open Lara Translate and upload your document.",
+   "Pick the languages — 200+ are supported.",
+   "Check the translation against your glossary and style.",
+   "Fix any terms it got wrong before you download.",
+   "Download the file in its original format."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://laratranslate.com/translate",
+  "platforms": [
+   "web",
+   "api"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Loom",
+  "url": "https://loom.com",
+  "category": "video",
+  "sub": "record",
+  "free": true,
+  "desc": "Screen and camera recorder that turns a quick recording into a shareable video message in a few clicks.",
+  "best": "Recording your screen to explain something instead of typing it",
+  "limits": "Free Starter plan: 25 videos, 5-minute recordings, 720p; unlimited needs Business at $18 a month.",
+  "steps": [
+   "Open Loom and start a recording.",
+   "Pick screen, camera or both.",
+   "Talk through what is on screen.",
+   "Trim the ends and add a title.",
+   "Share the link — viewers watch without an account."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://loom.com/pricing",
+  "platforms": [
+   "web",
+   "chrome",
+   "ios",
+   "android"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "OBS Studio",
+  "url": "https://obsproject.com",
+  "category": "video",
+  "sub": "record",
+  "free": true,
+  "desc": "Free and open-source recorder for screen capture and live streaming on Windows, Mac and Linux.",
+  "best": "Recording your screen free, with full control over scenes and audio",
+  "limits": "Free and open source — no paid tier; you install it and set it up yourself.",
+  "steps": [
+   "Download OBS Studio and install it on Windows, Mac or Linux.",
+   "Add a display or window capture source.",
+   "Check the audio mixer levels before you start.",
+   "Press Start Recording, do your demo, then press Stop.",
+   "Find the file in your recordings folder and watch it back."
+  ],
+  "source": "meetnewai",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://obsproject.com",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "ScreenApp",
+  "url": "https://screenapp.io",
+  "category": "video",
+  "sub": "record",
+  "free": true,
+  "desc": "Browser-based recorder that captures meetings and screens, then turns them into transcripts and notes.",
+  "best": "Recording a meeting and getting notes from it",
+  "limits": "Free plan gives 2 transcriptions of recordings up to 45 minutes, 3 uploads and 10 AI chats a month; no card needed.",
+  "steps": [
+   "Open ScreenApp in your browser — nothing to install.",
+   "Start a recording, or send the meeting bot to your call.",
+   "Let it capture the screen and transcribe what was said.",
+   "Read the notes, key points and action items.",
+   "Share the notes or download them."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://screenapp.io",
+  "platforms": [
+   "web",
+   "chrome"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "ScreenStory",
+  "url": "https://screenstory.io",
+  "category": "video",
+  "sub": "record",
+  "free": false,
+  "desc": "Mac screen recorder that auto-zooms, smooths the cursor and polishes raw recordings into demo videos.",
+  "best": "Polished product demos on a Mac with no editing",
+  "limits": "Paid-only — Month Pass $19, Yearly Pass $89; you can trial all features free but payment details are asked before rendering.",
+  "steps": [
+   "Download ScreenStory for Mac.",
+   "Record your screen or a single window.",
+   "Let it auto-zoom on your actions and smooth the cursor.",
+   "Trim the weak parts and add your background.",
+   "Export as video or GIF and share it."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://screenstory.io",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "FocuSee",
+  "url": "https://gemoo.com/focusee",
+  "category": "video",
+  "sub": "record",
+  "free": null,
+  "desc": "Auto-editing screen recorder for Windows and Mac that adds zoom, motion and captions to raw recordings.",
+  "best": "Turning a plain screen recording into a finished tutorial",
+  "limits": "Pricing not verified — no pricing page found; the site says start for free.",
+  "steps": [
+   "Download FocuSee for Windows or Mac.",
+   "Record your screen.",
+   "Let the auto-zoom follow your clicks and typing.",
+   "Add annotations where the viewer needs them.",
+   "Export the finished video."
+  ],
+  "source": "lakey009",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": null,
+  "pricingUrl": null,
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Adobe Podcast Enhance",
+  "url": "https://podcast.adobe.com/enhance",
+  "category": "audio",
+  "sub": "noise",
+  "free": true,
+  "desc": "Adobe's free speech enhancer: upload a voice recording and it cleans the noise up to sound studio-recorded.",
+  "best": "Cleaning up a noisy voice recording in one upload",
+  "limits": "Free account; the Firefly Pro plan raises limits to 4 hours a day and 1 GB files.",
+  "steps": [
+   "Open Enhance Speech on Adobe Podcast.",
+   "Sign up for a free account.",
+   "Upload your audio or video file.",
+   "Let it enhance the speech and remove the noise.",
+   "Listen to the result and download it."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://podcast.adobe.com/enhance",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Audo AI",
+  "url": "https://audo.ai",
+  "category": "audio",
+  "sub": "noise",
+  "free": true,
+  "desc": "Browser audio studio that removes background noise and echo, enhances voices and cuts pauses — no sign-up.",
+  "best": "Cleaning noise from a recording without installing anything",
+  "limits": "Free — noise removal and voice enhancement for the first minute, a few times a day, no sign-up; longer files are pay-as-you-go from $5.",
+  "steps": [
+   "Open Audo in your browser.",
+   "Drop in your audio or video file.",
+   "Run noise removal on it.",
+   "Listen to the cleaned version before you download.",
+   "Download the file, or open it in a studio to fine-tune it."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://audo.ai",
+  "platforms": [
+   "web",
+   "api"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Noiseremoval.net",
+  "url": "https://noiseremoval.net",
+  "category": "audio",
+  "sub": "noise",
+  "free": true,
+  "desc": "Free one-click noise remover for audio and video: upload a file and the AI takes the background noise out.",
+  "best": "Removing fan, traffic and hum from a recording for free",
+  "limits": "Free up to 500 MB and 5 minutes per file, no sign-up, no watermark.",
+  "steps": [
+   "Open Noiseremoval.net.",
+   "Upload your audio or video file — or press REC to record in the browser.",
+   "Click Remove Noise.",
+   "Compare the cleaned version with the original.",
+   "Download the cleaned file."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://noiseremoval.net",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "Voice Cleaner AI",
+  "url": "https://voicecleaner.ai",
+  "category": "audio",
+  "sub": "noise",
+  "free": true,
+  "desc": "Browser voice cleaner that removes background noise, echo and hum from audio and video files.",
+  "best": "Cleaning a noisy voice recording in the browser",
+  "limits": "Free access with usage limits — sign in to see your credits; more time is paid.",
+  "steps": [
+   "Open Voice Cleaner in your browser.",
+   "Upload your file, or record in the browser.",
+   "Pick the noise type and the content type, then hit Enhance.",
+   "Preview the cleaned file.",
+   "Download it in the format you need."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://voicecleaner.ai",
+  "platforms": [
+   "web"
+  ],
+  "platformsCheckedAt": "2026-12-27"
+ },
+ {
+  "name": "CrystalSound",
+  "url": "https://crystalsound.ai",
+  "category": "audio",
+  "sub": "noise",
+  "free": true,
+  "desc": "Real-time noise-cancelling app that strips background noise from your mic on calls and records clean audio.",
+  "best": "Sounding clear on calls from a noisy room",
+  "limits": "Free Starter plan after a 7-day Premium trial; Premium is paid per user per year.",
+  "steps": [
+   "Install CrystalSound on your computer.",
+   "Pick it as your microphone in your call app.",
+   "Join the call and speak normally — the noise is removed live.",
+   "Record the call if you need the audio.",
+   "Check the meeting minutes it makes afterwards."
+  ],
+  "source": "dataset",
+  "checked": "2026-12-27",
+  "http": 200,
+  "checked_at": "2026-12-27T18:37:00+06:00",
+  "verified": true,
+  "verified_via": "browser-fetch",
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://crystalsound.ai/pricing",
+  "platforms": [
+   "web"
   ],
   "platformsCheckedAt": "2026-12-27"
  }

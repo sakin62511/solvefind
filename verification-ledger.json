@@ -194,6 +194,10 @@
   {
    "change": "Migration 0013 re-promoted Wix AI on the app (curl HTTP 200, real homepage, both routes) — app verified-alive 722 -> 723; website/app difference 11 -> 10.",
    "date": "2026-12-26"
+  },
+  {
+   "change": "P0-1 tranche 2 (27 Dec 2026): Jules, Remove.bg and Matrices demoted as dead (website 733 -> 730); 20 tools promoted to verified (website 730 -> 750: cover letter x5, translate x5, record x5, noise x5); checked in last 30 days 738 -> 758; not yet verified 34,374 -> 34,357; dead removed 1 -> 4. App unchanged at 723 (app migration is a separate fix); website/app difference 10 -> 27 (9 named divergences + 20 tranche-2 tools not yet in the app DB, minus Jules/Matrices, now website-demoted but still app-active). tools-extended.json flags synced in both copies (737 -> 750).",
+   "date": "2026-12-27"
   }
  ],
  "checkedAndFailed": {
@@ -249,16 +253,16 @@
   ],
   "summary": "4 blocked / login-gated, 1 dead. Kept in the catalog, never badged, never in a Verified-5. These are the website-side demotions already in tools.json (verified=false, checked 2026-12-26). They do NOT overlap with the 11 app-demoted tools — different sets."
  },
- "checkedLast30Days": 738,
- "checkedLast30DaysBasis": "tools.json, 738 records, all with checked=2026-12-26 (692-tool verification run 26 Dec 2026 + 46 P0-1 promotions verified alive 26 Dec 2026). tools-extended.json carries the same 738 checked rows plus 34,536 never-checked rows.",
+ "checkedLast30Days": 758,
+ "checkedLast30DaysBasis": "tools.json, 738 records, all with checked=2026-12-26 (692-tool verification run 26 Dec 2026 + 46 P0-1 promotions verified alive 26 Dec 2026). tools-extended.json carries the same 738 checked rows plus 34,536 never-checked rows. P0-1 tranche 2, 27 Dec 2026: +20 promotions verified alive by browser-fetch, -3 demotions (Jules, Remove.bg, Matrices) — tools.json 758 records, 750 verified. tools-extended.json carries the same 758 checked rows plus 34,516 never-checked rows.",
  "dataQualityNotes": [
-  "tools-extended.json (35,274 raw rows) still carries verified=true for the 4 blocked members of the 5 (Sora, Freepik AI, LansiAI, YouTube to Chatbot), giving it 737 verified vs the canonical 733 in tools.json. It is stale on those 4 rows, not a live-surface disagreement: the website trust strip reads the deduped 35,107 / 733. Sync the 4 flags to tools.json at the next build.",
+  "tools-extended.json flags synced 27 Dec 2026 (tranche 2): the 4 blocked members of the 5 (Sora, Freepik AI, LansiAI, YouTube to Chatbot) and the 3 demoted tools (Jules, Remove.bg, Matrices) are now verified=false in both copies; the 20 tranche-2 promotions are verified=true. Extended verified 750 = tools.json verified 750.",
   "tools-extended.json has 35,274 rows vs 35,107 unique tools — 167 duplicate rows. The published total (35,107) is the deduped count.",
-  "tools.json http values: 734x 200, 3x 403, 1x 303 (Excelformularizer's dead hosting still returns HTTP 200 — body inspection, not status alone, is what proves it dead). verified_via: curl 697, browser-fetch 37, curl+browser-fetch 4.",
+  "tools.json http values: 754x 200, 3x 403, 1x 303 (Excelformularizer's dead hosting still returns HTTP 200 — body inspection, not status alone, is what proves it dead). verified_via: curl 697, browser-fetch 56, curl+browser-fetch 5.",
   "App count 723 verified via migration 0013 (Wix AI re-promoted) + catalogVersion action (version 12); previously 676 was parent-reported from migration 0011."
  ],
  "deadRemoved": {
-  "count": 1,
+  "count": 4,
   "entries": [
    {
     "category": "excel",
@@ -271,11 +275,44 @@
     "reason": "Site dead — HTTP 200 body is only a Cafe24 service-expired redirect script (hostinfo.cafe24.com/serviceExpire/expiration.html); browser fetch shows the domain now serves unrelated Korean debt-rehabilitation spam, no Excel tool.",
     "reconfirmed": "2026-12-26 ~21:40 Dhaka — curl re-check: HTTP 200, 452-byte body, still only the Cafe24 service-expired redirect script. Still dead.",
     "url": "https://excelformularizer.com/"
+   },
+   {
+    "category": "website",
+    "dateDemoted": "2026-12-27",
+    "demotedOn": [
+     "website"
+    ],
+    "name": "Jules",
+    "reason": "Google's own Jules changelog (\"Jules Turndown\", 29 Oct 2026): read-only since 11 Nov 2026, no new work accepted, winds down 31 Dec 2026. Checked 27 Dec 2026 by web search (multiple independent reports quoting the vendor notice, read 27 Dec 2026) + browser text fetch of https://jules.google/ (live landing page, no shutdown banner in fetched text — the vendor notice is the evidence).",
+    "url": "https://jules.google/",
+    "checkMethod": "browser text fetch + web search, body inspected, 2026-12-27"
+   },
+   {
+    "category": "design",
+    "dateDemoted": "2026-12-27",
+    "demotedOn": [
+     "website"
+    ],
+    "name": "Remove.bg",
+    "reason": "Standalone site closed 1 Dec 2026; remove.bg 301-redirects to Canva's Background Remover (utm_campaign=remove_bg_sunsetting). Checked 27 Dec 2026: browser text fetch of https://removebg.com lands on Canva (\"Unsupported client – Canva\"); multiple reports 1-20 Dec 2026 confirm the 1 Dec closure and credit expiry. Already in the ledger (redirect chain) — now demoted.",
+    "url": "https://removebg.com",
+    "checkMethod": "browser text fetch + web search, body inspected, 2026-12-27"
+   },
+   {
+    "category": "research",
+    "dateDemoted": "2026-12-27",
+    "demotedOn": [
+     "website"
+    ],
+    "name": "Matrices",
+    "reason": "Domain expired and parked: browser text fetch + curl of https://matrices.app/ on 27 Dec 2026 return the Porkbun \"domain for sale\" page — \"matrices.app is registered at Porkbun. It has expired and is currently for sale at auction.\" No tool content remains.",
+    "url": "https://matrices.app/",
+    "checkMethod": "browser text fetch + web search, body inspected, 2026-12-27"
    }
   ]
  },
  "generatedBy": "Beat-TAAFT Phase 2, P0-2 — blocked-vs-dead reconciliation re-check (second route, curl + body inspection)",
- "generatedDate": "2026-12-26",
+ "generatedDate": "2026-12-27",
  "lastRun": {
   "checkedThisRun": 13,
   "kind": "second-route re-check of the 11 app-demoted tools (curl, two user agents, body inspected) + Remove.bg redirect-chain check + Excelformularizer dead re-confirmation",
@@ -291,8 +328,8 @@
  },
  "lastSweepDate": "2026-12-26",
  "ledgerVersion": 2,
- "notYetVerified": 34374,
- "notYetVerifiedBasis": "35,107 unique tools - 733 verified alive = 34,374. These are labelled 'Not yet verified' and are never in a Verified-5.",
+ "notYetVerified": 34357,
+ "notYetVerifiedBasis": "35,107 unique tools - 750 verified alive = 34,357. These are labelled 'Not yet verified' and are never in a Verified-5.",
  "note": "Evidence + ledger data only. No tool was demoted or promoted by this file. Website and app counts are stated separately and reconciled; they must never be silently merged.",
  "reconciliationSummary": {
   "appVerified": 723,
@@ -314,7 +351,7 @@
  ],
  "verifiedAlive": {
   "app": 723,
-  "difference": 10,
+  "difference": 27,
   "differenceTools": [
    "Julius AI",
    "Lovable",
@@ -322,12 +359,218 @@
    "Midjourney",
    "Leonardo AI",
    "Looka",
-   "Remove.bg",
    "Scholarcy",
    "Claude",
    "SciSpace"
   ],
   "reconciliation": "The website keeps 10 of the former 11 verified (733) because its stored evidence for 9 of them is a real browser fetch that returned the live page on 26 Dec 2026 02:22 +06:00 (browser_verified.json). The app demoted all 11 (676 = 687 - 11) via migration 0011 after its live curl re-checks returned bot walls, then re-promoted Wix AI via migration 0013 after two-route curl re-checks returned HTTP 200 with the real homepage (723 = 722 + 1). The two surfaces used different check methods on the same live sites and got different answers: curl is bot-walled, a real browser fetch is not. Neither count is wrong as a record of its own method; the counts differ because the methods differ. This ledger's second-route re-check (26 Dec 2026 ~21:34-21:40 Dhaka) reproduces the app's curl result for 9 of the former 11 (8x 403 Cloudflare 'Just a moment...' challenge, SciSpace 202 AWS WAF challenge, Remove.bg destination 403) and contradicts it for 1 (Wix AI: HTTP 200, 2.7 MB real homepage, on both curl routes) — Wix has since been re-promoted on the app. None of the 10 is dead: all 10 are blocked-not-dead. The app's demotion was a conservative curl-only call, not a death verdict; the website's keep-verified rests on the 02:22 browser-fetch evidence, which this re-check neither confirms nor refutes (curl cannot see past the bot wall). The honest public line is: website 733 verified (9 of them browser-fetch-only among the former 11), app 723 verified (10 demoted on curl evidence, Wix re-promoted on curl-alive evidence), 0 of the 10 dead.",
-  "website": 733
+  "website": 750,
+  "reconciliationAddendum20261227": "27 Dec 2026 (tranche 2): website 750, app 723, difference 27 = 9 named divergences (the 10 of 26 Dec minus Remove.bg, now demoted on both surfaces) + 20 tranche-2 tools not yet in the app DB - 2 (Jules, Matrices: website-demoted, still app-active until the app migration lands). The 26 Dec reconciliation string above is the pre-tranche-2 record and is left as written."
+ },
+ "promotions": {
+  "count": 20,
+  "date": "2026-12-27",
+  "entries": [
+   {
+    "name": "Coverler",
+    "url": "https://coverler.com",
+    "category": "business",
+    "sub": "resume",
+    "free": false,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page + pricing page https://coverler.com/pricing (no free plan; 7-day trial $2.95, then $24.95/mo).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "CoverDoc",
+    "url": "https://coverdoc.ai",
+    "category": "business",
+    "sub": "resume",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage carries pricing (free trial, 2 job guides, no card; free Starter plan; Pro $9.99/mo). Promoted as CoverDoc (extended row CoverDoc.ai).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Cover Letter AI",
+    "url": "https://coverletter-ai.com",
+    "category": "business",
+    "sub": "resume",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page + pricing page https://coverletter-ai.com/pricing (\"Get started for free. No credit card needed.\" Free EUR 0, 1 generation credit, credits never expire).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "AI Cover Letter Creator",
+    "url": "https://aicoverlettercreator.com",
+    "category": "business",
+    "sub": "resume",
+    "free": null,
+    "evidence": "Browser text fetch 27 Dec 2026: live generator page; /pricing is HTTP 404, no pricing page found — free=null.",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "LazyApply",
+    "url": "https://lazyapply.com/cover-letter-generator",
+    "category": "business",
+    "sub": "resume",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live generator page; page FAQ (\"the AI Cover Letter Generator is free to use. You can create daily 5 personalised cover letter\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "DeepL",
+    "url": "https://deepl.com",
+    "category": "language",
+    "sub": "translate",
+    "free": null,
+    "evidence": "Browser text fetch 27 Dec 2026: live homepage + Pro page https://www.deepl.com/en/pro (paid plans + trial only, no free tier stated) — free=null.",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Immersive Translate",
+    "url": "https://immersivetranslate.com/en",
+    "category": "language",
+    "sub": "translate",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool + pricing pages https://immersivetranslate.com/pricing (Free plan: \"you can use Immersive Translate completely free of charge\", daily request limit).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Doc2Lang",
+    "url": "https://doc2lang.com",
+    "category": "language",
+    "sub": "translate",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage carries pricing (Free plan: 50 credits a month).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "AI TranslateDocs",
+    "url": "https://aitranslatedocs.com",
+    "category": "language",
+    "sub": "translate",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage carries pricing (\"Translate first 10000 characters for Free\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Lara Translate",
+    "url": "https://laratranslate.com/translate",
+    "category": "language",
+    "sub": "translate",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; vendor FAQ (\"Lara has a free plan, no credit card required.\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Loom",
+    "url": "https://loom.com",
+    "category": "video",
+    "sub": "record",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool + pricing pages https://loom.com/pricing (Starter $0: 25 videos, 5-minute recordings, 720p). Promoted at canonical https://loom.com (extended /ai row left unverified).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "OBS Studio",
+    "url": "https://obsproject.com",
+    "category": "video",
+    "sub": "record",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page (\"Free and open source software for video recording and live streaming\", release 33.0.3).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "ScreenApp",
+    "url": "https://screenapp.io",
+    "category": "video",
+    "sub": "record",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage FAQ (free plan: 2 transcriptions of recordings up to 45 minutes, 3 uploads, 10 AI chats a month, no credit card needed).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "ScreenStory",
+    "url": "https://screenstory.io",
+    "category": "video",
+    "sub": "record",
+    "free": false,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage carries pricing (Month Pass $19, Yearly Pass $89; trial free but payment details asked before rendering) — free=false.",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "FocuSee",
+    "url": "https://gemoo.com/focusee",
+    "category": "video",
+    "sub": "record",
+    "free": null,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; gemoo.com/focusee/pricing is HTTP 404, focusee.com/pricing unresolvable; homepage says \"Start for Free\" only — free=null.",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Adobe Podcast Enhance",
+    "url": "https://podcast.adobe.com/enhance",
+    "category": "audio",
+    "sub": "noise",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; page carries the offer (\"Clean up audio for free with Adobe Podcast AI. Sign up for a free account to begin.\"). Promoted as Adobe Podcast Enhance (bare podcast.adobe.com row left unverified).",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Audo AI",
+    "url": "https://audo.ai",
+    "category": "audio",
+    "sub": "noise",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; homepage FAQ (\"Is it free? Yes... noise removal and voice enhancement for the first minute, a few times a day, with no sign-up.\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Noiseremoval.net",
+    "url": "https://noiseremoval.net",
+    "category": "audio",
+    "sub": "noise",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; page FAQ (\"Is the background noise remover free? Yes. You can clean files up to 5 minutes and 500 MB for free, with no sign-up and no watermark.\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "Voice Cleaner AI",
+    "url": "https://voicecleaner.ai",
+    "category": "audio",
+    "sub": "noise",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool page; page FAQ (\"Voice Cleaner offers free access with usage limits. Sign in to view your available credits.\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   },
+   {
+    "name": "CrystalSound",
+    "url": "https://crystalsound.ai",
+    "category": "audio",
+    "sub": "noise",
+    "free": true,
+    "evidence": "Browser text fetch 27 Dec 2026: live tool + pricing pages https://crystalsound.ai/pricing; FAQ (\"we offer a 7-day Premium Trial completely free. When the trial ends, your account will be automatically downgraded to the Starter plan without any charge\").",
+    "checkMethod": "browser text fetch, body inspected",
+    "checkedDate": "2026-12-27"
+   }
+  ]
  }
 }
