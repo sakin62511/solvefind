@@ -1,0 +1,77 @@
+{
+  "source": "vm-lychee",
+  "generatedAt": "2026-12-27T14:18:06.015Z",
+  "checkedDate": "2026-12-27",
+  "input": "/home/hatch/workspace/.tmp-sample.json",
+  "lychee": {
+    "binary": "/home/hatch/.local/bin/lychee",
+    "timeoutSeconds": 20,
+    "maxRetries": 1
+  },
+  "counts": {
+    "alive": 4,
+    "dead": 2,
+    "blocked": 1,
+    "inconclusive": 1
+  },
+  "unresolvedToolIds": 0,
+  "results": [
+    {
+      "toolId": 1,
+      "kind": "alive",
+      "reason": "HTTP 200",
+      "httpStatus": 200,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 2,
+      "kind": "dead",
+      "reason": "HTTP 200 but body is a parked/expired page",
+      "httpStatus": 200,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 3,
+      "kind": "blocked",
+      "reason": "HTTP 403 (bot wall / login gate \u2014 blocked, not dead)",
+      "httpStatus": 403,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 4,
+      "kind": "alive",
+      "reason": "HTTP 200",
+      "httpStatus": 200,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 5,
+      "kind": "alive",
+      "reason": "HTTP 200",
+      "httpStatus": 200,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 6,
+      "kind": "alive",
+      "reason": "HTTP 200",
+      "httpStatus": 200,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 7,
+      "kind": "inconclusive",
+      "reason": "connection failed",
+      "httpStatus": null,
+      "checkedDate": "2026-12-27"
+    },
+    {
+      "toolId": 8,
+      "kind": "dead",
+      "reason": "HTTP 404",
+      "httpStatus": 404,
+      "checkedDate": "2026-12-27"
+    }
+  ],
+  "note": "SAMPLE RUN ONLY \u2014 placeholder toolIds 1-8, NOT real app DB ids. DO NOT IMPORT with recordLivenessResults."
+}
