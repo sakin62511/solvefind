@@ -196,7 +196,9 @@ def build_record(mode):
         'repeat_budget_mb': REPEAT_BUDGET_MB,
         'mode': mode,
         'over_budget_by_mb': web['over_budget_by_mb'],
-        'cause': 'P1-12 landed (v35): tools-extended.json no longer fetched; cold load is page + just-landed + ledger per shards manifest (823,991 B, 27 Dec 2026)',
+        'cause': ('P1-12 landed (v35): tools-extended.json no longer fetched; '
+                  'cold load is page + just-landed + ledger '
+                  f'({web["homepage_cold_bytes"]:,} B measured, {MEASURED})'),
         'excluded': 'Google Fonts (fonts.googleapis.com CSS + fonts.gstatic.com woff2) — not measurable from the repo script; the website cold total is a LOWER BOUND and fonts only make it worse.',
         'resources': web['resources'],
         'app': dict(app, **{

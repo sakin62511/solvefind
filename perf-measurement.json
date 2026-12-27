@@ -14,7 +14,7 @@
   "repeat_budget_mb": 0.5,
   "mode": "block",
   "over_budget_by_mb": -0.63,
-  "cause": "P1-12 landed (v35): tools-extended.json no longer fetched; cold load is page + just-landed + ledger per shards manifest (823,991 B, 27 Dec 2026)",
+  "cause": "P1-12 landed (v35): tools-extended.json no longer fetched; cold load is page + just-landed + ledger (912,750 B measured, 2026-12-27)",
   "excluded": "Google Fonts (fonts.googleapis.com CSS + fonts.gstatic.com woff2) — not measurable from the repo script; the website cold total is a LOWER BOUND and fonts only make it worse.",
   "resources": [
     {
