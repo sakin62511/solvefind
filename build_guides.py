@@ -101,16 +101,23 @@ def guide_body(g, tools, fp, task_slug=None):
     faq = ''.join(f'<h3>{esc(f["q"])}</h3><p>{esc(f["a"])}</p>' for f in g['faq'])
     task_link = (f'<p><a href="/tasks/{task_slug}/">See the permanent task page →</a> · '
                  f'<a href="/?q={esc(g["query"])}">See the live answer →</a></p>') if task_slug else ''
+    n = len(tools)
+    # Honesty line (B8 §4.6 option 1): the free-crm page ships a genuine 4 —
+    # fewer than five tools genuinely do this (free, verified) — so the
+    # "5 tools" copy must not appear on a 4-tool page. 5-tool pages unchanged.
+    tools_heading = f'The {n} verified tools' if n == 4 else 'The 5 verified tools'
+    honesty = (f'Only four tools genuinely do this — free and verified — so this guide lists four, not five. '
+               f'These {n} tools were checked alive on {esc(checked)}') if n == 4 else f'These 5 tools were checked alive on {esc(checked)}'
     return (f'<p class="mono"><a href="/guides/">Guides</a> / {esc(g["slug"])}</p>'
             f'<h1>{esc(g["title"])}</h1>'
             f'<p class="updated">Last updated {esc(fmt_date(g["last_updated"]))}</p>'
             f'<p class="lede">{esc(g["short_answer"])}</p>'
-            f'<h2>The 5 verified tools</h2>'
+            f'<h2>{tools_heading}</h2>'
             f'<div id="guideAnswer" data-query="{esc(g["query"])}" data-fingerprint="{esc(fp)}" data-last-updated="{esc(g["last_updated"])}">\n{rows}\n</div>'
             f'<h2>Watch out</h2><ul>{watch}</ul>'
             f'<h2>What it costs</h2><ul class="costs">{costs}</ul>'
             f'<h2>Questions</h2>{faq}'
-            f'<p class="mono">How we checked: these 5 tools were checked alive on {esc(checked)} by a real link check (curl, one retry, + browser fetch for bot-blocked sites). '
+            f'<p class="mono">How we checked: {honesty} by a real link check (curl, one retry, + browser fetch for bot-blocked sites). '
             f'We earn nothing from any listing — 0 paid placements. <a href="/#methodology">Methodology →</a></p>'
             f'{task_link}')
 

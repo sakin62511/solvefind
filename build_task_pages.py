@@ -92,10 +92,21 @@ def collection_ld(page, tools, number_of_items=None):
 def task_body(page, tools, fp, rel, guide=None):
     rows = tool_rows_html(tools, open_steps=0)
     checked = fmt_date(newest_checked({'results': tools})) or '26 Dec 2026'
-    why = ('<div class="whybox"><h3>Why these 5?</h3><p>Ranked by genuine match to '
-           f'&ldquo;{esc(page["query"])}&rdquo;. All five are exact matches. Each card shows the date '
-           'and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. '
-           'Votes re-order, never select.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>')
+    n = len(tools)
+    # Honesty line (B8 §4.6 option 1): the free-crm page ships a genuine 4 —
+    # fewer than five tools genuinely do this (free, verified) — so the
+    # "5 tools" copy must not appear on a 4-tool page. 5-tool pages unchanged.
+    if n == 4:
+        why = ('<div class="whybox"><h3>Why these 4?</h3><p>Ranked by genuine match to '
+               f'&ldquo;{esc(page["query"])}&rdquo;. Fewer than five tools genuinely do this — free and verified — '
+               'so this page lists the four that do. All four are exact matches. Each card shows the date '
+               'and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. '
+               'Votes re-order, never select.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>')
+    else:
+        why = ('<div class="whybox"><h3>Why these 5?</h3><p>Ranked by genuine match to '
+               f'&ldquo;{esc(page["query"])}&rdquo;. All five are exact matches. Each card shows the date '
+               'and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. '
+               'Votes re-order, never select.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>')
     rel_html = ('<nav class="related"><b>Related tasks</b><br>' +
                 ''.join(f'<a href="/tasks/{p["slug"]}/">{esc(p["title"].replace(" | SolveFind", ""))}</a>' for p in rel) + '</nav>')
     faq_html = ''

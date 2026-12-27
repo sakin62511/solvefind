@@ -57,8 +57,8 @@
    "slug": "remove-background",
    "title": "How to remove an image background (5 verified tools)",
    "verified_five_checked": "2026-12-26",
-   "verified_five_fingerprint": "https://removebg.com|https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/",
-   "text_hash": "9f79f4e8c7cce71d"
+   "verified_five_fingerprint": "https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/|https://objectremover.com/",
+   "text_hash": "bfec371c3242f993"
   },
   {
    "aliases": [
@@ -87,8 +87,8 @@
    "short_answer": "Use Resume.io — build a professional resume from a template and download it, with examples for every industry. It is actually free, checked 26 Dec 2026, and its free tier needs no card. Its free plan covers one resume and one cover letter, and downloads are TXT only — so if you need a PDF, start with Novoresume or FlowCV instead, which both download PDFs on their free plans. Kickresume adds AI writing help and a matching cover letter, and Rezi writes ATS-friendly resumes and scores them against the job. All five tools in this guide are verified actually free, checked 26 Dec 2026.",
    "slug": "cv-resume",
    "title": "How to make a CV / resume (free tools that work)",
-   "verified_five_checked": "2026-12-26",
-   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://rezi.ai",
+   "verified_five_checked": "2026-12-27",
+   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://aicoverlettercreator.com",
    "text_hash": "54a6f35e0e961cd9"
   },
   {
@@ -189,26 +189,26 @@
    "date_published": "2026-12-27",
    "faq": [
     {
-     "a": "Start with Attio. Connect your inbox so it builds your contact records, shape a pipeline that matches how you actually sell, add the deals you are working on and their next step, and check the pipeline daily, keeping every record current. Its free plan covers up to 3 seats and needs no card, and it was checked free on 26 Dec 2026. If you work alone and live in Gmail, Streak is the better first try — it is a CRM inside Gmail, and its free plan works inside Gmail at no cost. If you need email marketing in the same account, start with EngageBay instead: it is an all-in-one CRM for small business, and its free plan covers the basics.",
+     "a": "Start with Attio. Connect your inbox so it builds your contact records, shape a pipeline that matches how you actually sell, add the deals you are working on and their next step, and check the pipeline daily, keeping every record current. Its free plan covers up to 3 seats and needs no card, and it was checked free on 26 Dec 2026. If you work alone and live in Gmail, Streak is the better first try — it is a CRM inside Gmail, and its free plan works inside Gmail at no cost. If you need email marketing in the same account, start with EngageBay instead: it is an all-in-one CRM for small business, and its free plan covers the basics. If you want contacts, deals, email and reporting in one account, start with HubSpot instead: its free tools cover the basics for a small team, with up to 1,000 contacts and 2 users and no time limit.",
      "q": "Which tool should I try first?"
     },
     {
-     "a": "HubSpot is in this five because it genuinely does the job: an all-in-one CRM with contacts, deals, email and reporting, and its description says the free tools cover the basics for a small team. But its pricing is not verified — its pricing page was a JavaScript shell with no plan data readable on 26 Dec 2026, so no dated free read is on record for it. That does not mean it is paid; it means the free claim could not be verified from its pricing page. If you want HubSpot, open it, create your free account, add your contacts and the deals you are working on, move each deal across the pipeline as it progresses, log emails and calls on the contact record, and check the dashboard weekly — and confirm on its pricing page what the free account actually includes before you rely on it.",
+     "a": "HubSpot is in this four because it genuinely does the job: an all-in-one CRM with contacts, deals, email and reporting, and its free tools cover the basics for a small team — up to 1,000 contacts and 2 users, with no time limit, checked free on 27 Dec 2026. If you want HubSpot, open it, create your free account, add your contacts and the deals you are working on, move each deal across the pipeline as it progresses, log emails and calls on the contact record, and check the dashboard weekly.",
      "q": "What about HubSpot? Everyone recommends it."
     },
     {
-     "a": "Close is paid-only, checked 26 Dec 2026, with a 14-day trial — and it is listed because the answer ranks the five best-matching verified CRM tools, not the five cheapest. Its best use is closing deals with calls, SMS and email in one CRM, and it is a sales CRM with calling, SMS and email built in, so follow-ups happen from the same inbox as the deal. The badge on its card says Paid, checked 26 Dec 2026, so the price is not hidden. Start with the trial if you want to test it: import your leads, put them in a pipeline, call or email a lead from inside the deal, set a follow-up task so no lead goes cold, and work the pipeline daily. If the trial ends and you need free, Attio, EngageBay and Streak are the verified-free three.",
-     "q": "Why is a paid tool in a free-CRM answer?"
+     "a": "No — this answer lists only the four tools verified free on their own pricing pages. Paid CRMs are excluded because this answer is free-only. If a free plan stops fitting, check the paid options on that tool's own pricing page before you pay.",
+     "q": "Are paid CRMs included in this answer?"
     }
    ],
    "last_updated": "2026-12-27",
    "query": "Find a free CRM",
-   "short_answer": "Use Attio — a modern CRM that builds itself from your inbox and lets you shape pipelines, records and views to fit. It is actually free, checked 26 Dec 2026, and its free plan covers up to 3 seats. EngageBay and Streak are also verified free, checked 26 Dec 2026: EngageBay is an all-in-one CRM for small business, and Streak is a CRM that lives inside Gmail. HubSpot's pricing is not verified — its pricing page was a JavaScript shell with no readable plan data on 26 Dec — so check its pricing page before you pay. Close is paid-only, with a 14-day trial. Three of the five are free; the other two are listed because they genuinely do CRM, and their badges say so.",
+   "short_answer": "Use Attio — a modern CRM that builds itself from your inbox and lets you shape pipelines, records and views to fit. It is actually free, checked 26 Dec 2026, and its free plan covers up to 3 seats. EngageBay and Streak are also verified free, checked 26 Dec 2026: EngageBay is an all-in-one CRM for small business, and Streak is a CRM that lives inside Gmail. HubSpot is verified free too, checked 27 Dec 2026: its free tools cover the basics for a small team, with up to 1,000 contacts and 2 users and no time limit. All four are free; paid CRMs are excluded because this answer is free-only.",
    "slug": "free-crm",
-   "title": "How to find a free CRM (5 verified tools)",
+   "title": "How to find a free CRM (4 verified tools)",
    "verified_five_checked": "2026-12-26",
-   "verified_five_fingerprint": "https://attio.com|https://engagebay.com|https://streak.com/ai|https://hubspot.com|https://close.com",
-   "text_hash": "41a79af988c10b77"
+   "verified_five_fingerprint": "https://hubspot.com|https://attio.com|https://engagebay.com|https://streak.com/ai",
+   "text_hash": "2e6ad26eb14945de"
   },
   {
    "aliases": [
@@ -252,7 +252,7 @@
    "last_updated": "2026-12-27",
    "verified_five_checked": "2026-12-27",
    "verified_five_fingerprint": "https://coverletter-ai.com|https://aicoverlettercreator.com|https://coverler.com|https://coverdoc.ai|https://lazyapply.com/cover-letter-generator",
-   "short_answer": "Use Cover Letter AI — upload your CV, paste the job description, and it writes a cover letter you can tune to the job. It is actually free, checked 27 Dec 2026: the free plan gives 1 generation credit with no card, and credits never expire. AI Cover Letter Creator does the same job from a CV and a job ad, though its pricing is not verified, so check its site before you pay. Coverler tailors a letter to one specific job from the description and your experience, but it is paid-only, with a 7-day trial for $2.95 and then $24.95 a month. CoverDoc is the research-first choice: it reads the listing, scores your fit and drafts a letter from your real experience, and its free trial covers 2 job guides with no card. LazyApply is the free workhorse — 5 personalised cover letters a day, free, checked 27 Dec 2026.",
+   "short_answer": "Use Cover Letter AI — upload your CV, paste the job description, and it writes a cover letter you can tune to the job. It is actually free, checked 27 Dec 2026: the free plan gives 1 generation credit with no card, and credits never expire. AI Cover Letter Creator does the same job from a CV and a job ad, though its pricing is not verified, so check its site before you pay. Coverler tailors a letter to one specific job from the description and your experience, but it is paid-only, with a 7-day trial for a small trial fee and then a paid plan a month. CoverDoc is the research-first choice: it reads the listing, scores your fit and drafts a letter from your real experience, and its free trial covers 2 job guides with no card. LazyApply is the free workhorse — 5 personalised cover letters a day, free, checked 27 Dec 2026.",
    "faq": [
     {
      "q": "Which tool should I try first?",
@@ -260,13 +260,14 @@
     },
     {
      "q": "Are these tools really free?",
-     "a": "Three of the five are verified actually free, checked 27 Dec 2026. Cover Letter AI's free plan gives 1 generation credit, no card, and credits never expire. LazyApply is free for 5 personalised cover letters a day. CoverDoc gives a free trial of 2 job guides with no card, then a free Starter plan; Pro is $9.99 a month. Coverler is paid-only, checked 27 Dec 2026: a 7-day trial costs $2.95 and then it renews at $24.95 a month, and trial places are limited. AI Cover Letter Creator is pricing not verified — its pricing page does not exist, so check its site before you pay. None of the five was paid to be listed."
+     "a": "Three of the five are verified actually free, checked 27 Dec 2026. Cover Letter AI's free plan gives 1 generation credit, no card, and credits never expire. LazyApply is free for 5 personalised cover letters a day. CoverDoc gives a free trial of 2 job guides with no card, then a free Starter plan; Pro is a paid plan. Coverler is paid-only, checked 27 Dec 2026: a 7-day trial costs a small trial fee and then it renews at a paid plan a month, and trial places are limited. AI Cover Letter Creator is pricing not verified — its pricing page does not exist, so check its site before you pay. None of the five was paid to be listed."
     },
     {
      "q": "Will the letter sound like me, or like a robot?",
      "a": "Every tool here writes a first draft, not a finished letter — and every one of their instructions says to edit it before you send it. CoverDoc is built for this: it drafts from your resume and real experience, and every letter comes with an Originality score so you can see how much to make your own. Cover Letter AI lets you tune the style and creativity before you generate, and its own users say the letters need a little editing to sound like them. Coverler adapts the letter to the job description so it does not read like a generic template. The rule for all five is the same: generate, read it through, fix anything that is not true about you, and send it yourself."
     }
-   ]
+   ],
+   "text_hash": "fbc66df1b4926627"
   },
   {
    "slug": "translate-a-document",
@@ -295,7 +296,8 @@
      "q": "Will my document come back looking the same?",
      "a": "That is exactly what Doc2Lang and AI TranslateDocs are built for. Doc2Lang returns your file in the same format with layout, tables and formulas intact, and its free preview shows you the first pages before you pay — check headings, table cells and slide text boxes, because translations often run longer than the original. AI TranslateDocs keeps the original layout across PDF, Word, Excel and PowerPoint. Immersive Translate preserves the original formatting in PDF translation too, including bilingual output. DeepL translates Word, PowerPoint and PDF files on its free account, with a one-file-a-month limit claimed by a third-party comparison — check that on DeepL's own site. Whatever tool you use, read the translated file once before you send it: names, numbers and dates are the parts a machine gets wrong."
     }
-   ]
+   ],
+   "text_hash": "c89c663501c304e7"
   },
   {
    "slug": "record-my-screen",
@@ -310,7 +312,7 @@
    "last_updated": "2026-12-27",
    "verified_five_checked": "2026-12-27",
    "verified_five_fingerprint": "https://screenapp.io|https://screenstory.io|https://loom.com|https://obsproject.com|https://gemoo.com/focusee",
-   "short_answer": "Use ScreenApp — record in the browser with nothing to install, and it transcribes the recording and turns it into notes. It is actually free, checked 27 Dec 2026: the free plan gives 2 transcriptions of recordings up to 45 minutes, with no card. ScreenStory is the polished Mac choice: it auto-zooms, smooths your cursor and turns raw recordings into demo videos, but it is paid-only at $19 a month or $89 a year. Loom is the classic screen recorder: record screen, camera or both and share a link, free for 25 videos of up to 5 minutes. OBS Studio is free and open source for Windows, Mac and Linux, with full control over scenes and audio. FocuSee auto-edits screen recordings into finished tutorials, though its pricing is not verified.",
+   "short_answer": "Use ScreenApp — record in the browser with nothing to install, and it transcribes the recording and turns it into notes. It is actually free, checked 27 Dec 2026: the free plan gives 2 transcriptions of recordings up to 45 minutes, with no card. ScreenStory is the polished Mac choice: it auto-zooms, smooths your cursor and turns raw recordings into demo videos, but it is paid-only, with a monthly or yearly paid plan. Loom is the classic screen recorder: record screen, camera or both and share a link, free for 25 videos of up to 5 minutes. OBS Studio is free and open source for Windows, Mac and Linux, with full control over scenes and audio. FocuSee auto-edits screen recordings into finished tutorials, though its pricing is not verified.",
    "faq": [
     {
      "q": "Which tool should I try first?",
@@ -318,13 +320,14 @@
     },
     {
      "q": "Are these tools really free?",
-     "a": "Three of the five are verified actually free, checked 27 Dec 2026. ScreenApp's free plan gives 2 transcriptions of recordings up to 45 minutes, 3 uploads and 10 AI chats a month, with no card. Loom's free Starter plan gives 25 videos, 5-minute recordings and 720p. OBS Studio is free and open source — there is no paid tier at all. ScreenStory is paid-only: a Month Pass is $19 and a Yearly Pass $89, and while you can trial all features free, payment details are asked before rendering. FocuSee is pricing not verified — no pricing page could be found, so check its site before you pay. None of the five was paid to be listed."
+     "a": "Three of the five are verified actually free, checked 27 Dec 2026. ScreenApp's free plan gives 2 transcriptions of recordings up to 45 minutes, 3 uploads and 10 AI chats a month, with no card. Loom's free Starter plan gives 25 videos, 5-minute recordings and 720p. OBS Studio is free and open source — there is no paid tier at all. ScreenStory is paid-only: a Month Pass and a Yearly Pass are both paid plans, and while you can trial all features free, payment details are asked before rendering. FocuSee is pricing not verified — no pricing page could be found, so check its site before you pay. None of the five was paid to be listed."
     },
     {
      "q": "Do I need to install anything?",
      "a": "Not for the first two. ScreenApp works directly in your browser, with a Chrome extension and mobile apps if you prefer them. Loom also records from the browser and from its desktop app. OBS Studio, ScreenStory and FocuSee are downloads: OBS Studio installs on Windows, Mac and Linux; ScreenStory is Mac only, with a Windows version still being worked on; FocuSee runs on Windows and Mac. If you are on a computer you do not own, start with ScreenApp or Loom in the browser. If you record often, a downloaded recorder like OBS Studio is worth the one-time setup."
     }
-   ]
+   ],
+   "text_hash": "f85c6acdb6706472"
   },
   {
    "slug": "remove-noise-from-audio",
@@ -338,7 +341,7 @@
    "date_published": "2026-12-27",
    "last_updated": "2026-12-27",
    "verified_five_checked": "2026-12-27",
-   "verified_five_fingerprint": "https://noiseremoval.net|https://podcast.adobe.com/enhance|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai",
+   "verified_five_fingerprint": "https://noiseremoval.net|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai|https://podcast.adobe.com/enhance",
    "short_answer": "Use Noiseremoval.net — upload your audio or video and the AI takes the background noise out in one click. It is actually free, checked 27 Dec 2026: files up to 500 MB and 5 minutes, no sign-up, no watermark. Adobe Podcast Enhance cleans voice recordings up to studio quality from a free Adobe account. Audo AI removes noise and echo in the browser with no sign-up, free for the first minute a few times a day. Voice Cleaner AI removes background noise, echo and hum from audio and video in the browser, free with usage limits. CrystalSound is the live-call choice: it strips noise from your mic in real time on any call app, with a free Starter plan after a 7-day trial. All five are verified actually free, checked 27 Dec 2026.",
    "faq": [
     {
@@ -347,13 +350,14 @@
     },
     {
      "q": "Are these tools really free?",
-     "a": "Yes — all five are verified actually free, checked 27 Dec 2026, which is why this guide says free tools. Noiseremoval.net is free up to 500 MB and 5 minutes per file, no sign-up, no watermark. Adobe Podcast Enhance works from a free Adobe account; the Firefly Pro plan only raises the limits. Audo AI is free for the first minute of noise removal a few times a day, with no sign-up, and longer files are pay-as-you-go from $5. Voice Cleaner AI gives free access with usage limits — sign in to see your credits. CrystalSound gives a free Starter plan after a 7-day Premium trial, with no charge on downgrade. None of the five was paid to be listed."
+     "a": "Yes — all five are verified actually free, checked 27 Dec 2026, which is why this guide says free tools. Noiseremoval.net is free up to 500 MB and 5 minutes per file, no sign-up, no watermark. Adobe Podcast Enhance works from a free Adobe account; the Firefly Pro plan only raises the limits. Audo AI is free for the first minute of noise removal a few times a day, with no sign-up, and longer files are pay-as-you-go. Voice Cleaner AI gives free access with usage limits — sign in to see your credits. CrystalSound gives a free Starter plan after a 7-day Premium trial, with no charge on downgrade. None of the five was paid to be listed."
     },
     {
      "q": "Will it change how my voice sounds?",
      "a": "The file cleaners are built to remove the noise, not your voice. Noiseremoval.net says it removes the noise around your voice and leaves the voice itself as it was recorded, and it works best on speech — podcasts, voiceovers, interviews and classes. Audo AI cleans the voice and balances it, and its own FAQ says uploads are deleted after 24 hours. Adobe Podcast Enhance is the strongest change: it rebuilds the voice to sound studio-recorded, so use its strength setting to keep a natural sound. Voice Cleaner AI lets you pick the noise type and content type before it cleans. Whatever tool you use, listen to the cleaned version before you download it — and if the noise is music or a second voice talking over you, these tools will struggle; that is a different job."
     }
-   ]
+   ],
+   "text_hash": "7ff4b9189b3e9d77"
   }
  ],
  "note": "Hand-written text only. The tool list is NEVER stored here — guides render their Verified-5 live from search(query). verified_five_fingerprint / verified_five_checked / last_updated are written by build_guides.py. aliases: extra discovery strings (niche-tile queries) that link to this guide; the guide always renders its canonical query."

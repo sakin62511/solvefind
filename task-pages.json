@@ -22,7 +22,7 @@
    "query": "Remove image background",
    "slug": "remove-background",
    "title": "Remove image background — 5 verified tools | SolveFind",
-   "verified_five_fingerprint": "https://removebg.com|https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/"
+   "verified_five_fingerprint": "https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/|https://objectremover.com/"
   },
   {
    "category": "business",
@@ -32,7 +32,7 @@
    "query": "Make a CV / resume",
    "slug": "cv-resume",
    "title": "Make a CV / resume — 5 verified free tools | SolveFind",
-   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://rezi.ai"
+   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://aicoverlettercreator.com"
   },
   {
    "category": "research",
@@ -71,8 +71,8 @@
    "kind": "task",
    "query": "Find a free CRM",
    "slug": "free-crm",
-   "title": "Find a free CRM — 5 verified tools | SolveFind",
-   "verified_five_fingerprint": "https://attio.com|https://engagebay.com|https://streak.com/ai|https://hubspot.com|https://close.com"
+   "title": "Find a free CRM — 4 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://hubspot.com|https://attio.com|https://engagebay.com|https://streak.com/ai"
   },
   {
    "category": "email",
@@ -102,7 +102,7 @@
    "query": "Website problem",
    "slug": "category-website",
    "title": "Website development — verified tools | SolveFind",
-   "verified_five_fingerprint": "https://cursor.com/|https://github.com/features/copilot|https://devin.ai/desktop|https://jules.google/|https://docs.tabnine.com/main"
+   "verified_five_fingerprint": "https://cursor.com/|https://github.com/features/copilot|https://devin.ai/desktop|https://docs.tabnine.com/main|https://v0.app/"
   },
   {
    "category": "video",
@@ -122,7 +122,7 @@
    "query": "Design problem",
    "slug": "category-design",
    "title": "Graphic design — verified tools | SolveFind",
-   "verified_five_fingerprint": "https://removebg.com|https://pixlr.com/|https://www.fotor.com/|https://flair.ai/|https://pebblely.com/"
+   "verified_five_fingerprint": "https://pixlr.com/|https://www.fotor.com/|https://flair.ai/|https://pebblely.com/|https://claid.ai/"
   },
   {
    "category": "research",
@@ -132,7 +132,7 @@
    "query": "Research problem",
    "slug": "category-research",
    "title": "Research — verified tools | SolveFind",
-   "verified_five_fingerprint": "https://www.perplexity.ai/|https://you.com/|https://openai.com/index/introducing-deep-research/|https://www.researchgate.net/|https://matrices.app/"
+   "verified_five_fingerprint": "https://www.perplexity.ai/|https://you.com/|https://openai.com/index/introducing-deep-research/|https://www.researchgate.net/|https://www.adept.ai/"
   },
   {
    "slug": "write-a-cover-letter",
@@ -172,7 +172,7 @@
    "category": "audio",
    "kind": "task",
    "date_published": "2026-12-27",
-   "verified_five_fingerprint": "https://noiseremoval.net|https://podcast.adobe.com/enhance|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai"
+   "verified_five_fingerprint": "https://noiseremoval.net|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai|https://podcast.adobe.com/enhance"
   }
  ]
 }
