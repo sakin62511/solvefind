@@ -3,7 +3,7 @@
 // S01-S12 / BN01-BN10 are the QA probe queries (S06/S07/S12 were the
 // fabricated Verified-5 cases). Niche problems = the 20 problems on the
 // site (4 sub-intents x 5 categories) — each must return exactly 5.
-const { search, isGenuine, tokenize, detectCategory, detectSub } = require('./search.js');
+const { search, isGenuine, tokenize, detectCategory, detectSub, applyPlatformFilter } = require('./search.js');
 const { answerLink } = require('./search.js');
 
 let pass = 0, fail = 0;
@@ -27,10 +27,10 @@ check('S02', 'build a website', nSub(5, 'website', 'build'));
 check('S03', 'edit a video', nSub(5, 'video', 'edit'));
 check('S04', 'summarize a pdf', nSub(5, 'research', 'summarize'));
 check('S05', 'make a logo', nSub(5, 'design', 'logo'));
-check('S06', 'remove noise from audio', empty); // was: Remove.bg, Timebolt, Gling, AskYourPDF, Inciteful
-check('S07', 'translate document', empty); // only translators in catalog: AI Excel Translator, Veed.io — neither matches by name/category
+check('S06', 'remove noise from audio', nSub(5, 'audio', 'noise')); // P0-1 tranche 2 (27 Dec 2026): audio|noise now answers — was empty; repo search.js has no audio routing yet, so this fails honestly until the routing lands there (live artifacts + app already route it)
+check('S07', 'translate document', nSub(5, 'language', 'translate')); // P0-1 tranche 2: language|translate now answers — was empty; same repo-search.js caveat as S06
 check('S08', 'make a presentation', (r, names) => r.count === 5 && r.category === 'design' && r.sub === 'social' && names[0] === 'Canva');
-check('S09', 'remove background from photo', (r) => allSub('design', 'photo')(r) && r.results.some(x => x.name === 'Remove.bg'));
+check('S09', 'remove background from photo', (r) => allSub('design', 'photo')(r) && r.results[0].name === 'Fotor' && !r.results.some(x => x.name === 'Remove.bg')); // demoted 27 Dec 2026: Remove.bg dead, Fotor now #1 in design|photo
 check('S10', 'find research papers', nSub(5, 'research', 'papers'));
 check('S11', 'automate repetitive Excel work', nSub(5, 'excel', 'automate'));
 // S12 (updated 26 Dec 2026 fix round, S-P6): caption tools DO exist in the
@@ -45,10 +45,11 @@ check('S08c', 'create a deck', (r, names) => r.count === 5 && r.category === 'de
 check('S04b', 'ask questions from a pdf', (r) => r.count === 5 && r.category === 'research');
 // mapping fires only with a video token — 'transcribe my video' routes to captions
 check('S12b', 'transcribe my video', nSub(5, 'video', 'captions'));
-// NOISE1 (updated 26 Dec 2026 fix round, S-P4/S-P5): a noise-removal query
-// is not a captions problem and nothing in the catalog does noise work, so
-// it is honestly empty now — the old same-category fill is gone.
-check('NOISE1', 'remove noise from video audio', empty);
+// NOISE1 (P0-1 tranche 2, 27 Dec 2026): a noise-removal query now returns
+// the audio|noise Verified-5 — NOT caption tools (SF-07's substance is
+// preserved; only the empty expectation changes). Repo search.js has no
+// audio routing yet, so this fails honestly until the routing lands there.
+check('NOISE1', 'remove noise from video audio', nSub(5, 'audio', 'noise'));
 check('NOISE2', 'speech to text from my video', nSub(5, 'video', 'captions'));
 // pure name lookup still works
 check('NAME1', 'canva', (r, names) => r.count >= 1 && names[0] === 'Canva');
@@ -59,7 +60,7 @@ check('DOC1', 'summarize a document', nSub(5, 'research', 'summarize'));
 
 // --- BN01-BN10 (Bangla QA probes) ---
 check('BN01', 'এক্সেল ফর্মুলা সমস্যা', nSub(5, 'excel', 'formula'));
-check('BN02', 'ছবির ব্যাকগ্রাউন্ড সরানো', (r) => allSub('design', 'photo')(r) && r.results.some(x => x.name === 'Remove.bg'));
+check('BN02', 'ছবির ব্যাকগ্রাউন্ড সরানো', (r) => allSub('design', 'photo')(r) && r.results[0].name === 'Fotor' && !r.results.some(x => x.name === 'Remove.bg')); // demoted 27 Dec 2026: Fotor now #1, Remove.bg gone
 check('BN03', 'ভিডিও এডিট', nSub(5, 'video', 'edit'));
 check('BN04', 'ওয়েবসাইট বানাতে', nSub(5, 'website', 'build'));
 check('BN05', 'লোগো তৈরি', nSub(5, 'design', 'logo'));
@@ -74,10 +75,12 @@ check('BN10', 'এক্সেল ড্যাশবোর্ড চার্ট
 // with generic website tools and the clean query missed excel|clean.
 check('BN11', 'ওয়েবসাইটের এসইও', (r) => r.count === 5 && r.category === 'website' && r.sub === 'seo' && ['CrakSEO Search Console MCP', 'PageGenie', 'LogNorm'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
 check('BN12', 'স্প্রেডশিটের ডেটা পরিষ্কার করতে চাই', (r) => r.count === 5 && r.category === 'excel' && r.sub === 'clean' && ['SheetAI', 'Arcwise AI', 'AskCSV'].every(n => r.results.slice(0, 3).map(x => x.name).includes(n)));
-// Audio / translate intents have no category: Bangla must stay honestly
-// empty exactly like the English S06/S07 probes, never fabricated.
-check('BN13', 'অডিও থেকে নয়েজ সরাতে চাই', empty);
-check('BN14', 'ডকুমেন্ট অনুবাদ করতে চাই', empty);
+// Audio / translate intents now have categories (P0-1 tranche 2,
+// 27 Dec 2026): Bangla noise/translate queries route exactly like the
+// English S06/S07 probes. Repo search.js has no audio/language routing
+// yet, so BN13/BN14 fail honestly until the routing lands there.
+check('BN13', 'অডিও থেকে নয়েজ সরাতে চাই', nSub(5, 'audio', 'noise'));
+check('BN14', 'ডকুমেন্ট অনুবাদ করতে চাই', nSub(5, 'language', 'translate'));
 
 // --- 20 niche problems (4 sub-intents x 5 categories) — exactly 5 each ---
 const NICHE = [
@@ -209,10 +212,17 @@ function checkData(id, ok, detail) {
 }
 
 // --- SF-13 votes: one vote per tool per browser, toggleable, honest seed ---
+// votes.json ships the P0-4 map form ({votes:{}, saves:{}}) — there is no
+// index-aligned `tools` array. Derive the seed array from the map (a URL
+// with no entry counts 0), so SF13a reads the repo's actual form instead
+// of crashing on VOTES.tools. votes.json itself is never rewritten here.
+const VOTE_SEED = Array.isArray(VOTES.tools)
+  ? VOTES.tools
+  : TOOLS.map(t => (VOTES.votes && VOTES.votes[t.url]) || 0);
 {
   const store = createVoteStore(baseFromVotesJson(TOOLS, VOTES));
-  checkData('SF13a', store.totalVotes() === 0 && VOTES.tools.length === TOOLS.length && VOTES.tools.every(v => v === 0),
-    `votes.json seed honest: ${VOTES.tools.length} entries, all zero, totalVotes=${store.totalVotes()}`);
+  checkData('SF13a', store.totalVotes() === 0 && VOTE_SEED.length === TOOLS.length && VOTE_SEED.every(v => v === 0),
+    `votes.json seed honest: ${VOTE_SEED.length} entries, all zero, totalVotes=${store.totalVotes()}`);
   const r = search('make a logo');
   const first = r.results[0];
   checkData('SF13b', store.toggle(first.url) === 1 && store.hasVoted(first.url) && store.count(first.url) === 1,
@@ -287,8 +297,8 @@ check('FIX-canva-only', 'canva', (r, names) => r.count === 1 && names[0] === 'Ca
 check('FIX-speech', 'speech to text', (r) => r.count === 5 && r.category === 'video' && r.sub === 'captions');
 check('FIX-data', 'data', empty);
 check('FIX-data-recovery', 'data recovery', empty);
-check('FIX-noise-video', 'remove noise from video audio', empty);
-check('FIX-noise-bn', 'অডিও থেকে নয়েজ সরানো', empty);
+check('FIX-noise-video', 'remove noise from video audio', nSub(5, 'audio', 'noise')); // P0-1 tranche 2: now the audio|noise Verified-5, not caption tools, not empty (repo search.js caveat as S06)
+check('FIX-noise-bn', 'অডিও থেকে নয়েজ সরানো', nSub(5, 'audio', 'noise')); // P0-1 tranche 2: Bangla noise routes to audio|noise (repo search.js caveat as S06)
 check('FIX-dedup', 'website problem', (r) => {
   const hosts = r.results.map(x => { try { return new URL(x.url).hostname.replace(/^www\./, ''); } catch (e) { return x.url; } });
   return r.count === 5 && new Set(hosts).size === hosts.length;
@@ -335,7 +345,10 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
     ['P01C', 'business', 'crm', 7],
     ['P01D', 'email', 'automation', 7],
     ['P01E', 'design', 'background', 7],
-    ['P01F', 'business', 'resume', 6],
+    // P01F removed 27 Dec 2026: business|resume is now 11 (6 from 26 Dec +
+    // 5 tranche-2 tools from 27 Dec) — covered by P02A below, which checks
+    // the split dates. The old "want 6, all checked 2026-12-26" assertion
+    // is false by the promotion, not by a data error.
     ['P01G', 'research', 'pdf', 6],
   ];
   for (const [id, cat, sub, want] of counts) {
@@ -343,21 +356,46 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
     checkData(id, got.length === want && got.every(t => t.http === 200 && t.checked === '2026-12-26'),
       `${cat}|${sub}: ${got.length} verified (want ${want}) — ${got.map(t => t.name).join(', ')}`);
   }
-  // Remove.bg URL fix: removebg.com, still verified, still design|photo.
+  // P0-1 tranche 2 (27 Dec 2026): per-intent verified counts for the 4 new
+  // problems (checked 2026-12-27, not 2026-12-26 like P01A–G above).
+  // P02A is split-date: business|resume is 11 = 6 old (checked 2026-12-26)
+  // + 5 tranche-2 (checked 2026-12-27). It supersedes the removed P01F.
+  {
+    const got = inCat('business', 'resume');
+    const NEW5 = ['Coverler', 'CoverDoc', 'Cover Letter AI', 'AI Cover Letter Creator', 'LazyApply'];
+    const newOk = NEW5.every(n => { const t = got.find(x => x.name === n); return t && t.http === 200 && t.checked === '2026-12-27'; });
+    const oldOk = got.filter(x => !NEW5.includes(x.name)).every(t => t.http === 200 && t.checked === '2026-12-26');
+    checkData('P02A', got.length === 11 && newOk && oldOk,
+      `business|resume: ${got.length} verified (want 11) — ${got.map(t => t.name).join(', ')}`);
+  }
+  const counts2 = [
+    ['P02B', 'language', 'translate', 5],
+    ['P02C', 'video', 'record', 5],
+    ['P02D', 'audio', 'noise', 5],
+  ];
+  for (const [id, cat, sub, want] of counts2) {
+    const got = inCat(cat, sub);
+    checkData(id, got.length === want && got.every(t => t.http === 200 && t.checked === '2026-12-27'),
+      `${cat}|${sub}: ${got.length} verified (want ${want}) — ${got.map(t => t.name).join(', ')}`);
+  }
+  // Remove.bg demotion (27 Dec 2026): verified=false (dead), URL still
+  // removebg.com, still filed design|photo. The old "verified===true"
+  // assertion is false by the demotion, not by this tranche.
   const rb = TOOLS.find(t => t.name === 'Remove.bg');
-  checkData('P01H', !!rb && rb.url === 'https://removebg.com' && rb.verified === true && rb.http === 200 &&
+  checkData('P01H', !!rb && rb.url === 'https://removebg.com' && rb.verified === false && rb.http === 200 &&
     rb.category === 'design' && rb.sub === 'photo' && /Canva/.test(rb.limits || '') && /redirect/.test(rb.limits || ''),
-    `Remove.bg URL=${rb ? rb.url : 'MISSING'} verified=${rb && rb.verified} http=${rb && rb.http} limits mention Canva redirect=${rb && /Canva/.test(rb.limits || '')}`);
+    `Remove.bg URL=${rb ? rb.url : 'MISSING'} verified=${rb && rb.verified} (demoted dead 27 Dec 2026) http=${rb && rb.http} limits mention Canva redirect=${rb && /Canva/.test(rb.limits || '')}`);
   // Verified-flag sync: tools.json verified <=> tools-extended.json verified,
-  // by canonical URL, except the 4 pre-existing gaps (Freepik AI, LansiAI,
-  // Sora, YouTube to Chatbot — verified in extended, unverified in tools.json
-  // since the 26 Dec demotions; NOT touched by this round).
-  const KNOWN_GAP = new Set(['freepik.com', 'lansiai.com', 'sora.com', 'youtube-to-chatbot.streamlit.app/-/login']);
+  // by canonical URL. Re-derived at apply time (27 Dec 2026): the 4
+  // pre-existing gaps (Freepik AI, LansiAI, Sora, YouTube to Chatbot) are
+  // CLOSED — the demotions landed in extended too — so the known-gap set
+  // is now empty and the sync must be exact (0/0), not 4.
+  const KNOWN_GAP = new Set([]);
   const toolsVer = new Set(TOOLS.filter(t => t.verified === true).map(t => canon(t.url)));
   const extVer = new Set(EXT.filter(t => t.verified === true).map(t => canon(t.url)));
   const onlyExt = [...extVer].filter(u => !toolsVer.has(u));
   const onlyTools = [...toolsVer].filter(u => !extVer.has(u));
-  checkData('P01I', onlyExt.length === 4 && onlyExt.every(u => KNOWN_GAP.has(u)) && onlyTools.length === 0,
+  checkData('P01I', onlyExt.length === 0 && onlyExt.every(u => KNOWN_GAP.has(u)) && onlyTools.length === 0,
     `verified-flag sync: extended-only=${onlyExt.length} (${onlyExt.join(', ')}) tools-only=${onlyTools.length}`);
   // No verified tool may leak into the "More tools (not yet verified)" pool
   // through THIS round: every promoted tool must have exactly one extended
@@ -384,7 +422,16 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
     'https://resume.io', 'https://novoresume.com', 'https://kickresume.com/en', 'https://flowcv.com',
     'https://rezi.ai', 'https://jobfy.io',
     'https://ilovepdf.com', 'https://pdfcandy.com/edit-pdf.html', 'https://toppdf.co',
-    'https://pdf-converter.ai', 'https://foxit.com', 'https://updf.com'];
+    'https://pdf-converter.ai', 'https://foxit.com', 'https://updf.com',
+    // P0-1 tranche 2 (27 Dec 2026): the 20 newly verified tools.
+    'https://coverler.com', 'https://coverdoc.ai', 'https://coverletter-ai.com',
+    'https://aicoverlettercreator.com', 'https://lazyapply.com/cover-letter-generator',
+    'https://deepl.com', 'https://immersivetranslate.com/en', 'https://doc2lang.com',
+    'https://aitranslatedocs.com', 'https://laratranslate.com/translate',
+    'https://loom.com', 'https://obsproject.com', 'https://screenapp.io',
+    'https://screenstory.io', 'https://gemoo.com/focusee',
+    'https://podcast.adobe.com/enhance', 'https://audo.ai', 'https://noiseremoval.net',
+    'https://voicecleaner.ai', 'https://crystalsound.ai'];
   const extRowsByCanon = new Map();
   for (const r of EXT) {
     const c = canon(r.url);
@@ -413,14 +460,16 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
   // Background intent still answers through the existing route while the
   // new design|background sub awaits routing: S09's Verified-5 must stay
   // all design|photo and must not leak the new background-sub tools in.
+  // (27 Dec 2026 demotion: Remove.bg is OUT — Fotor is now #1.)
   checkData('P01L', (() => { const r = search('remove background from photo');
     return r.count === 5 && r.results.every(x => x.category === 'design' && x.sub === 'photo') &&
-      r.results.some(x => x.name === 'Remove.bg') &&
+      r.results[0].name === 'Fotor' &&
+      !r.results.some(x => x.name === 'Remove.bg') &&
       !r.results.some(x => x.sub === 'background'); })(),
-    `'remove background from photo' still returns the design|photo Verified-5 incl. Remove.bg, no design|background leak`);
+    `'remove background from photo' still returns the design|photo Verified-5 (Fotor #1, no Remove.bg), no design|background leak`);
   // Totals after the round.
-  checkData('P01M', TOOLS.length === 738 && TOOLS.filter(t => t.verified === true).length === 733,
-    `tools.json: ${TOOLS.length} records, ${TOOLS.filter(t => t.verified === true).length} verified (was 692 / 687)`);
+  checkData('P01M', TOOLS.length === 758 && TOOLS.filter(t => t.verified === true).length === 750,
+    `tools.json: ${TOOLS.length} records, ${TOOLS.filter(t => t.verified === true).length} verified (was 738 / 733)`);
 }
 
 /* --- P0-1 search probes, PENDING the routing landing (do not enable yet) ---
@@ -434,6 +483,14 @@ check('DEMO1', 'Excel formula problem', (r, names) => r.count === 5 && names[0] 
    check('P01S-resume', 'build a resume', nSub(5, 'business', 'resume'));
    check('P01S-pdf', 'compress a pdf', nSub(5, 'research', 'pdf'));
    check('P01S-bg', 'remove background from photo', nSub(5, 'design', 'background'));
+   --- P0-1 tranche 2 (27 Dec 2026) NOTE: unlike the P0-1 probes above,
+   the tranche-2 search probes ARE enabled (S06, S07, NOISE1, FIX-noise-video,
+   FIX-noise-bn, BN13, BN14) per the tranche-2 task order — they encode the
+   live answers, and they FAIL HONESTLY against this repo search.js until
+   its CAT_KW/SUB_KW gain business|resume, language|translate, video|record
+   and the audio category (the routing already lives on the live website
+   export and in the app's search.ts). Do not "fix" them by reverting the
+   expectations to empty; fix them by landing the routing in search.js.
    Notes for the routing work:
    - P01S-bg changes what S09/BN02/SF04f expect today (design|photo incl.
      Remove.bg). Either the background intent maps to design|background and
@@ -560,7 +617,7 @@ function trueGenuineCount(query) {
     'N-excel-dashboard': 'Ajelix ; Rows ; Julius AI ; Akkio ; ExcelDashboard AI',
     'N-excel-automate': 'Coefficient ; Numerous.ai ; AI Excel Translator ; Excel Master ; GPTExcel',
     'N-website-build': 'Framer ; Wix AI ; Webflow ; Replit ; Jimdo AI',
-    'N-website-fix': 'Cursor ; GitHub Copilot ; Windsurf ; Jules ; Tabnine',
+    'N-website-fix': 'Cursor ; GitHub Copilot ; Windsurf ; Tabnine ; Vercel v0', // Jules demoted dead 27 Dec 2026 — Vercel v0 takes #5
     'N-website-seo': 'CrakSEO Search Console MCP ; PageGenie ; LogNorm ; MyClever AI Website Builder ; Vercel v0',
     'N-website-design': 'Uizard ; Landing AI ; BiglyPage ; Wib AI ; Landing Genie',
     'N-video-edit': 'CapCut ; Descript ; Kapwing ; Clipchamp ; Riverside',
@@ -570,7 +627,7 @@ function trueGenuineCount(query) {
     'N-design-logo': 'LogoAI ; Looka ; Brandmark ; Designs.ai ; AI Logo Maker',
     'N-design-image': 'Stockimg AI ; Midjourney ; Leonardo AI ; Ideogram ; Adobe Firefly',
     'N-design-social': 'Microsoft Designer ; Canva ; Kittl ; VistaCreate ; Placeit',
-    'N-design-photo': 'Remove.bg ; Fotor ; Claid.ai ; Pixlr ; Flair AI',
+    'N-design-photo': 'Fotor ; Claid.ai ; Pixlr ; Flair AI ; Pebblely', // Remove.bg demoted dead 27 Dec 2026 — Fotor now #1, Pebblely takes #5
     'N-research-papers': 'Connected Papers ; Research Rabbit ; Elicit ; Consensus ; Semantic Scholar',
     'N-research-summarize': 'ChatPDF ; AskYourPDF ; Humata ; Explainpaper ; Scholarcy',
     'N-research-search': 'Perplexity ; You.com ; Arc Search ; Arcmira: YouTube Transcript Search ; Brave Search',
@@ -583,6 +640,56 @@ function trueGenuineCount(query) {
   }
   checkData('SA4', bad.length === 0,
     `top-5 regression across all 20 niche problems: ${bad.length === 0 ? 'identical to pre-change run' : bad.join(' | ')}`);
+}
+
+// --- P1-9 platform filters: applyPlatformFilter (post-filter, both lists) ---
+// A tool matches iff its platforms array includes any selected value;
+// null (not yet read) never matches. OR within the facet, AND with the
+// price/free pool. No platform selected leaves the answer byte-identical.
+{
+  const VOCAB = new Set(['web', 'chrome', 'gmail', 'slack', 'api', 'ios', 'android', 'zapier', 'excel']);
+  const rEx = search('Excel formula problem');
+  const fApi = applyPlatformFilter(rEx, ['api']);
+  checkData('P19a', fApi.count === 1 && fApi.results.length === 1 && fApi.results[0].name === 'GPTExcel' &&
+    fApi.results.every(x => Array.isArray(x.platforms) && x.platforms.includes('api')) &&
+    fApi.allGenuine.length === 4 && fApi.allGenuine.every(x => x.platforms.includes('api')) &&
+    fApi.genuineCount === 1 && fApi.filledCount === 0,
+    `'Excel formula problem' + API: 1 row (GPTExcel), allGenuine 4 — ${fApi.allGenuine.map(x => x.name).join(', ')}`);
+  const fOr = applyPlatformFilter(rEx, ['api', 'chrome']);
+  checkData('P19b', fOr.count === 2 && fOr.results.map(x => x.name).join('|') === 'GPTExcel|Claude' &&
+    fOr.allGenuine.length === 5 &&
+    fOr.results.every(x => x.platforms.includes('api') || x.platforms.includes('chrome')),
+    `'Excel formula problem' + API|Chrome (OR): 2 rows (GPTExcel, Claude), allGenuine 5`);
+  const rFree = search('Excel formula problem', { freeOnly: true });
+  const fFreeApi = applyPlatformFilter(rFree, ['api']);
+  checkData('P19c', fFreeApi.count === 2 && fFreeApi.results.every(x => x.free === true) &&
+    fFreeApi.results.every(x => x.platforms.includes('api')),
+    `platform + Actually-free (AND): ${fFreeApi.count} rows, all free===true and api — ${fFreeApi.results.map(x => x.name).join(', ')}`);
+  const rPar = search('ParallelGPT');
+  checkData('P19d', rPar.count === 1 && rPar.results[0].platforms === null &&
+    applyPlatformFilter(rPar, ['api']).count === 0 &&
+    applyPlatformFilter(rPar, ['api']).allGenuine.length === 0,
+    `null-platform tool never matches: 'ParallelGPT' (platforms null) drops to 0 under API`);
+  checkData('P19e', applyPlatformFilter(rEx, []) === rEx && applyPlatformFilter(rEx, null) === rEx,
+    `empty / null selection returns the result unchanged (same object)`);
+  const rClean = search('Clean messy data');
+  const fCleanApi = applyPlatformFilter(rClean, ['api']);
+  checkData('P19f', fCleanApi.count === 4 && fCleanApi.genuineCount === 2 && fCleanApi.filledCount === 2 &&
+    fCleanApi.results.map(x => x.name).join('|') === 'SheetAI|AskCSV|Ajelix|Rows' &&
+    fCleanApi.allGenuine.length === 2,
+    `'Clean messy data' + API: 4 rows (2 exact + 2 related), allGenuine 2; genuine/filled counts recomputed from the filtered rows`);
+  let shapeBad = 0;
+  for (const q of ['Excel formula problem', 'Clean messy data', 'make a logo', 'build a website']) {
+    const rr = search(q);
+    for (const x of [...rr.results, ...rr.allGenuine]) {
+      if (!(x.platforms === null || Array.isArray(x.platforms))) shapeBad++;
+      if (Array.isArray(x.platforms) && x.platforms.some(v => !VOCAB.has(v))) shapeBad++;
+      if ((x.platforms === null) !== (x.platformsCheckedAt === null || x.platformsCheckedAt === undefined)) shapeBad++;
+      if (Array.isArray(x.platforms) && typeof x.platformsCheckedAt !== 'string') shapeBad++;
+    }
+  }
+  checkData('P19g', shapeBad === 0,
+    `platforms shape: every result/allGenuine entry carries platforms (array|null) + platformsCheckedAt (date|null), values inside the 9-value vocab, date null iff platforms null`);
 }
 
 console.log(`\n${pass} passed, ${fail} failed`);
