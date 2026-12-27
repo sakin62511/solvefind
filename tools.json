@@ -11119,7 +11119,8 @@
   "pricingCheckedAt": null,
   "pricingUrl": null,
   "platforms": null,
-  "platformsCheckedAt": null
+  "platformsCheckedAt": null,
+  "releasedAt": "2022-04-26"
  },
  {
   "name": "Paperade",
@@ -12903,7 +12904,8 @@
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2025-02-02"
  },
  {
   "name": "Deno Deploy",
@@ -14095,7 +14097,8 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2025-05-20"
  },
  {
   "name": "Kagi",
@@ -15575,7 +15578,9 @@
   "pricingCheckedAt": null,
   "pricingUrl": null,
   "platforms": null,
-  "platformsCheckedAt": null
+  "platformsCheckedAt": null,
+  "releasedAt": "2008-05-23",
+  "country": "DE"
  },
  {
   "name": "Roboflow",
@@ -16878,12 +16883,20 @@
   "checked_at": "2026-12-26T03:22:13+06:00",
   "verified": true,
   "verified_via": "browser-fetch",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://chatgpt.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2022-11-30",
+  "priceFrom": {
+   "amount": 8,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://openai.com/chatgpt/pricing/"
+  }
  },
  {
   "name": "GPTExcel",
@@ -16907,13 +16920,21 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://gptexcel.uk/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2023-04",
+  "priceFrom": {
+   "amount": 19,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://gptexcel.uk/pricing"
+  }
  },
  {
   "name": "Numerous.ai",
@@ -17028,12 +17049,19 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://betteranalyst.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 20,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://betteranalyst.com/pricing"
+  }
  },
  {
   "name": "Rows",
@@ -17206,12 +17234,20 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://v0.app/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2023-10-11",
+  "priceFrom": {
+   "amount": 30,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://v0.app/pricing"
+  }
  },
  {
   "name": "Lovable",
@@ -17441,13 +17477,20 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://cursor.com/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 8,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://grok.com/help/account-and-billing/pricing"
+  }
  },
  {
   "name": "GitHub Copilot",
@@ -17471,13 +17514,21 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://github.com/features/copilot",
   "platforms": [
    "web",
    "chrome"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2022-06-21",
+  "priceFrom": {
+   "amount": 10,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://github.com/features/copilot"
+  }
  },
  {
   "name": "Replit",
@@ -17530,12 +17581,19 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://windsurf.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 20,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://devin.ai/pricing"
+  }
  },
  {
   "name": "Jimdo AI",
@@ -17764,12 +17822,19 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://www.capcut.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 19.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.capcut.com/pricing"
+  }
  },
  {
   "name": "Descript",
@@ -17793,13 +17858,20 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://www.descript.com/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 24,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.descript.com/pricing"
+  }
  },
  {
   "name": "Runway",
@@ -17944,12 +18016,21 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://www.kapwing.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2017-10",
+  "country": "US",
+  "priceFrom": {
+   "amount": 24,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.kapwing.com/pricing"
+  }
  },
  {
   "name": "Veed.io",
@@ -18093,12 +18174,20 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://animoto.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 19,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://animoto.com/account/purchase/personal_trial"
+  }
  },
  {
   "name": "Clipchamp",
@@ -18122,12 +18211,19 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://clipchamp.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 9.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  }
  },
  {
   "name": "Wisecut",
@@ -19066,12 +19162,20 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
-  "pricingUrl": null,
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://pixlr.com/pricing/",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "SG",
+  "priceFrom": {
+   "amount": 2.49,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://pixlr.com/pricing/"
+  }
  },
  {
   "name": "Fotor",
@@ -19095,14 +19199,23 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://www.fotor.com/pricing/",
   "platforms": [
    "web",
    "ios",
    "android"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2012-05",
+  "country": "CN",
+  "priceFrom": {
+   "amount": 10.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.fotor.com/pricing/"
+  }
  },
  {
   "name": "Khroma",
@@ -19303,13 +19416,20 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://flair.ai/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 15,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://app.flair.ai/pricing"
+  }
  },
  {
   "name": "Pebblely",
@@ -19333,12 +19453,21 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://pebblely.com/pricing/",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2023-01-04",
+  "country": "SG",
+  "priceFrom": {
+   "amount": 9,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://pebblely.com/pricing/"
+  }
  },
  {
   "name": "Claid.ai",
@@ -19362,13 +19491,20 @@
   "checked_at": "2026-12-26T02:48:07+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
-  "pricingUrl": null,
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://claid.ai/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 15,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://claid.ai/pricing"
+  }
  },
  {
   "name": "Let's Enhance",
@@ -19421,12 +19557,19 @@
   "checked_at": "2026-12-26T02:43:38+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://www.perplexity.ai/enterprise/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 20,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.perplexity.ai/hub/pricing"
+  }
  },
  {
   "name": "Elicit",
@@ -19748,7 +19891,10 @@
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2021-11",
+  "version": "4.7.1",
+  "country": "US"
  },
  {
   "name": "SciSpace",
@@ -20125,13 +20271,21 @@
   "checked_at": "2026-12-26T02:22:00+06:00",
   "verified": true,
   "verified_via": "browser-fetch",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://claude.ai/pricing",
   "platforms": [
    "web",
    "chrome"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2023-03-14",
+  "priceFrom": {
+   "amount": 20,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://claude.ai/pricing"
+  }
  },
  {
   "name": "Layla AI",
@@ -20160,7 +20314,8 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "DE"
  },
  {
   "name": "Tripplanner AI",
@@ -20189,7 +20344,8 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "DE"
  },
  {
   "name": "Aitinerary",
@@ -20213,12 +20369,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": null,
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "version": "1.0.1",
+  "priceFrom": {
+   "amount": 4.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://apps.apple.com/us/app/aitinerary-ai-trip-planner/id6769750783"
+  }
  },
  {
   "name": "Her Trip Planner",
@@ -20276,7 +20440,9 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2023-08-18",
+  "country": "US"
  },
  {
   "name": "Explra",
@@ -20334,7 +20500,8 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "GB"
  },
  {
   "name": "Mondly",
@@ -20358,14 +20525,24 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": null,
   "platforms": [
    "web",
    "ios",
    "android"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2014-05",
+  "version": "11.12.1",
+  "country": "RO",
+  "priceFrom": {
+   "amount": 9.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://apps.apple.com/us/app/mondly-learn-33-languages/id1475898829?mt=12"
+  }
  },
  {
   "name": "HelloTalk",
@@ -20389,14 +20566,23 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": null,
   "platforms": [
    "web",
    "ios",
    "android"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "version": "6.4.60",
+  "country": "CN",
+  "priceFrom": {
+   "amount": 12.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://apps.apple.com/us/app/hellotalk-language-learning/id557130558"
+  }
  },
  {
   "name": "Preply",
@@ -20450,14 +20636,23 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": null,
   "platforms": [
    "web",
    "ios",
    "android"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "version": "7.13.0",
+  "country": "IL",
+  "priceFrom": {
+   "amount": 19.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://apps.apple.com/us/app/langotalk-ai-language-tutor/id6449473489?platform=mac"
+  }
  },
  {
   "name": "LingoLooper",
@@ -20481,13 +20676,23 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": null,
   "platforms": [
    "ios",
    "android"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "releasedAt": "2024-03",
+  "version": "0.23.0",
+  "country": "SE",
+  "priceFrom": {
+   "amount": 14.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://apps.apple.com/us/app/lingolooper-language-learning/id1670913076"
+  }
  },
  {
   "name": "Lingvist",
@@ -20511,12 +20716,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://lingvist.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "EE",
+  "priceFrom": {
+   "amount": 9.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://lingvist.com/pricing"
+  }
  },
  {
   "name": "HubSpot",
@@ -20545,7 +20758,15 @@
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 7,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.hubspot.com/pricing/marketing"
+  }
  },
  {
   "name": "Close",
@@ -20569,13 +20790,21 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://close.com/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 19,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://close.com/pricing"
+  }
  },
  {
   "name": "Pipedrive",
@@ -20658,14 +20887,22 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://attio.com/pricing",
   "platforms": [
    "web",
    "slack",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "GB",
+  "priceFrom": {
+   "amount": 50,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://attio.com/pricing"
+  }
  },
  {
   "name": "EngageBay",
@@ -20689,12 +20926,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://engagebay.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 14.99,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.engagebay.com/pricing"
+  }
  },
  {
   "name": "Streak",
@@ -20718,13 +20963,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://streak.com/ai",
   "platforms": [
    "web",
    "gmail"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 59,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.streak.com/pricing"
+  }
  },
  {
   "name": "Mailchimp",
@@ -20748,12 +21000,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://mailchimp.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 13,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://mailchimp.com/pricing/"
+  }
  },
  {
   "name": "ActiveCampaign",
@@ -20777,12 +21037,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://activecampaign.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 19,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.activecampaign.com/pricing"
+  }
  },
  {
   "name": "MailerLite",
@@ -20806,13 +21074,21 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://mailerlite.com/pricing",
   "platforms": [
    "web",
    "zapier"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "LT",
+  "priceFrom": {
+   "amount": 12,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.mailerlite.com/pricing"
+  }
  },
  {
   "name": "GetResponse",
@@ -20836,12 +21112,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://getresponse.com/pricing",
   "platforms": [
    "web"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "PL",
+  "priceFrom": {
+   "amount": 19,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.getresponse.com/pricing"
+  }
  },
  {
   "name": "Klaviyo",
@@ -20865,13 +21149,21 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://klaviyo.com/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "country": "US",
+  "priceFrom": {
+   "amount": 20,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.klaviyo.com/pricing"
+  }
  },
  {
   "name": "Omnisend",
@@ -20924,13 +21216,20 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": "2026-12-26",
+  "pricingCheckedAt": "2026-12-27",
   "pricingUrl": "https://mailmodo.com/pricing",
   "platforms": [
    "web",
    "api"
   ],
-  "platformsCheckedAt": "2026-12-27"
+  "platformsCheckedAt": "2026-12-27",
+  "priceFrom": {
+   "amount": 149,
+   "currency": "USD",
+   "period": "month",
+   "readAt": "2026-12-27",
+   "readUrl": "https://www.mailmodo.com/pricing/"
+  }
  },
  {
   "name": "Erase.bg",

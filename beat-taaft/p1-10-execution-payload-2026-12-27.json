@@ -1,0 +1,812 @@
+{
+ "id": "p1-10-execution-payload-2026-12-27",
+ "date": "2026-12-27",
+ "action": "adminUpdateTool",
+ "gate": "GATED — admin passphrase unset; only the owner sets it (App Admin tab, first opening). Do NOT set a passphrase. Once the owner signs in, run these calls in any order with the session token replacing OWNER_PASSPHRASE_TOKEN. Each call is independent; a failed call changes nothing else.",
+ "calls": [
+  {
+   "tool": "activecampaign-ai",
+   "name": "ActiveCampaign",
+   "appId": 25512,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 25512,
+    "country": "US",
+    "priceFromAmount": 19,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.activecampaign.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "adept",
+   "name": "Adept",
+   "appId": 404,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 404,
+    "releasedAt": "2022-04-26"
+   },
+   "rendersImmediately": {
+    "releasedAt": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "aitinerary",
+   "name": "Aitinerary",
+   "appId": 20724,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 20724,
+    "version": "1.0.1"
+   },
+   "rendersImmediately": {
+    "version": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "animoto",
+   "name": "Animoto",
+   "appId": 646,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 646,
+    "country": "US",
+    "priceFromAmount": 19,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://animoto.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "attio",
+   "name": "Attio",
+   "appId": 17376,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 17376,
+    "country": "GB",
+    "priceFromAmount": 50,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://attio.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "chatgpt",
+   "name": "ChatGPT",
+   "appId": 605,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 605,
+    "releasedAt": "2022-11-30",
+    "priceFromAmount": 8,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://openai.com/chatgpt/pricing/"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "claid-ai",
+   "name": "Claid.ai",
+   "appId": 689,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 689,
+    "priceFromAmount": 15,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://claid.ai/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": false
+   },
+   "note": "priceFrom stored but NOT rendered on the app until a free/paid verdict stamps pricingCheckedAt (metadata-only calls do not stamp it)."
+  },
+  {
+   "tool": "claude",
+   "name": "Claude",
+   "appId": 715,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 715,
+    "releasedAt": "2023-03-14",
+    "priceFromAmount": 20,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://claude.ai/pricing"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "close",
+   "name": "Close",
+   "appId": 32086,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 32086,
+    "country": "US",
+    "priceFromAmount": 19,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://close.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "cursor",
+   "name": "Cursor (now Grok Build)",
+   "appId": 624,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 624,
+    "priceFromAmount": 8,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://grok.com/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "deep-research",
+   "name": "Deep Research (OpenAI)",
+   "appId": 466,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 466,
+    "releasedAt": "2025-02-02"
+   },
+   "rendersImmediately": {
+    "releasedAt": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "descript",
+   "name": "Descript",
+   "appId": 636,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 636,
+    "priceFromAmount": 24,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.descript.com/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "engagebay",
+   "name": "EngageBay",
+   "appId": 33058,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 33058,
+    "country": "US"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "flair-ai",
+   "name": "Flair AI",
+   "appId": 687,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 687,
+    "priceFromAmount": 15,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://app.flair.ai/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "formula-bot",
+   "name": "Better Analyst (formerly Formula Bot)",
+   "appId": 610,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 610,
+    "priceFromAmount": 20,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://betteranalyst.com/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "fotor",
+   "name": "Fotor",
+   "appId": 680,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 680,
+    "releasedAt": "2012-05",
+    "country": "CN"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "getresponse-fr",
+   "name": "GetResponse",
+   "appId": 17114,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 17114,
+    "country": "PL",
+    "priceFromAmount": 19,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.getresponse.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "github-copilot",
+   "name": "GitHub Copilot",
+   "appId": 625,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 625,
+    "releasedAt": "2022-06-21",
+    "priceFromAmount": 10,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://github.com/features/copilot"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "gptexcel",
+   "name": "GPTExcel",
+   "appId": 606,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 606,
+    "releasedAt": "2023-04",
+    "priceFromAmount": 19,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://gptexcel.uk/pricing"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "hellotalk",
+   "name": "HelloTalk",
+   "appId": 34619,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 34619,
+    "version": "6.4.60",
+    "country": "CN"
+   },
+   "rendersImmediately": {
+    "version": true,
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "hubspot-ai",
+   "name": "HubSpot",
+   "appId": 34139,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 34139,
+    "country": "US",
+    "priceFromAmount": 7,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.hubspot.com/pricing/marketing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom stored but NOT rendered on the app until a free/paid verdict stamps pricingCheckedAt (metadata-only calls do not stamp it)."
+  },
+  {
+   "tool": "jules",
+   "name": "Jules",
+   "appId": 507,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 507,
+    "releasedAt": "2025-05-20"
+   },
+   "rendersImmediately": {
+    "releasedAt": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "kapwing",
+   "name": "Kapwing",
+   "appId": 641,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 641,
+    "releasedAt": "2017-10",
+    "country": "US",
+    "priceFromAmount": 24,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.kapwing.com/pricing"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "klaviyo-ai",
+   "name": "Klaviyo",
+   "appId": 33110,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 33110,
+    "country": "US",
+    "priceFromAmount": 20,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.klaviyo.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "langotalk",
+   "name": "Langotalk",
+   "appId": 5676,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 5676,
+    "version": "7.13.0",
+    "country": "IL"
+   },
+   "rendersImmediately": {
+    "version": true,
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "layla-ai",
+   "name": "Layla AI",
+   "appId": 17385,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 17385,
+    "country": "DE"
+   },
+   "rendersImmediately": {
+    "country": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "lingolooper",
+   "name": "LingoLooper",
+   "appId": 11746,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 11746,
+    "releasedAt": "2024-03",
+    "version": "0.23.0",
+    "country": "SE"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "version": true,
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "lingvist",
+   "name": "Lingvist",
+   "appId": 33120,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 33120,
+    "country": "EE"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "mailchimp",
+   "name": "Mailchimp",
+   "appId": 33127,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 33127,
+    "country": "US",
+    "priceFromAmount": 13,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://mailchimp.com/pricing/"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "mailerlite",
+   "name": "MailerLite",
+   "appId": 32467,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 32467,
+    "country": "LT",
+    "priceFromAmount": 12,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.mailerlite.com/pricing"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "mailmodo-2-0-yc-s21",
+   "name": "Mailmodo",
+   "appId": 24788,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 24788,
+    "priceFromAmount": 149,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.mailmodo.com/pricing/"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "memrise",
+   "name": "Memrise",
+   "appId": 3920,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 3920,
+    "country": "GB"
+   },
+   "rendersImmediately": {
+    "country": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "mondly",
+   "name": "Mondly",
+   "appId": 34617,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 34617,
+    "releasedAt": "2014-05",
+    "version": "11.12.1",
+    "country": "RO"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "version": true,
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "pebblely",
+   "name": "Pebblely",
+   "appId": 688,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 688,
+    "releasedAt": "2023-01-04",
+    "country": "SG",
+    "priceFromAmount": 9,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://pebblely.com/pricing/"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "country": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "perplexity",
+   "name": "Perplexity",
+   "appId": 691,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 691,
+    "priceFromAmount": 20,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.perplexity.ai/hub/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "pixlr",
+   "name": "Pixlr",
+   "appId": 679,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 679,
+    "country": "SG"
+   },
+   "rendersImmediately": {
+    "country": true,
+    "priceFrom": false
+   },
+   "note": "priceFrom is a decimal — verified but UNSTORABLE in the app's INTEGER priceFromAmount column; website only until the decimal-support migration lands."
+  },
+  {
+   "tool": "researchgate",
+   "name": "ResearchGate",
+   "appId": 559,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 559,
+    "releasedAt": "2008-05-23",
+    "country": "DE"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "country": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "streak-ai",
+   "name": "Streak",
+   "appId": 12160,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 12160,
+    "priceFromAmount": 59,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://www.streak.com/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "tripetta",
+   "name": "Tripetta",
+   "appId": 21071,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 21071,
+    "releasedAt": "2023-08-18",
+    "country": "US"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "country": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "tripplanner-ai",
+   "name": "Tripplanner AI",
+   "appId": 15071,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 15071,
+    "country": "DE"
+   },
+   "rendersImmediately": {
+    "country": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "v0",
+   "name": "v0",
+   "appId": 616,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 616,
+    "releasedAt": "2023-10-11",
+    "priceFromAmount": 30,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://v0.app/pricing"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "windsurf",
+   "name": "Windsurf (now Devin Desktop)",
+   "appId": 627,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 627,
+    "priceFromAmount": 20,
+    "priceFromCurrency": "USD",
+    "priceFromPeriod": "month",
+    "pricingUrl": "https://devin.ai/pricing"
+   },
+   "rendersImmediately": {
+    "priceFrom": true
+   },
+   "note": ""
+  },
+  {
+   "tool": "you-com",
+   "name": "You.com",
+   "appId": 702,
+   "action": "adminUpdateTool",
+   "args": {
+    "token": "OWNER_PASSPHRASE_TOKEN",
+    "id": 702,
+    "releasedAt": "2021-11",
+    "version": "4.7.1",
+    "country": "US"
+   },
+   "rendersImmediately": {
+    "releasedAt": true,
+    "version": true,
+    "country": true
+   },
+   "note": ""
+  }
+ ],
+ "callsCount": 43,
+ "priceFromRendersImmediately": 23,
+ "priceFromStoredNotRendered": [
+  "claid-ai",
+  "hubspot-ai"
+ ],
+ "priceFromDecimalUnstorable": [
+  "aitinerary",
+  "engagebay",
+  "fotor",
+  "hellotalk",
+  "langotalk",
+  "lingolooper",
+  "lingvist",
+  "mondly",
+  "pixlr"
+ ]
+}

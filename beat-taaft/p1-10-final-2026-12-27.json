@@ -1,0 +1,2208 @@
+{
+ "id": "p1-10-final-2026-12-27",
+ "date": "2026-12-27",
+ "timezone": "Asia/Dhaka",
+ "scope": "49 tools in the 9 answered problems' Verified-5s (union of live app top-5s + website task-page fingerprints); draft's 45 minus Remove.bg (invisible on both surfaces) plus v0, Claid.ai, Adept, Langotalk, GetResponse.",
+ "gate": "adminUpdateTool is PASSPHRASE-GATED (probe 27 Dec ~22:30: 'Admin is locked to the owner of this app'). App execution is one-tap-ready only. Website side (tools.json + Space rebuild) is NOT gated and is executed separately.",
+ "yields": {
+  "tools": 49,
+  "verified": {
+   "priceFrom": 36,
+   "releasedAt": 16,
+   "version": 6,
+   "country": 25
+  },
+  "appApplicable": {
+   "priceFrom": 25,
+   "releasedAt": 16,
+   "version": 6,
+   "country": 25
+  },
+  "website": {
+   "priceFrom": 36,
+   "releasedAt": 16,
+   "version": 6,
+   "country": 25
+  },
+  "atLeastOneFieldVerified": 45,
+  "allFieldsNull": [
+   "ai-excel-translator",
+   "her-trip-planner",
+   "matrices",
+   "tabnine"
+  ],
+  "decimalsUnstorableInApp": [
+   "aitinerary 4.99",
+   "capcut 19.99",
+   "clipchamp 9.99",
+   "engagebay 14.99",
+   "fotor 10.99",
+   "hellotalk 12.99",
+   "langotalk 19.99",
+   "lingolooper 14.99",
+   "lingvist 9.99",
+   "mondly 9.99",
+   "pixlr 2.49"
+  ]
+ },
+ "methodAudit": {
+  "curl": 12,
+  "browser-open": 27,
+  "search-corroboration": 1,
+  "run-level": 9,
+  "worker-fetch": 0
+ },
+ "workerFetchFlags": [],
+ "nullClassification": {
+  "verified-absent": 63,
+  "unreachable": 2,
+  "year-only": 12,
+  "no-page": 36
+ },
+ "correctionsVsDraft": [
+  {
+   "slug": "activecampaign-ai",
+   "change": "releasedAt '2003' -> None",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "adept",
+   "change": "new record (no draft record)",
+   "verdict": "new"
+  },
+  {
+   "slug": "attio",
+   "change": "country None -> 'GB'",
+   "verdict": "confirmed"
+  },
+  {
+   "slug": "claid-ai",
+   "change": "new record (no draft record)",
+   "verdict": "changed"
+  },
+  {
+   "slug": "close",
+   "change": "releasedAt '2013' -> None; country None -> 'US'",
+   "verdict": "confirmed"
+  },
+  {
+   "slug": "engagebay",
+   "change": "country None -> 'US'",
+   "verdict": "confirmed"
+  },
+  {
+   "slug": "flair-ai",
+   "change": "priceFrom 10 -> 15",
+   "verdict": "changed"
+  },
+  {
+   "slug": "formula-bot",
+   "change": "releasedAt '2022-08' -> None",
+   "verdict": "corrected — priceFrom $20/mo confirmed; releasedAt 2022-08 REMOVED (downgraded to null). The month rested on third-party founder interviews, not a dated vendor source, which the strict evidence rule does not allow."
+  },
+  {
+   "slug": "getresponse-fr",
+   "change": "new record (no draft record)",
+   "verdict": "new"
+  },
+  {
+   "slug": "hellotalk",
+   "change": "releasedAt '2012' -> None; version None -> '6.4.60'",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "hubspot-ai",
+   "change": "releasedAt '2006' -> None",
+   "verdict": "confirmed"
+  },
+  {
+   "slug": "klaviyo-ai",
+   "change": "releasedAt '2013' -> None",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "langotalk",
+   "change": "new record (no draft record)",
+   "verdict": "new"
+  },
+  {
+   "slug": "lingvist",
+   "change": "releasedAt '2014' -> None",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "mailchimp",
+   "change": "releasedAt '2001' -> None",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "mailerlite",
+   "change": "releasedAt '2010' -> None",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "memrise",
+   "change": "releasedAt '2010' -> None",
+   "verdict": "changed"
+  },
+  {
+   "slug": "mondly",
+   "change": "version None -> '11.12.1'",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "pixlr",
+   "change": "releasedAt '2008' -> None; country None -> 'SG'",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "streak-ai",
+   "change": "releasedAt '2011' -> None",
+   "verdict": "confirmed"
+  },
+  {
+   "slug": "tripetta",
+   "change": "releasedAt '2023-08-17' -> '2023-08-18'",
+   "verdict": "corrected"
+  },
+  {
+   "slug": "v0",
+   "change": "new record (no draft record)",
+   "verdict": "new record (no draft record existed) — priceFrom $30/mo Plus, releasedAt 2023-10-11, version null, country null. Flag: the $30 price sits against a struck-through $90 and may be promotional."
+  },
+  {
+   "slug": "you-com",
+   "change": "releasedAt '2021-11-09' -> '2021-11'",
+   "verdict": "corrected"
+  }
+ ],
+ "records": [
+  {
+   "slug": "activecampaign-ai",
+   "name": "ActiveCampaign",
+   "url": "https://www.activecampaign.com/",
+   "category": "email",
+   "appId": 25512,
+   "priceFrom": {
+    "amount": 19,
+    "currency": "USD",
+    "method": "browser-open fallback (vendor pricing page renders no amounts — JS-driven; corroborated by 26 Dec 2026 vendor-page read and the vendor's official pricing catalog ac2024; VM egress dead)",
+    "note": "Starter $19/mo at 1,000 contacts, monthly billing; $15/mo billed annually; Plus $59/$49. No free plan, 14-day trial; price scales with contacts. NOTE: the vendor about-page FAQ says 'pricing starts at $15 for accounts with less than 1000 contacts' — that is the annual-billed figure; the monthly-billed starting price is $19.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.activecampaign.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor about page, live read today: 'With our headquarters in Chicago'.",
+    "readAt": "2026-12-27",
+    "source": "https://www.activecampaign.com/about"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today): 'ActiveCampaign was founded in 2003 by Jason VandeBoom.' Started as on-premise software; SaaS model in the early 2010s. Year 2003 recorded in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "adept",
+   "name": "Adept",
+   "url": "https://www.adept.ai/",
+   "category": "research",
+   "appId": 404,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "Vendor blog index, read live 2026-12-27: 'Introducing Adept — April 26, 2022 — David Luan'. First product ACT-1 announced on the same vendor blog 14 Sep 2022.",
+    "readAt": "2026-12-27",
+    "source": "https://www.adept.ai/",
+    "value": "2022-04-26"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "new",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no pricing page (adept.ai/pricing returns HTTP 404, confirmed 2026-12-27); site is now a blog only; no buyable paid plan — enterprise/agent pivot",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor (enterprise product, no public version)",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor country statement on the site (blog index only, read 2026-12-27); third-party says San Francisco, US — not a vendor source",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "ai-excel-translator",
+   "name": "AI Excel Translator",
+   "url": "https://aiexceltranslator.com/",
+   "category": "excel",
+   "appId": 1,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — all fields null, as in the draft. Homepage is live and was read in full today; it offers a free tool behind a Google sign-in and publishes no pricing, dates, version or country.",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no pricing page on vendor site (homepage read 2026-12-27 shows no pricing link or plan amounts). Crawler metadata 'Price: 0 to 29.99 USD' is not a vendor pricing page and is not usable as a priceFrom. Third-party $9.99/mo claims are not vendor-established.",
+     "class": "no-page"
+    },
+    "releasedAt": {
+     "reason": "no dated vendor source found; homepage carries no dates; no vendor about/blog page found; third-party claims launched 2025",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about page found",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "aitinerary",
+   "name": "Aitinerary",
+   "url": "https://aitinerary.ai",
+   "category": "trip",
+   "appId": 20724,
+   "priceFrom": {
+    "amount": 4.99,
+    "currency": "USD",
+    "method": "browser-open fallback (vendor site publishes no web pricing; US App Store listing read live 2026-12-27)",
+    "note": "DECIMAL — unstorable in the app's INTEGER price column. Do NOT round. AItinerary Plus Monthly $4.99; Yearly $29.99, Lifetime $79.99. Conflicting third-party claims (free / $19/mo Pro) exist; App Store figure used.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://apps.apple.com/us/app/aitinerary-ai-trip-planner/id6769750783"
+   },
+   "releasedAt": null,
+   "version": {
+    "note": "US App Store listing, read live 2026-12-27: Version 1.0.1, Aug 8. Seller: nadraoui ahmed.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/us/app/aitinerary-ai-trip-planner/id6769750783",
+    "value": "1.0.1"
+   },
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": true,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says Jan 2026; App Store shows v1.0.1 dated 7 Aug 2026 (version date, not first release)",
+     "class": "no-page"
+    },
+    "country": {
+     "reason": "App Store seller is an individual ('nadraoui ahmed'); no country stated",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "animoto",
+   "name": "Animoto",
+   "url": "https://animoto.com/",
+   "category": "video",
+   "appId": 646,
+   "priceFrom": {
+    "amount": 19,
+    "currency": "USD",
+    "method": "curl vendor checkout page (animoto.com/pricing is JS-rendered; price cards load client-side, no amounts in SSR HTML or __NEXT_DATA__)",
+    "note": "Basic $19/mo on MONTHLY billing (frequency: monthly, priceId 2996, vendor checkout page). Annual path: $108/yr = $9/mo billed annually (priceId 2997, /account/purchase/personal). Pro $29/mo monthly / $19 annual; Pro Plus $79/$39 per draft. HOLD RESOLVED: stale 19 Dec read replaced by a fresh 27 Dec vendor-checkout read — same figure, $19.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://animoto.com/account/purchase/personal_trial"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor about page JSON-LD Organization address: addressCountry USA, Las Vegas, NV (848 N. Rainbow Blvd #3017). Stronger than the draft's PR Newswire source ('based in New York City') — current vendor address is Las Vegas, NV, USA.",
+    "readAt": "2026-12-27",
+    "source": "https://animoto.com/about"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor product-launch source. Vendor about page JSON-LD gives company foundingDate 2006-08-01 (company founding, not the product launch); third-party says the product launched 2007. Year-only company date does not apply.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "attio",
+   "name": "Attio",
+   "url": "https://attio.com",
+   "category": "business",
+   "appId": 17376,
+   "priceFrom": {
+    "amount": 50,
+    "currency": "USD",
+    "method": "curl vendor pricing page",
+    "note": "Plus $50/mo per workspace incl. 1 seat on monthly billing; $40/mo billed annually; extra seats $44/$35. Pro $125/$100; Ultra $1,000/mo annual billing only. HOLD RESOLVED: stale 16 Dec read replaced by a fresh 27 Dec read — same figure, $50.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://attio.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "GB",
+    "name": "United Kingdom",
+    "note": "Vendor about page: 'Attio began in London'. London is in the United Kingdom. Draft had null; corrected on today's vendor-about read.",
+    "readAt": "2026-12-27",
+    "source": "https://attio.com/about"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says founded 2019 in London, public launch out of beta 2023",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "capcut",
+   "name": "CapCut",
+   "url": "https://www.capcut.com/",
+   "category": "video",
+   "appId": 635,
+   "priceFrom": {
+    "amount": 19.99,
+    "currency": "USD",
+    "method": "browser-open fallback (curl timed out, 000/0 bytes after 30s)",
+    "note": "Pro USD 19.99/month; Ultra USD 79/month; Team USD 28/month per seat (team plan excluded — seat minimum). DECIMAL — unstorable in the app's INTEGER price column. Page also offers a 7-day free trial of Pro.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.capcut.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source found; vendor about page unreachable today (curl timeout, browser.open 502 after 3 attempts); third-party says first released April 2020 (ByteDance)",
+     "class": "unreachable"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement found; vendor about page unreachable today (curl timeout, browser.open 502); third-party says ByteDance, Beijing, China",
+     "class": "unreachable"
+    }
+   }
+  },
+  {
+   "slug": "chatgpt",
+   "name": "ChatGPT",
+   "url": "https://chatgpt.com/",
+   "category": "excel",
+   "appId": 605,
+   "priceFrom": {
+    "amount": 8,
+    "currency": "USD",
+    "method": "browser-open fallback + search-evidence (vendor page amounts not rendered in fetch)",
+    "note": "Go $8/mo; Plus $20, Pro $100+. Today's direct vendor-page read renders plan names (Free/Go/Plus/Pro) but NO dollar amounts — the amounts load separately. $8 Go corroborated by third-party reads of the vendor page dated 13–24 Dec 2026 (toolresearcher 13 Dec, promptworkhq 17 Dec, datastudios/tierfacts 24 Dec), all within 7 days.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://openai.com/chatgpt/pricing/"
+   },
+   "releasedAt": {
+    "note": "OpenAI announcement page 'Introducing ChatGPT', published 30 Nov 2022. Today's fetched text carries the banner 'This post introduced ChatGPT in 2022' without a visible date line; the 30 Nov 2022 date is corroborated by multiple reads of the vendor announcement (e.g. aicost.tools, verified 12 Dec 2026: 'it carries the date 30 November 2022').",
+    "readAt": "2026-12-27",
+    "source": "https://openai.com/index/chatgpt/",
+    "value": "2022-11-30"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $8/mo Go and releasedAt 2022-11-30 both stand. Method note: today's vendor pricing page renders no amounts, so the price rests on the same search-evidence basis as the draft, refreshed to 13–24 Dec reads.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (openai.com/about/) states no country",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "claid-ai",
+   "name": "Claid.ai",
+   "url": "https://claid.ai/",
+   "category": "design",
+   "appId": 689,
+   "priceFrom": {
+    "amount": 15,
+    "currency": "USD",
+    "method": "browser-open fallback (curl timed out, 000/0 bytes; crawl renders plan names/credits but no dollar amounts — prices are JS-rendered) + search-evidence (vendor-page reads 5 Dec, 23 Dec and 26 Dec 2026: Essentials $15/mo monthly, $9/mo billed yearly; Pro $49/mo monthly, $35/mo billed yearly)",
+    "note": "Essentials $15/mo monthly billing (500 credits); $9/mo billed yearly. Pro $49/mo monthly (2,000 credits); $35/mo billed yearly. Business custom. Free trial: 50 credits + 50 API credits. Pricing page opens on the yearly view ('Save $120').",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://claid.ai/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "changed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor product-launch source found. Homepage (claid.ai, opened 2026-12-27) says only 'Building generative AI since 2018' / '8+ years building AI' — company-level, not a Claid launch date. Vendor terms are dated 10 Aug 2023 (per third-party reads) — a terms date, not a launch date. Third-party: LetsEnhance founded 2017/2018; Claid launch date not established.",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor (terms say only 'we will only make the current version of the Services available to you' — no version number)",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor terms (claid.ai/terms, opened 2026-12-27) name the contracting party as Lets Enhance Inc. with California governing law and Los Angeles arbitration venue — a governing-law/venue clause, not a company-country statement. No vendor about/footer country statement found. Third-party says HQ San Francisco, CA, US (PitchBook/CB Insights) — not vendor-established, so null stands.",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "claude",
+   "name": "Claude",
+   "url": "https://claude.ai",
+   "category": "excel",
+   "appId": 715,
+   "priceFrom": {
+    "amount": 20,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Pro $20/mo if billed monthly; $17/mo with annual subscription ($200 billed up front). Max $100, Ultra $200. Page rendered fully via browser-open (crawled 2026-12-27 15:53 UTC) — no 403 encountered by this read method; the draft's bot-wall note does not apply here.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://claude.ai/pricing"
+   },
+   "releasedAt": {
+    "note": "Anthropic announcement page metadata: 'Published: 2023-03-14T00:00:00.000Z'.",
+    "readAt": "2026-12-27",
+    "source": "https://www.anthropic.com/news/introducing-claude",
+    "value": "2023-03-14"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $20/mo and releasedAt 2023-03-14 both re-verified live; no change. Note: claude.ai/pricing was readable today, contrary to the draft's 403 expectation.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (anthropic.com/company) states no country",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "clipchamp",
+   "name": "Clipchamp",
+   "url": "https://clipchamp.com/en/",
+   "category": "video",
+   "appId": 647,
+   "priceFrom": {
+    "amount": 9.99,
+    "currency": "USD",
+    "method": "curl Microsoft compare page",
+    "note": "Microsoft 365 Personal $9.99/mo on monthly billing ($6.99 first month promo; $99.99/yr, $69.99 first year promo). Clipchamp Premium is bundled in Microsoft 365; there is NO Clipchamp-only plan — this is the MS365 bundle price, not a product-native price. If the Details block must show a product-native price, leave null. DECIMAL — 9.99 is unstorable in the app's INTEGER price column; do not round.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says founded 2013 in Brisbane, launched 2014; Microsoft acquired Sept 2021",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement; third-party says founded Brisbane, Australia",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "close",
+   "name": "Close",
+   "url": "https://close.com",
+   "category": "business",
+   "appId": 32086,
+   "priceFrom": {
+    "amount": 19,
+    "currency": "USD",
+    "method": "curl vendor pricing page",
+    "note": "Solo $19/mo on monthly billing; $9/mo billed annually; Essentials $49/$35, Growth $109/$99, Scale $149/$139. FAQ confirms: 'Billed monthly, the plans are $19, $49, $109, and $149.' Confirmed as in the draft.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://close.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor footer on the about page: '111 Congress Avenue, Suite 500 Austin, Texas 78701, United States'. Vendor-footer office address. Draft had null; corrected on today's vendor-footer read.",
+    "readAt": "2026-12-27",
+    "source": "https://close.com/about"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "year-only: vendor about page says 'In 2013, that internal tool became Close' and the key-facts table says Founded 2013 — no month. A year-only date does not apply under the YYYY-MM / YYYY-MM-DD rule; 2013 recorded here in the note only. Public release as Close.io January 2013 per third-party.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "cursor",
+   "name": "Cursor (now Grok Build)",
+   "url": "https://cursor.com/",
+   "category": "website",
+   "appId": 624,
+   "priceFrom": {
+    "amount": 8,
+    "currency": "USD",
+    "method": "browser-open fallback + search-evidence (grok.com/pricing renders no amounts in fetch)",
+    "note": "Plus $8/mo ($80/yr); Premium $30, Super $100, Ultra $200. Grok Build is sold as part of The X Subscription. Today's direct read of grok.com/pricing renders plan names (Limited/Basic/4x Plus...) but NO dollar amounts; the $8 Plus figure comes from Grok's own pricing help page (grok.com/help/account-and-billing/pricing: 'Plus | $8/mo | Base') and Grok's own docs pricing page (docs.grok.com/x-subscription/pricing, updated 2026-12-16), corroborated by third-party reads of grok.com/pricing dated 4–25 Dec 2026. Legacy Cursor Pro $20 exists for existing subscribers only and is not a price a new visitor can buy.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://grok.com/help/account-and-billing/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $8/mo stands, now sourced to Grok's own pricing help/docs pages rather than only third-party reads of grok.com/pricing. releasedAt/version/country remain null.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "vendor changelog (cursor.com/changelog, read 2026-12-27) renders feature entries with no dates and no versions; third-party says launched March 2023",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor (changelog renders no versions)",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement; third-party says San Francisco, US",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "deep-research",
+   "name": "Deep Research (OpenAI)",
+   "url": "https://openai.com/index/introducing-deep-research/",
+   "category": "research",
+   "appId": 466,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "OpenAI announcement page, 'February 2, 2025 Release — Today we're launching deep research in ChatGPT'. Live browser.open 2026-12-27 confirms the page and its update history (Feb 5 / Feb 25 / Apr 24 2025 updates; latest update Feb 10, 2026).",
+    "readAt": "2026-12-27",
+    "source": "https://openai.com/index/introducing-deep-research/",
+    "value": "2025-02-02"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "ChatGPT feature, no standalone paid plan; do not conflate with ChatGPT Go $8 or Pro $200",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (openai.com/about/) states no country",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "descript",
+   "name": "Descript",
+   "url": "https://www.descript.com/",
+   "category": "video",
+   "appId": 636,
+   "priceFrom": {
+    "amount": 24,
+    "currency": "USD",
+    "method": "browser-open fallback (curl timed out, 000/0 bytes) + search-evidence for the monthly toggle (vendor page opens on annual: Hobbyist $16, Creator $24, Business $50; monthly toggle shows Hobbyist $24, Creator $35, Business $65, corroborated by Dec 2026 reads of the vendor page incl. 27 Dec 2026)",
+    "note": "Hobbyist $24/mo on monthly billing; $16/mo billed annually ($192/yr). Creator $35 monthly / $24 annual; Business $65 monthly / $50 annual. Free plan $0.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.descript.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "vendor about page (descript.com/about, opened 2026-12-27) states no founding/launch date; third-party says founded December 2017",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (descript.com/about, opened 2026-12-27) states no country; third-party says HQ San Francisco, California, US",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "engagebay",
+   "name": "EngageBay",
+   "url": "https://www.engagebay.com/",
+   "category": "business",
+   "appId": 33058,
+   "priceFrom": {
+    "amount": 14.99,
+    "currency": "USD",
+    "method": "curl vendor pricing page",
+    "note": "Basic $14.99/mo per user on the MONTHLY tab (Growth $64.99, Pro $119.99). Yearly tab: Basic $13.79, Growth $59.79, Pro $110.39. Page meta description 'Paid plans from $12.74/month' refers to a longer-billing tier, not the monthly tab. DECIMAL — 14.99 is unstorable in the app's INTEGER price column; do not round. Confirmed as in the draft.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.engagebay.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor footer on the about page: 'EngageBay Inc., 1007 North Orange Street 4th Floor #180 Wilmington, DE 19801'. Vendor-footer corporate address, not a third-party claim. Draft had null; corrected on today's vendor-footer read. (Third-party notes Hyderabad, India operations; the vendor's own footer names the US corporation.)",
+    "readAt": "2026-12-27",
+    "source": "https://www.engagebay.com/about"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch announcement; third-party conflicts on founding year (2017 vs 2018); vendor spokesperson interview says Product Hunt launch 2017",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "flair-ai",
+   "name": "Flair AI",
+   "url": "https://flair.ai/",
+   "category": "design",
+   "appId": 687,
+   "priceFrom": {
+    "amount": 15,
+    "currency": "USD",
+    "method": "curl both vendor pricing pages (flair.ai/pricing and app.flair.ai/pricing)",
+    "note": "RESOLVED in favour of the in-app purchase surface: app.flair.ai/pricing (credit-based) — Starter $15/mo on monthly billing ($12/mo billed yearly), Pro $39/$31, Studio $99/$79, Scale $249/$199. The marketing page flair.ai/pricing shows Pro $8/mo with the 'Annual discount' toggle ON (aria-checked=true), i.e. $8 is the annual-billed figure; its 'Get Pro' CTA links to app.flair.ai?subscription=pro, where Pro costs $39/mo monthly — so the marketing page's $8 (and the draft's $10 monthly) is NOT the buyable price. Lowest paid plan a new visitor can actually buy is Starter $15/mo monthly on the app surface.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://app.flair.ai/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "changed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; conflicting third-party: founded/launched 2022 vs founder interview 'We launched in 2023'",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "flair.ai/about returns 404; third-party sources conflict (New York vs San Francisco); no vendor about-page country statement",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "formula-bot",
+   "name": "Better Analyst (formerly Formula Bot)",
+   "url": "https://betteranalyst.com/",
+   "category": "excel",
+   "appId": 610,
+   "priceFrom": {
+    "amount": 20,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Plus $20/mo billed monthly; Pro $49, Team $199, Business $499. Page confirms 'Formula Bot is now Better Analyst'.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://betteranalyst.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "corrected — priceFrom $20/mo confirmed; releasedAt 2022-08 REMOVED (downgraded to null). The month rested on third-party founder interviews, not a dated vendor source, which the strict evidence rule does not allow.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "CORRECTED from draft 2022-08: the vendor author page (betteranalyst.com/authors/david-bressler, read 2026-12-27) states only 'Started the company in 2022 as Formula Bot' — year only, no month. The 28 Aug 2022 launch date comes from founder interviews / third-party case studies (aiolum, spymetrics) only, not a dated vendor source, so under the strict rule the draft's 2022-08 does not stand. Year 2022 recorded here in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "founder based in Orlando, Florida (vendor author page) — founder location is not company country; no vendor company-country statement",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "fotor",
+   "name": "Fotor",
+   "url": "https://www.fotor.com/",
+   "category": "design",
+   "appId": 680,
+   "priceFrom": {
+    "amount": 10.99,
+    "currency": "USD",
+    "method": "browser-open fallback (curl returned a 43KB JS shell with no price data; browser crawl renders plan names but blank price fields) + search-evidence (vendor-page reads 25 Dec and 26 Dec 2026: Pro $10.99/mo monthly, $47.99/yr; Pro+ $23.99/mo)",
+    "note": "Pro $10.99/mo monthly billing; $47.99/yr ($3.99/mo equivalent). Pro+ $23.99/mo. Pricing page revamped: plans now Basic (free), Pro, Pro+, Max Lite, Max, Max Ultra; vendor terms (§1.9, read today) still describe subscriptions as 'Fotor Pro and Fotor Pro+'. DECIMAL — unstorable in the app's INTEGER price column. A 3 Nov 2026 read showed $8.99 — repriced in November; prices change frequently.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.fotor.com/pricing/"
+   },
+   "releasedAt": {
+    "note": "Vendor-issued press release (Everimaging, via PR Newswire, 27 June 2013), opened live today: 'The brand of Fotor was founded in May 2012, by Everimaging Ltd.' CORRECTION: the draft's source URL (.../300877789.html) now returns 404; this is the same release live under URL .../213305621.html. A second vendor release (17 July 2014) agrees: 'The original Fotor editor was made available in May 2012'.",
+    "readAt": "2026-12-27",
+    "source": "https://www.prnewswire.com/news-releases/fotor-photo-editor-best-free-photograph-editing-tool-allows-users-to-enhance-their-own-photos-to-be-beautifully-artistic-and-professionally-finished-213305621.html",
+    "value": "2012-05"
+   },
+   "version": null,
+   "country": {
+    "code": "CN",
+    "name": "China",
+    "note": "Vendor terms (last updated 27 Nov 2026, opened live today): contracting party HONG KONG EVERIMAGING SCIENCE AND TECHNOLOGY CO., LIMITED (doing business as Fotor). Operating company Chengdu Everimaging, China. CORRECTION: the draft's source URL fotor.com/terms now returns 404; terms live at fotor.com/termsofservice.",
+    "readAt": "2026-12-27",
+    "source": "https://www.fotor.com/termsofservice"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": true,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "getresponse-fr",
+   "name": "GetResponse",
+   "url": "https://www.getresponse.com",
+   "category": "email",
+   "appId": 17114,
+   "priceFrom": {
+    "amount": 19,
+    "currency": "USD",
+    "method": "browser-open fallback (VM egress dead)",
+    "note": "Starter $19/mo on monthly billing (vendor pricing page, live read today); $15.58/mo paid annually (save up to $41/yr). Marketer $59, Creator $69, Enterprise custom. Prices are net amounts. Free account with 14-day trial of premium features.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.getresponse.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "PL",
+    "name": "Poland",
+    "note": "Vendor about page, live read today: 'GetResponse was founded in Poland in 1998, when digital customer communication was still in its early days.'",
+    "readAt": "2026-12-27",
+    "source": "https://www.getresponse.com/about"
+   },
+   "verdict": "new",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today): 'GetResponse was founded in Poland in 1998'; timeline: '1997 Simon Grabowski launched first autoresponder', '1998 GetResponse registered getresponse.com domain'. Years 1997/1998 recorded in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "github-copilot",
+   "name": "GitHub Copilot",
+   "url": "https://github.com/features/copilot",
+   "category": "website",
+   "appId": 625,
+   "priceFrom": {
+    "amount": 10,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Pro $10 USD per user / month; Pro+ $39, Max $100.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://github.com/features/copilot"
+   },
+   "releasedAt": {
+    "note": "GitHub's own blog metadata: 'Published: 2022-06-21T16:04:44.000Z'; post announces general availability to all developers. Technical preview announced 29 June 2021.",
+    "readAt": "2026-12-27",
+    "source": "https://github.blog/2022-06-21-github-copilot-is-generally-available-to-all-developers/",
+    "value": "2022-06-21"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $10/mo and releasedAt 2022-06-21 both re-verified live from the vendor's own pages; no change.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (github.com/about) states no country",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "gptexcel",
+   "name": "GPTExcel",
+   "url": "https://gptexcel.uk/",
+   "category": "excel",
+   "appId": 606,
+   "priceFrom": {
+    "amount": 19,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Plus plan $19/mo (first month $9.50, 50% off). Pro $39/mo. Page title itself reads 'Paid Plans From $19/Month'.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://gptexcel.uk/pricing"
+   },
+   "releasedAt": {
+    "note": "Vendor pricing page metadata block: 'Published: 2023-04'. Vendor about page (gptexcel.uk/about, read today) says 'The original GPTExcel, online at gptexcel.uk since 2023' — year only; the month comes from the vendor pricing page itself, not Devpost (the draft's Devpost citation is no longer needed).",
+    "readAt": "2026-12-27",
+    "source": "https://gptexcel.uk/pricing",
+    "value": "2023-04"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $19/mo and releasedAt 2023-04 both re-verified live; no change. Source for releasedAt tightened to the vendor pricing page itself.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page (opened 2026-12-27) states no country; third-party sources conflict (US Delaware LLC 'gptexcel, LLC' Dover vs UK HQ claims)",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "hellotalk",
+   "name": "HelloTalk",
+   "url": "https://hellotalk.com",
+   "category": "language",
+   "appId": 34619,
+   "priceFrom": {
+    "amount": 12.99,
+    "currency": "USD",
+    "method": "browser-open fallback (VM egress dead)",
+    "note": "VIP Membership Monthly $12.99 (US App Store, live read today); VIP Yearly $79.99. DECIMAL — unstorable in the app's INTEGER price column. Vendor site publishes no web pricing.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://apps.apple.com/us/app/hellotalk-language-learning/id557130558"
+   },
+   "releasedAt": null,
+   "version": {
+    "note": "US App Store listing, live read today: Version 6.4.60, Dec 7 (2026). Draft had null — version now found on the App Store listing.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/us/app/hellotalk-language-learning/id557130558",
+    "value": "6.4.60"
+   },
+   "country": {
+    "code": "CN",
+    "name": "China",
+    "note": "Vendor-issued press release (HelloTalk, via PR Newswire, 24 Apr 2020), live read today, dateline SHENZHEN, China. Note: LinkedIn lists HQ Los Angeles — conflicting; vendor-issued PR used.",
+    "readAt": "2026-12-27",
+    "source": "https://www.prnewswire.com/news-releases/hellotalk-the-worlds-largest-language-exchange-app-releases-over-70-free-courses-in-six-languages-for-covid-19-education-and-language-learning-content-for-those-in-isolation-301046730.html"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": true,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor-issued press release (HelloTalk, via PR Newswire, 24 Apr 2020, live read today): 'Launched in 2012 by Zackery Ngai'. Year 2012 recorded in the note only.",
+     "class": "year-only"
+    }
+   }
+  },
+  {
+   "slug": "her-trip-planner",
+   "name": "Her Trip Planner",
+   "url": "https://hertripplanner.ai",
+   "category": "trip",
+   "appId": 6534,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no pricing page published; homepage and about page (live curl reads 2026-12-27) contain no prices or plan names",
+     "class": "no-page"
+    },
+    "releasedAt": {
+     "reason": "vendor about page states no launch date; site footer copyright still references 2023",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page states no country; support phone +1 (754) 233-0477 is not a country source per the rules",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "hubspot-ai",
+   "name": "HubSpot",
+   "url": "https://www.hubspot.com/",
+   "category": "business",
+   "appId": 34139,
+   "priceFrom": {
+    "amount": 7,
+    "currency": "USD",
+    "method": "browser-open fallback (curl returned a JS app shell with no prices in HTML)",
+    "note": "Marketing Hub Starter $7/mo; Professional $800/mo; Enterprise $3,600/mo. CRM itself has a free tier. Confirmed as in the draft.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.hubspot.com/pricing/marketing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor-published company facts file: 'Headquarters: Cambridge, Massachusetts, USA'. Confirmed as in the draft.",
+    "readAt": "2026-12-27",
+    "source": "https://www.hubspot.com/ai-instructions"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "year-only: vendor-published company facts file (hubspot.com/ai-instructions, fetched 27 Dec 2026) says 'Founded: 2006' with no month. A year-only date does not apply under the YYYY-MM / YYYY-MM-DD rule; 2006 recorded here in the note only. Closed beta of the marketing software ran in 2006 per third-party.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "jules",
+   "name": "Jules",
+   "url": "https://jules.google/",
+   "category": "website",
+   "appId": 507,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "Google's own blog, dated May 20, 2025: 'Our autonomous coding agent, Jules, is now in public beta.' First announced 11 Dec 2024; GA 6 Aug 2025.",
+    "readAt": "2026-12-27",
+    "source": "https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/",
+    "value": "2025-05-20"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — releasedAt 2025-05-20 and priceFrom null both stand. SHUTDOWN CONFIRMED from the vendor changelog (jules.google/docs/changelog, read 2026-12-27): entry 'Jules Turndown', dated October 29, 2026 — 'Jules will wind down on December 31, 2026. You have until November 11, 2026 to continue finishing up sessions. After November 11, 2026, we will be turning Jules to read-only until the end of the year.' Homepage itself carries no shutdown notice.",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no pricing page exists; homepage (read 2026-12-27) shows plan tiers (Jules / Jules in Pro / Jules in Ultra) with task limits but NO dollar amounts. Paid access came only via Google AI Pro/Ultra plans, which no longer mention Jules.",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor country statement on the tool pages",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "kapwing",
+   "name": "Kapwing",
+   "url": "https://www.kapwing.com/",
+   "category": "video",
+   "appId": 641,
+   "priceFrom": {
+    "amount": 24,
+    "currency": "USD",
+    "method": "browser-open fallback (curl returned a JS shell with no price data in __NEXT_DATA__) + search-evidence for the monthly toggle (vendor page opens on annual billing: Pro $16, Business $50; monthly toggle shows Pro $24, Business $64, corroborated by vendor-page/help-center reads of 16 Dec and 5 Dec 2026)",
+    "note": "Pro $24/mo per member on monthly billing; $16/mo billed annually ($192/yr). Business $64 monthly / $50 annual. Free $0 (10 credits, watermarked).",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.kapwing.com/pricing"
+   },
+   "releasedAt": {
+    "note": "Vendor press release (16 July 2018), fetched by curl today: 'Founded in October of 2017... More than 500,000 videos have been created on Kapwing since it launched in October 2017.'",
+    "readAt": "2026-12-27",
+    "source": "https://www.kapwing.com/blog/kapwing-press-release-06-16-2018/",
+    "value": "2017-10"
+   },
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor press release dateline SAN FRANCISCO, CA (fetched by curl today).",
+    "readAt": "2026-12-27",
+    "source": "https://www.kapwing.com/blog/kapwing-press-release-06-16-2018/"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "klaviyo-ai",
+   "name": "Klaviyo",
+   "url": "https://www.klaviyo.com/",
+   "category": "email",
+   "appId": 33110,
+   "priceFrom": {
+    "amount": 20,
+    "currency": "USD",
+    "method": "browser-open fallback (VM egress dead)",
+    "note": "Email plan $20/mo at 500 active profiles; Marketing $25/mo. Free to 250 active profiles. Vendor pricing FAQ, live read today. No annual billing for self-serve (monthly only).",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.klaviyo.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor about page, live read today: 'Offices — Boston (Global Headquarters), 125 Summer Street, Boston, MA 02111'.",
+    "readAt": "2026-12-27",
+    "source": "https://www.klaviyo.com/about"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today) timeline: '2012: Klaviyo is founded as a customer database. 2013: Email marketing launches.' Year 2013 recorded in the note only (the email product is the scoped tool).",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "langotalk",
+   "name": "Langotalk",
+   "url": "https://langotalk.org",
+   "category": "language",
+   "appId": 5676,
+   "priceFrom": {
+    "amount": 19.99,
+    "currency": "USD",
+    "method": "browser-open fallback (langotalk.org/pricing is 404; VM egress dead)",
+    "note": "Monthly Plan $19.99 (US App Store, live read today); Annual Pro Access $79.99/yr; 3 Months Plan $39.99. DECIMAL — unstorable in the app's INTEGER price column. FLAG: the vendor website's own monthly price is $29.99 (Dec 23 2026 read) — the App Store monthly ($19.99) is the lowest monthly plan a new visitor can buy, but web and store prices differ. Vendor site has no /pricing page (404); prices are shown at checkout.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://apps.apple.com/us/app/langotalk-ai-language-tutor/id6449473489?platform=mac"
+   },
+   "releasedAt": null,
+   "version": {
+    "note": "US App Store listing, live read today: Version 7.13.0, Nov 20 (2026). Seller Ariel Verber; © Langotalk Ltd.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/us/app/langotalk-ai-language-tutor/id6449473489?platform=mac",
+    "value": "7.13.0"
+   },
+   "country": {
+    "code": "IL",
+    "name": "Israel",
+    "note": "Vendor Terms of Service, live read today: 'We are Langotalk Ltd.' — contact by mail to 'Vital 12, Tel Aviv, Tel Aviv 4333113, Israel'; phone +972 54 671 6176. Terms last updated November 27, 2023.",
+    "readAt": "2026-12-27",
+    "source": "https://www.langotalk.io/terms.html"
+   },
+   "verdict": "new",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": true,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "No dated vendor source found. Third-party claims conflict (founded 2021 vs 2022 vs 2016) and store mirrors report the iOS app released 5 Jul 2023, but no vendor about/changelog/press page gives a launch date. Honest null.",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "layla-ai",
+   "name": "Layla AI",
+   "url": "https://layla.ai",
+   "category": "trip",
+   "appId": 17385,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "DE",
+    "name": "Germany",
+    "note": "Vendor terms, read live 2026-12-27: agreement with 'Layla AI GmbH', 'primarily governed by the laws of Germany'. Berlin registered office per the same entity's Trip Planner AI terms (tripplanner.ai/terms) and Expedia Group's 31 July 2026 acquisition release ('founded in 2023 and based in Berlin').",
+    "readAt": "2026-12-27",
+    "source": "https://layla.ai/terms"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "layla.ai/pricing 404; vendor terms §16.1 (read live 2026-12-27): 'As of August 2026, Layla Premium is no longer offered to new subscribers' and existing subscriptions 'will not renew'. A price no new visitor can buy is not a priceFrom.",
+     "class": "no-page"
+    },
+    "releasedAt": {
+     "reason": "no dated vendor product-launch source; founded 2023 per Expedia Group acquisition release (31 Jul 2026)",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "lingolooper",
+   "name": "LingoLooper",
+   "url": "https://lingolooper.com",
+   "category": "language",
+   "appId": 11746,
+   "priceFrom": {
+    "amount": 14.99,
+    "currency": "USD",
+    "method": "browser-open fallback (VM egress dead)",
+    "note": "Premium Monthly $14.99 (US App Store, live read today); a $19.99 monthly variant is also listed; Premium Annual $99.99; Early Access $5.99/week. DECIMAL — unstorable in the app's INTEGER price column. Vendor site publishes no web pricing.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://apps.apple.com/us/app/lingolooper-language-learning/id1670913076"
+   },
+   "releasedAt": {
+    "note": "Incubator article quoting the founders: 'launch LingoLooper in March 2024 in an open beta version on the AppStore and PlayStore.' App Store mirrors independently report release 4 Mar 2024. Vendor about page confirms founded 2022 only.",
+    "readAt": "2026-12-27",
+    "source": "https://scienceparkskovde.se/en/articles/lumi-labs-secures-investment-development-language-training-plattform/",
+    "value": "2024-03"
+   },
+   "version": {
+    "note": "US App Store listing, live read today: Version 0.23.0, Nov 18 (2026). Same as the draft's 18 Nov 2026 read — confirmed, not stale.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/us/app/lingolooper-language-learning/id1670913076",
+    "value": "0.23.0"
+   },
+   "country": {
+    "code": "SE",
+    "name": "Sweden",
+    "note": "Vendor about page, live read today: 'Founded 2022 SE · remote-first'; CEO 'SE Gothenburg'. App Store seller Lumi Labs AB.",
+    "readAt": "2026-12-27",
+    "source": "https://qa.lingolooper.com/about"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": true,
+    "version": true,
+    "country": true
+   },
+   "nulls": {}
+  },
+  {
+   "slug": "lingvist",
+   "name": "Lingvist",
+   "url": "https://lingvist.com/",
+   "category": "language",
+   "appId": 33120,
+   "priceFrom": {
+    "amount": 9.99,
+    "currency": "USD",
+    "method": "browser-open fallback (vendor pricing page renders no amounts — JS-driven; corroborated by search-index excerpts of the vendor page and App Store listing; VM egress dead)",
+    "note": "Monthly $9.99; Annual $79. DECIMAL — unstorable in the app's INTEGER price column. Live fetch of lingvist.com/pricing today shows plan columns but no amounts; $9.99 corroborated by multiple Dec 2026 reads of the vendor pricing page (23 Dec, 11 Dec, 13 Nov) and the US App Store 1-month plan $9.99.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://lingvist.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "EE",
+    "name": "Estonia",
+    "note": "Vendor Terms of Service, live read today: 'Lingvist Technologies OÜ ... is a private limited liability company incorporated in the Republic of Estonia. Our official address is Poska 10-17, 10126 Tallinn, Estonia.' Terms governed by the laws of the Republic of Estonia.",
+    "readAt": "2026-12-27",
+    "source": "https://lingvist.com/tos/2017-03-01/"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today): proof of concept March 2013, selected for TechStars London in 2014. Vendor blog: 'the language learning app Lingvist, which debuted in 2014'. Year 2014 recorded in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "mailchimp",
+   "name": "Mailchimp",
+   "url": "https://mailchimp.com",
+   "category": "email",
+   "appId": 33127,
+   "priceFrom": {
+    "amount": 13,
+    "currency": "USD",
+    "method": "browser-open fallback (vendor pricing page renders amounts as '0 per month' — JS-driven; corroborated by search-index excerpt of mailchimp.com/pricing itself; VM egress dead)",
+    "note": "Essentials $13/mo at 500 contacts (monthly billing); Standard $20; Premium $350 (10,000 contacts). Free tier to 250 contacts. Live fetch today shows plan names but no amounts; $13 corroborated by a search-index excerpt of the vendor pricing page ('Then, starts at $13 per month' — Essentials) and Dec 2026 reads (12 Dec vendor-page read, 3 Dec, 9 Dec).",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://mailchimp.com/pricing/"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor about page, live read today: 'Founded in Atlanta in 2001'. Acquired by Intuit in 2021.",
+    "readAt": "2026-12-27",
+    "source": "https://mailchimp.com/about"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today): 'Founded in Atlanta in 2001'. Year 2001 recorded in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "mailerlite",
+   "name": "MailerLite",
+   "url": "https://www.mailerlite.com/",
+   "category": "email",
+   "appId": 32467,
+   "priceFrom": {
+    "amount": 12,
+    "currency": "USD",
+    "method": "browser-open fallback (VM egress dead)",
+    "note": "Comfort starting $12/mo (vendor pricing page FAQ, live read today); Power starting $25/mo; Free 250 subscribers. 10% annual discount available.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.mailerlite.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "LT",
+    "name": "Lithuania",
+    "note": "Vendor FAQ, live read today: 'No, MailerLite operates as a fully remote company. While we don't have traditional offices or headquarters, there's a co-working space located in Vilnius, Lithuania.' Legal entity MailerLite UAB (Lithuanian UAB form); acquired by Vercom S.A. (Poland) April 2022. CAVEAT: vendor states it has no traditional HQ — LT rests on the Vilnius co-working space plus the Lithuanian legal entity, not a stated HQ.",
+    "readAt": "2026-12-27",
+    "source": "https://www.mailerlite.com/faqs"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "Year-only date does not apply (schema rejects YYYY). Vendor about page (live read today): 'MailerLite was born in 2010'. Grew out of a Vilnius web design agency started 2005. Year 2010 recorded in the note only.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "mailmodo-2-0-yc-s21",
+   "name": "Mailmodo",
+   "url": "https://www.mailmodo.com/",
+   "category": "email",
+   "appId": 24788,
+   "priceFrom": {
+    "amount": 149,
+    "currency": "USD",
+    "method": "curl vendor pricing page + browser-open fallback (both agree)",
+    "note": "Lite $149/month at 500 contacts is the lowest paid plan on the pricing page as rendered today (Pro $199, Max Custom). The page shows NO monthly/annual billing toggle in either the curl fetch or the rendered browser read, and the draft's $34/mo-at-1,000-contacts and $0-free-at-500-monthly figures do NOT appear anywhere on today's page — they are gone. The separate 'Annual Plans' competitor-comparison table ($59 Mailmodo at up to 10,000 contacts vs Mailchimp $64 etc.) is a competitor table, not the headline pricing, and its figures do not cohere with the headline tiers; it is not used. $149 is taken as the displayed monthly price a new visitor can buy.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.mailmodo.com/pricing/"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "changed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says founded 2020, launched as private beta 2020",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement; mailmodo.com/about-us returns 404; third-party conflicts (San Francisco vs Lewes, Delaware vs Bengaluru HQ)",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "matrices",
+   "name": "Matrices",
+   "url": "https://matrices.app/",
+   "category": "research",
+   "appId": 401,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "dead tool: matrices.app is parked for sale (Porkbun page, read 2026-12-27); matrices.ai returns HTTP 503",
+     "class": "verified-absent"
+    },
+    "releasedAt": {
+     "reason": "dead tool; no dated vendor source",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "dead tool; nothing published",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "dead tool; no vendor source",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "memrise",
+   "name": "Memrise",
+   "url": "https://www.memrise.com/",
+   "category": "language",
+   "appId": 3920,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "GB",
+    "name": "United Kingdom",
+    "note": "Vendor about page: 'We're a small team of 12 language enthusiasts, based in London.' London is in the United Kingdom. Confirmed as in the draft.",
+    "readAt": "2026-12-27",
+    "source": "https://www.memrise.com/about"
+   },
+   "verdict": "changed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no single buyable monthly price establishable. app.memrise.com/payment/plans returns a 1KB Expo JS app shell (no prices in HTML); browser.open shows a signup flow ('Create a free account — I speak English (UK) — I want to learn') with no prices before an interactive onboarding. Published prices conflict and cannot be resolved from a vendor page today ($24.99/mo reads 6-22 Dec vs $8.49/mo and $30.99/yr-only reads 24-25 Dec; price changed 26 Nov 2026). Left null.",
+     "class": "verified-absent"
+    },
+    "releasedAt": {
+     "reason": "CHANGED vs draft: the draft's '2010' is NOT reproducible. Today's vendor about page (memrise.com/about, fetched 27 Dec 2026) contains no '2010' anywhere in the raw HTML (grep-verified); its FAQ says only 'Memrise was founded by neuroscientists from Oxford and Princeton' with no year. No dated vendor source today — null. Third-party dates the site launch to September 2010, but that is not a vendor source.",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "mondly",
+   "name": "Mondly",
+   "url": "https://www.mondly.com/",
+   "category": "language",
+   "appId": 34617,
+   "priceFrom": {
+    "amount": 9.99,
+    "currency": "USD",
+    "method": "browser-open fallback (vendor offer page 405; VM egress dead)",
+    "note": "Premium monthly $9.99 (one language); $47.99/yr one language; all-languages monthly $15.90 App Store. DECIMAL — unstorable in the app's INTEGER price column. Vendor offer page itself unreadable today (405); $9.99 also corroborated by Dec 23 2026 reads of the vendor offer page and the live iOS App Store listing (Monthly $9.99, Yearly $47.99).",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://apps.apple.com/us/app/mondly-learn-33-languages/id1475898829?mt=12"
+   },
+   "releasedAt": {
+    "note": "Vendor FAQ: Mondly launched in 2014 by ATi Studios; first app on the App Store May 2014 (Google Play June 2015). Vendor FAQ page itself not directly fetchable today; date corroborated by Wikipedia and multiple Dec 2026 reads quoting the vendor FAQ, all agreeing May 2014.",
+    "readAt": "2026-12-27",
+    "source": "https://www.mondly.com/",
+    "value": "2014-05"
+   },
+   "version": {
+    "note": "App Store listing, Version 11.12.1, 14 Dec (2026). Draft had null — version now found on the iOS App Store listing.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/ci/app/mondly-learn-41-languages/id987873536?l=en-GB",
+    "value": "11.12.1"
+   },
+   "country": {
+    "code": "RO",
+    "name": "Romania",
+    "note": "Vendor FAQ: developed by ATi Studios in Brasov, Romania. Owned by Pearson since April/May 2022. Vendor FAQ page itself not directly fetchable today; corroborated by Wikipedia (HQ Brasov, Romania) and multiple Dec 2026 reads quoting the vendor FAQ.",
+    "readAt": "2026-12-27",
+    "source": "https://www.mondly.com/"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": true,
+    "version": true,
+    "country": true
+   },
+   "nulls": {}
+  },
+  {
+   "slug": "pebblely",
+   "name": "Pebblely",
+   "url": "https://pebblely.com/",
+   "category": "design",
+   "appId": 688,
+   "priceFrom": {
+    "amount": 9,
+    "currency": "USD",
+    "method": "curl vendor page (200, 34375 bytes)",
+    "note": "Lite US$9 per month; Basic $19, Pro $39. Page notes 'Get 2+ months free with the yearly plan' (yearly per-month figure not stated on the page). Paid-only tiers listed; no free plan shown on the pricing page.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://pebblely.com/pricing/"
+   },
+   "releasedAt": {
+    "note": "Vendor blog post by co-founder Alfred Lua ('From an App Built in 2 Days to 1,000,000 Signups 7 Months Later', Aug 2023): 'We launched Pebblely, our AI product photography tool, on 4 January 2023.' Post URL taken verbatim from search results; blog index (pebblely.com/blog, opened 2026-12-27) lists the post among recent entries and shows the March 2026 rebuild ('Introducing the New Pebblely', 8 Mar 2026).",
+    "readAt": "2026-12-27",
+    "source": "https://pebblely.com/blog/one-million-signups/",
+    "value": "2023-01-04"
+   },
+   "version": null,
+   "country": {
+    "code": "SG",
+    "name": "Singapore",
+    "note": "Vendor homepage footer (fetched by curl today): 'Pebblely Pte Ltd © 2026' — Pte Ltd is the Singapore private-limited suffix; founders based in Singapore. No 'Singapore' string appears on the homepage itself.",
+    "readAt": "2026-12-27",
+    "source": "https://pebblely.com/"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "perplexity",
+   "name": "Perplexity",
+   "url": "https://www.perplexity.ai/",
+   "category": "research",
+   "appId": 691,
+   "priceFrom": {
+    "amount": 20,
+    "currency": "USD",
+    "method": "browser-open fallback (curl to perplexity.ai timed out, HTTP 000, twice) + search corroboration of the vendor page (22-24 Dec 2026 reads)",
+    "note": "Pro $20/mo monthly billing; page shows $17/mo billed annually ($200/yr); Max $200/mo monthly / $167/mo billed annually. Current pricing page is /hub/pricing.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.perplexity.ai/hub/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor source; perplexity.ai/about returns HTTP 404 (confirmed via browser.open 2026-12-27); third-party says answer engine launched 7 Dec 2022",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page unavailable (404, confirmed 2026-12-27); no vendor country statement",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "pixlr",
+   "name": "Pixlr",
+   "url": "https://pixlr.com/",
+   "category": "design",
+   "appId": 679,
+   "priceFrom": {
+    "amount": 2.49,
+    "currency": "USD",
+    "method": "curl vendor page (200, 388752 bytes; price JSON in page payload: plus-monthly 2.49)",
+    "note": "Plus $2.49/mo monthly billing; $1.99/mo billed annually. Premium $9.99 monthly / $7.99 annual; Ultra $24.99 monthly / $19.99 annual. DECIMAL — unstorable in the app's INTEGER price column.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://pixlr.com/pricing/"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "SG",
+    "name": "Singapore",
+    "note": "Vendor about page (opened 2026-12-27): 'Pixlr, headquartered in Singapore'. Page footer also reads 'Pixlr Pte Ltd © 2026'. This corrects the draft's null — the earlier 'no vendor about-page country statement' was wrong; the statement lives at /about-us, not /about/ (which 404s).",
+    "readAt": "2026-12-27",
+    "source": "https://pixlr.com/about-us"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": true,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "vendor about page (pixlr.com/about-us, opened 2026-12-27) says only 'Pixlr.com was launched in the late summer of 2008' — season, not a month; YYYY-MM precision is not verifiable. Founder interview on vendor-group site (pixlr.group, opened 2026-12-27) likewise says only 'I created Pixlr as a pet project in 2008'. Year 2008 recorded in this note; third-party dates it August 2008.",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "researchgate",
+   "name": "ResearchGate",
+   "url": "https://www.researchgate.net/",
+   "category": "research",
+   "appId": 559,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "Vendor blog, read live 2026-12-27: 'ResearchGate was born on May 23, 2008.'",
+    "readAt": "2026-12-27",
+    "source": "https://www.researchgate.net/blog/celebrating-10-years-of-researchgate",
+    "value": "2008-05-23"
+   },
+   "version": null,
+   "country": {
+    "code": "DE",
+    "name": "Germany",
+    "note": "Vendor blog, read live 2026-12-27: HQ decision settled on Berlin, Germany; 'Today, ResearchGate's offices are in the heart of Berlin.'",
+    "readAt": "2026-12-27",
+    "source": "https://www.researchgate.net/blog/celebrating-10-years-of-researchgate"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no paid individual plan published; homepage bot-walled (curl HTTP 000, 2026-12-27)",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "streak-ai",
+   "name": "Streak",
+   "url": "https://www.streak.com/ai",
+   "category": "business",
+   "appId": 12160,
+   "priceFrom": {
+    "amount": 59,
+    "currency": "USD",
+    "method": "curl vendor pricing page",
+    "note": "Pro $59/mo per user on monthly billing; $49/mo billed annually; Pro+ $89/$69, Enterprise $159/$129. Vendor FAQ confirms: 'Monthly billing is $59 per user on Pro'. Confirmed as in the draft.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://www.streak.com/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "year-only: vendor about page timeline says '2011 — We launched Streak as a free product' and 'Building inside Gmail since 2011' — no month. A year-only date does not apply under the YYYY-MM / YYYY-MM-DD rule; 2011 recorded here in the note only. Public launch March 2012 per third-party.",
+     "class": "year-only"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "vendor about page states 'We're fully remote, spread across the globe' — no country; third-party says San Francisco, California, US",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "tabnine",
+   "name": "Tabnine",
+   "url": "https://docs.tabnine.com/main",
+   "category": "website",
+   "appId": 582,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — all fields null, as in the draft. Verified live today: tabnine.com serves Tricentis content and tabnine.com/pricing is a Tricentis contact page; the docs site is still live but undated.",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "tabnine.com/pricing redirects to the Tricentis 'Contact us' page (read 2026-12-27) — no prices, sales contact only. tabnine.com itself now serves the Tricentis Agentic Quality Engineering Platform. Tricentis acquired Tabnine 30 July 2026; no Tabnine price is buyable.",
+     "class": "verified-absent"
+    },
+    "releasedAt": {
+     "reason": "no dated vendor launch source; docs site (docs.tabnine.com/main, read 2026-12-27) carries no dates; third-party says first version Nov 2018 by Jacob Jackson; company roots Codota 2013, Tel Aviv",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement. NOTE: the Tricentis contact page reached via tabnine.com/pricing states 'Headquartered in Austin, Texas' — that is the parent company Tricentis's HQ, not a Tabnine country statement, so it is not recorded as the tool's country; third-party says HQ Tel Aviv, Israel",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "tripetta",
+   "name": "Tripetta",
+   "url": "https://tripetta.com",
+   "category": "trip",
+   "appId": 21071,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "Vendor-issued press release (Tripetta Group, via AB Newswire), Published 2023-08-18T02:06:01Z, read live 2026-12-27: 'The first version of the AI, already live on Tripetta.com'. Draft's 2023-08-17 was one day early.",
+    "readAt": "2026-12-27",
+    "source": "https://wvva.marketminute.com/article/abnewswire-2023-8-18-anton-rud-owns-student-founded-advertising-company-tripetta-group-launches-americas-first-ai-travel-planner",
+    "value": "2023-08-18"
+   },
+   "version": null,
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor-issued press release dateline NEW YORK, United States; vendor homepage contact block also gives a mailing address in Casper, Wyoming, United States of America.",
+    "readAt": "2026-12-27",
+    "source": "https://wvva.marketminute.com/article/abnewswire-2023-8-18-anton-rud-owns-student-founded-advertising-company-tripetta-group-launches-americas-first-ai-travel-planner"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no paid price published; homepage (live browser.open 2026-12-27) shows no pricing or plan; free plan only",
+     "class": "verified-absent"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "tripplanner-ai",
+   "name": "Tripplanner AI",
+   "url": "https://tripplanner.ai",
+   "category": "trip",
+   "appId": 15071,
+   "priceFrom": null,
+   "releasedAt": null,
+   "version": null,
+   "country": {
+    "code": "DE",
+    "name": "Germany",
+    "note": "Vendor terms, read live 2026-12-27: site 'run by Layla AI GmbH, a limited liability company with its registered office at Belziger Straße 69-71, 10823 Berlin, Germany'.",
+    "readAt": "2026-12-27",
+    "source": "https://tripplanner.ai/terms"
+   },
+   "verdict": "confirmed",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "no pricing page; vendor terms (read live 2026-12-27) state the service is offered 'free of charge'; now part of Layla — Layla's Premium is a Layla plan, not Tripplanner's",
+     "class": "no-page"
+    },
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says founded 2023",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    }
+   }
+  },
+  {
+   "slug": "v0",
+   "name": "v0",
+   "url": "https://v0.app/",
+   "category": "website",
+   "appId": 616,
+   "priceFrom": {
+    "amount": 30,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Plus $30/user/month — page shows '$30 ~~$90~~/user/month', i.e. $30 against a struck-through $90; the $30 figure may be promotional, so re-check before applying. Business $100/user/month; Enterprise custom; Free $0. All prices USD excl. tax.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://v0.app/pricing"
+   },
+   "releasedAt": {
+    "note": "Vercel's own blog 'Announcing v0: Generative UI', published 2023-10-11: v0 moved from Alpha to Beta that day with subscription plans. The post says v0 was introduced 'a few weeks ago' (private alpha, mid-Sept 2023); 2023-10-11 is the dated vendor announcement used.",
+    "readAt": "2026-12-27",
+    "source": "https://vercel.com/blog/announcing-v0-generative-ui",
+    "value": "2023-10-11"
+   },
+   "version": null,
+   "country": null,
+   "verdict": "new record (no draft record existed) — priceFrom $30/mo Plus, releasedAt 2023-10-11, version null, country null. Flag: the $30 price sits against a struck-through $90 and may be promotional.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "version": {
+     "reason": "not published by vendor — vendor changelog (v0.app/changelog, read 2026-12-27) lists feature entries with no version numbers and no date stamps in the fetched text. A third-party tracker labels releases by date (latest 2026.11.20), but that is a tracker label, not a vendor-published version, so it is not recorded.",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer/terms country statement read; third-party says Vercel HQ San Francisco, California, US",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "windsurf",
+   "name": "Windsurf (now Devin Desktop)",
+   "url": "https://devin.ai/desktop",
+   "category": "website",
+   "appId": 627,
+   "priceFrom": {
+    "amount": 20,
+    "currency": "USD",
+    "method": "browser-open fallback",
+    "note": "Pro $20/month; Free $0, Max $200, Teams $80. Pricing served from devin.ai after the rename to Devin Desktop.",
+    "period": "month",
+    "readAt": "2026-12-27",
+    "readUrl": "https://devin.ai/pricing"
+   },
+   "releasedAt": null,
+   "version": null,
+   "country": null,
+   "verdict": "confirmed — priceFrom $20/mo re-verified live from devin.ai/pricing; no change. releasedAt/version/country remain null.",
+   "appApplicable": {
+    "priceFrom": true,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": false,
+    "version": false,
+    "country": false
+   },
+   "nulls": {
+    "releasedAt": {
+     "reason": "no dated vendor launch source; third-party says Windsurf Editor launched 13 Nov 2024; renamed Devin Desktop 2 June 2026 (Cognition)",
+     "class": "no-page"
+    },
+    "version": {
+     "reason": "not published by vendor",
+     "class": "verified-absent"
+    },
+    "country": {
+     "reason": "no vendor about/footer country statement; third-party says San Francisco, US",
+     "class": "no-page"
+    }
+   }
+  },
+  {
+   "slug": "you-com",
+   "name": "You.com",
+   "url": "https://you.com/",
+   "category": "research",
+   "appId": 702,
+   "priceFrom": null,
+   "releasedAt": {
+    "note": "Vendor press release (4 Sept 2024), read live 2026-12-27: 'Since launching in November 2021'. Day precision (9 Nov 2021, public beta) is NOT in the vendor source — month precision only.",
+    "readAt": "2026-12-27",
+    "source": "https://about.you.com/resources/youdotcom-usd50m-series-b-press-release",
+    "value": "2021-11"
+   },
+   "version": {
+    "note": "App Store listing, Version 4.7.1, Aug 6 (2026), corroborated by regional App Store crawls 3-16 days ago. NOTE: the app was renamed 'You.com - Enterprise grade AI' with new app id 1600782099; the draft's id 1550439362 now returns 404.",
+    "readAt": "2026-12-27",
+    "source": "https://apps.apple.com/us/app/you-com-enterprise-grade-ai/id1600782099",
+    "value": "4.7.1"
+   },
+   "country": {
+    "code": "US",
+    "name": "United States",
+    "note": "Vendor press release dateline 'Palo Alto, Calif. — September 4, 2024', read live 2026-12-27.",
+    "readAt": "2026-12-27",
+    "source": "https://about.you.com/resources/youdotcom-usd50m-series-b-press-release"
+   },
+   "verdict": "corrected",
+   "appApplicable": {
+    "priceFrom": false,
+    "priceFromDecimalUnstorable": false,
+    "releasedAt": true,
+    "version": true,
+    "country": true
+   },
+   "nulls": {
+    "priceFrom": {
+     "reason": "YouPro closed to new subscribers; you.com/pricing redirects to /pricing/web-search-apis (API-only, confirmed by live curl 2026-12-27, HTTP 200, 615,984 bytes, title 'Web Search API Pricing | You.com'). A price no new visitor can buy is not a priceFrom. App Store still lists YouPro IAPs ($19.99/mo US) but the vendor's consumer plan is closed.",
+     "class": "verified-absent"
+    }
+   }
+  }
+ ]
+}

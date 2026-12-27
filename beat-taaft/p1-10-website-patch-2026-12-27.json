@@ -1,0 +1,660 @@
+{
+ "id": "p1-10-website-patch-2026-12-27",
+ "date": "2026-12-27",
+ "target": "tools.json (repo) — website catalog; decimals allowed in JSON; pricingCheckedAt stamped 2026-12-27 for every tool with a verified priceFrom (today's worker read IS a pricing read; free verdict untouched).",
+ "updates": [
+  {
+   "url": "https://activecampaign.com",
+   "slug": "activecampaign-ai",
+   "appId": 25512,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 19,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.activecampaign.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://www.adept.ai/",
+   "slug": "adept",
+   "appId": 404,
+   "updates": {
+    "releasedAt": "2022-04-26"
+   }
+  },
+  {
+   "url": "https://aitinerary.ai",
+   "slug": "aitinerary",
+   "appId": 20724,
+   "updates": {
+    "version": "1.0.1",
+    "priceFrom": {
+     "amount": 4.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://apps.apple.com/us/app/aitinerary-ai-trip-planner/id6769750783"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://animoto.com/",
+   "slug": "animoto",
+   "appId": 646,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 19,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://animoto.com/account/purchase/personal_trial"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://attio.com",
+   "slug": "attio",
+   "appId": 17376,
+   "updates": {
+    "country": "GB",
+    "priceFrom": {
+     "amount": 50,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://attio.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://www.capcut.com/",
+   "slug": "capcut",
+   "appId": 635,
+   "updates": {
+    "priceFrom": {
+     "amount": 19.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.capcut.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://chatgpt.com/",
+   "slug": "chatgpt",
+   "appId": 605,
+   "updates": {
+    "releasedAt": "2022-11-30",
+    "priceFrom": {
+     "amount": 8,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://openai.com/chatgpt/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://claid.ai/",
+   "slug": "claid-ai",
+   "appId": 689,
+   "updates": {
+    "priceFrom": {
+     "amount": 15,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://claid.ai/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27",
+    "pricingUrl": "https://claid.ai/pricing"
+   }
+  },
+  {
+   "url": "https://claude.ai",
+   "slug": "claude",
+   "appId": 715,
+   "updates": {
+    "releasedAt": "2023-03-14",
+    "priceFrom": {
+     "amount": 20,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://claude.ai/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://clipchamp.com/en/",
+   "slug": "clipchamp",
+   "appId": 647,
+   "updates": {
+    "priceFrom": {
+     "amount": 9.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://close.com",
+   "slug": "close",
+   "appId": 32086,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 19,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://close.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://cursor.com/",
+   "slug": "cursor",
+   "appId": 624,
+   "updates": {
+    "priceFrom": {
+     "amount": 8,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://grok.com/help/account-and-billing/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://openai.com/index/introducing-deep-research/",
+   "slug": "deep-research",
+   "appId": 466,
+   "updates": {
+    "releasedAt": "2025-02-02"
+   }
+  },
+  {
+   "url": "https://www.descript.com/",
+   "slug": "descript",
+   "appId": 636,
+   "updates": {
+    "priceFrom": {
+     "amount": 24,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.descript.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://engagebay.com",
+   "slug": "engagebay",
+   "appId": 33058,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 14.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.engagebay.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://flair.ai/",
+   "slug": "flair-ai",
+   "appId": 687,
+   "updates": {
+    "priceFrom": {
+     "amount": 15,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://app.flair.ai/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://betteranalyst.com/",
+   "slug": "formula-bot",
+   "appId": 610,
+   "updates": {
+    "priceFrom": {
+     "amount": 20,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://betteranalyst.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://www.fotor.com/",
+   "slug": "fotor",
+   "appId": 680,
+   "updates": {
+    "releasedAt": "2012-05",
+    "country": "CN",
+    "priceFrom": {
+     "amount": 10.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.fotor.com/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://getresponse.com",
+   "slug": "getresponse-fr",
+   "appId": 17114,
+   "updates": {
+    "country": "PL",
+    "priceFrom": {
+     "amount": 19,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.getresponse.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://github.com/features/copilot",
+   "slug": "github-copilot",
+   "appId": 625,
+   "updates": {
+    "releasedAt": "2022-06-21",
+    "priceFrom": {
+     "amount": 10,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://github.com/features/copilot"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://gptexcel.uk/",
+   "slug": "gptexcel",
+   "appId": 606,
+   "updates": {
+    "releasedAt": "2023-04",
+    "priceFrom": {
+     "amount": 19,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://gptexcel.uk/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://hellotalk.com",
+   "slug": "hellotalk",
+   "appId": 34619,
+   "updates": {
+    "version": "6.4.60",
+    "country": "CN",
+    "priceFrom": {
+     "amount": 12.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://apps.apple.com/us/app/hellotalk-language-learning/id557130558"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://hubspot.com",
+   "slug": "hubspot-ai",
+   "appId": 34139,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 7,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.hubspot.com/pricing/marketing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://jules.google/",
+   "slug": "jules",
+   "appId": 507,
+   "updates": {
+    "releasedAt": "2025-05-20"
+   }
+  },
+  {
+   "url": "https://www.kapwing.com/",
+   "slug": "kapwing",
+   "appId": 641,
+   "updates": {
+    "releasedAt": "2017-10",
+    "country": "US",
+    "priceFrom": {
+     "amount": 24,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.kapwing.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://klaviyo.com",
+   "slug": "klaviyo-ai",
+   "appId": 33110,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 20,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.klaviyo.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://langotalk.org",
+   "slug": "langotalk",
+   "appId": 5676,
+   "updates": {
+    "version": "7.13.0",
+    "country": "IL",
+    "priceFrom": {
+     "amount": 19.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://apps.apple.com/us/app/langotalk-ai-language-tutor/id6449473489?platform=mac"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://layla.ai",
+   "slug": "layla-ai",
+   "appId": 17385,
+   "updates": {
+    "country": "DE"
+   }
+  },
+  {
+   "url": "https://lingolooper.com",
+   "slug": "lingolooper",
+   "appId": 11746,
+   "updates": {
+    "releasedAt": "2024-03",
+    "version": "0.23.0",
+    "country": "SE",
+    "priceFrom": {
+     "amount": 14.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://apps.apple.com/us/app/lingolooper-language-learning/id1670913076"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://lingvist.com",
+   "slug": "lingvist",
+   "appId": 33120,
+   "updates": {
+    "country": "EE",
+    "priceFrom": {
+     "amount": 9.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://lingvist.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://mailchimp.com",
+   "slug": "mailchimp",
+   "appId": 33127,
+   "updates": {
+    "country": "US",
+    "priceFrom": {
+     "amount": 13,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://mailchimp.com/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://mailerlite.com",
+   "slug": "mailerlite",
+   "appId": 32467,
+   "updates": {
+    "country": "LT",
+    "priceFrom": {
+     "amount": 12,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.mailerlite.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://mailmodo.com",
+   "slug": "mailmodo-2-0-yc-s21",
+   "appId": 24788,
+   "updates": {
+    "priceFrom": {
+     "amount": 149,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.mailmodo.com/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://memrise.com",
+   "slug": "memrise",
+   "appId": 3920,
+   "updates": {
+    "country": "GB"
+   }
+  },
+  {
+   "url": "https://mondly.com",
+   "slug": "mondly",
+   "appId": 34617,
+   "updates": {
+    "releasedAt": "2014-05",
+    "version": "11.12.1",
+    "country": "RO",
+    "priceFrom": {
+     "amount": 9.99,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://apps.apple.com/us/app/mondly-learn-33-languages/id1475898829?mt=12"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://pebblely.com/",
+   "slug": "pebblely",
+   "appId": 688,
+   "updates": {
+    "releasedAt": "2023-01-04",
+    "country": "SG",
+    "priceFrom": {
+     "amount": 9,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://pebblely.com/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://www.perplexity.ai/",
+   "slug": "perplexity",
+   "appId": 691,
+   "updates": {
+    "priceFrom": {
+     "amount": 20,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.perplexity.ai/hub/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://pixlr.com/",
+   "slug": "pixlr",
+   "appId": 679,
+   "updates": {
+    "country": "SG",
+    "priceFrom": {
+     "amount": 2.49,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://pixlr.com/pricing/"
+    },
+    "pricingCheckedAt": "2026-12-27",
+    "pricingUrl": "https://pixlr.com/pricing/"
+   }
+  },
+  {
+   "url": "https://www.researchgate.net/",
+   "slug": "researchgate",
+   "appId": 559,
+   "updates": {
+    "releasedAt": "2008-05-23",
+    "country": "DE"
+   }
+  },
+  {
+   "url": "https://streak.com/ai",
+   "slug": "streak-ai",
+   "appId": 12160,
+   "updates": {
+    "priceFrom": {
+     "amount": 59,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://www.streak.com/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://tripetta.com",
+   "slug": "tripetta",
+   "appId": 21071,
+   "updates": {
+    "releasedAt": "2023-08-18",
+    "country": "US"
+   }
+  },
+  {
+   "url": "https://tripplanner.ai",
+   "slug": "tripplanner-ai",
+   "appId": 15071,
+   "updates": {
+    "country": "DE"
+   }
+  },
+  {
+   "url": "https://v0.app/",
+   "slug": "v0",
+   "appId": 616,
+   "updates": {
+    "releasedAt": "2023-10-11",
+    "priceFrom": {
+     "amount": 30,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://v0.app/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://devin.ai/desktop",
+   "slug": "windsurf",
+   "appId": 627,
+   "updates": {
+    "priceFrom": {
+     "amount": 20,
+     "currency": "USD",
+     "period": "month",
+     "readAt": "2026-12-27",
+     "readUrl": "https://devin.ai/pricing"
+    },
+    "pricingCheckedAt": "2026-12-27"
+   }
+  },
+  {
+   "url": "https://you.com/",
+   "slug": "you-com",
+   "appId": 702,
+   "updates": {
+    "releasedAt": "2021-11",
+    "version": "4.7.1",
+    "country": "US"
+   }
+  }
+ ],
+ "updatesCount": 45
+}
