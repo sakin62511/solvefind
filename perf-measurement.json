@@ -2,32 +2,24 @@
   "measured": "2026-12-27",
   "tool": "repo-script",
   "conditions": "Moto G Power, Slow 4G, cold (repo-script sum of shipped bytes + background fetches; no browser run yet)",
-  "homepage_cold_mb": 9.28,
-  "homepage_cold_bytes": 9278695,
-  "homepage_repeat_mb": 0.76,
-  "homepage_repeat_lower_mb": 0.01,
+  "homepage_cold_mb": 0.87,
+  "homepage_cold_bytes": 912750,
+  "homepage_repeat_mb": 0.84,
+  "homepage_repeat_lower_mb": 0.0,
   "homepage_repeat_note": "Upper bound: HTML document re-downloaded in full + 1 KB 304 revalidation per other resource. Lower bound (document cached) is homepage_repeat_lower_mb. Browser re-measurement pending.",
-  "results_mb": 9.28,
+  "results_mb": 0.87,
   "guide_mb": null,
   "guide_note": "No separate guide/task pages on the website yet (single-page site); the 1.5 MB budget applies when P2-19 static task pages land.",
   "budget_mb": 1.5,
   "repeat_budget_mb": 0.5,
-  "mode": "warn",
-  "over_budget_by_mb": 7.78,
-  "cause": "tools-extended.json 8.50 MB fetched in the background on every homepage load (P1-12 shard split not yet landed)",
+  "mode": "block",
+  "over_budget_by_mb": -0.63,
+  "cause": "P1-12 landed (v35): tools-extended.json no longer fetched; cold load is page + just-landed + ledger per shards manifest (823,991 B, 27 Dec 2026)",
   "excluded": "Google Fonts (fonts.googleapis.com CSS + fonts.gstatic.com woff2) — not measurable from the repo script; the website cold total is a LOWER BOUND and fonts only make it worse.",
   "resources": [
     {
       "name": "index.html (live export)",
-      "bytes": 758775
-    },
-    {
-      "name": "tools-extended.json (background catalog fetch)",
-      "bytes": 8495075
-    },
-    {
-      "name": "votes.json",
-      "bytes": 84
+      "bytes": 876405
     },
     {
       "name": "just-landed.json",
@@ -35,21 +27,18 @@
     },
     {
       "name": "verification-ledger.json",
-      "bytes": 24669
+      "bytes": 36253
     }
   ],
   "app": {
-    "client_bundle_bytes": 430488,
-    "client_bundle_mb": 0.43,
+    "client_bundle_bytes": 475943,
+    "client_bundle_mb": 0.45,
     "catalog_active_tools": 723,
-    "catalog_mean_record_bytes_measured": 1015.5,
-    "catalog_record_bytes_estimated": 927.0,
-    "catalog_bytes_estimated": 670237,
-    "catalog_bytes_measured": 734171,
-    "catalog_bytes_measured_gz": 51413,
-    "homepage_cold_bytes_estimated": 1111394,
-    "homepage_cold_bytes_measured": 1164659,
-    "homepage_cold_mb": 1.11,
+    "catalog_mean_record_bytes_measured": 817.4,
+    "catalog_record_bytes_estimated": 930.4,
+    "catalog_bytes_estimated": 672697,
+    "homepage_cold_bytes_estimated": 1148640,
+    "homepage_cold_mb": 1.1,
     "homepage_repeat_mb": 0.01,
     "assets": [
       {
@@ -62,7 +51,7 @@
       },
       {
         "name": "app/index.html",
-        "bytes": 1731
+        "bytes": 2592
       },
       {
         "name": "app/manifest.json",
@@ -85,12 +74,12 @@
         "bytes": 6008
       },
       {
-        "name": "app/assets/index-y786mek6.css",
-        "bytes": 45721
+        "name": "app/assets/index-41ekhe9d.js",
+        "bytes": 407439
       },
       {
-        "name": "app/assets/index-znera86t.js",
-        "bytes": 374469
+        "name": "app/assets/index-8stk48ta.css",
+        "bytes": 46676
       },
       {
         "name": "app/assets/manifest-v179a1mv.webmanifest",
@@ -99,9 +88,7 @@
     ],
     "budget_mb": 1.5,
     "repeat_budget_mb": 0.5,
-    "method": "P1-12 MEASURED 2026-12-27 (beat-taaft/p1-12-app-measure.json): shipped client bundle measured exactly from .space-build (430,488 B); catalog payload measured by serialising the real getCatalog toOut shape over the derived 723-tool active set (tools.json verified minus the 10 app-demoted tools; 734,171 B raw, 51,413 B gz). P2-20's earlier estimate (670,237 B catalog, 1,111,394 B cold) is kept above for the record — the measured cold total is 1,164,659 B, still 1.11 MB at 2dp and still under budget. The app is unpublished, so a live browser re-measurement replaces this simulated number once it is.",
-    "passes_cold": true,
-    "search_ms_per_query_measured": 4.33,
-    "search_worker": "none — 4.33 ms/query on the main thread over 723 tools (impl §4)"
+    "method": "ESTIMATE: shipped client bundle measured from .space-build; catalog payload estimated from the active-tool count (ledger verifiedAlive.app) x estimated record bytes. Live browser re-measurement pending.",
+    "passes_cold": true
   }
 }

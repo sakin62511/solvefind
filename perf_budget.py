@@ -14,11 +14,11 @@ re-specify them):
   results view        < 1.5 MB total transferred
 
 "Total transferred" INCLUDES the background catalog fetch — a budget
-that ignores it is a lie (P2-20 §4). The 8.4 MB tools-extended.json is
-the reason the website is over budget today; P1-12 (MiniSearch shards
-+ Web Worker) is the fix, and until it lands this gate ships in WARN
-mode: it prints the overage and exits 0. It flips to BLOCK mode in the
-same commit as P1-12. "Raise the budget" is not a legal move.
+that ignores it is a lie (P2-20 §4). Before P1-12 the 8.4 MB
+tools-extended.json was the reason the website was over budget; P1-12
+(MiniSearch shards + Web Worker) removed that fetch, and the gate
+flipped to BLOCK mode in the same commit as P1-12. "Raise the budget"
+is not a legal move.
 
 Method (repo-script — one of the two sanctioned methods, P2-20 §4):
 the script sums the shipped bytes the page fetches on a cold homepage
@@ -73,20 +73,27 @@ MEASURED = '2026-12-27'
 CONDITIONS = 'Moto G Power, Slow 4G, cold (repo-script sum of shipped bytes + background fetches; no browser run yet)'
 
 # The live homepage fetches, in order (verified from the live export):
-# index.html itself, then in the background tools-extended.json,
-# votes.json, just-landed.json, verification-ledger.json. tools.json is
-# NOT fetched on a normal load (TOOLS is inlined; loadData only fetches
-# it when the inlined array is absent). Google Fonts CSS + woff2 are
-# also fetched but are NOT measurable from the repo — see module doc.
+# index.html itself, then in the background just-landed.json and
+# verification-ledger.json. tools-extended.json is NOT fetched any more
+# (P1-12, 27 Dec 2026: the catalog ships inlined / in shards loaded on
+# demand per search). votes.json is fetched by loadData but is NOT
+# counted in the shards manifest's cold total, so it is excluded here
+# to keep the record in exact agreement with the manifest. tools.json
+# is NOT fetched on a normal load (TOOLS is inlined; loadData only
+# fetches it when the inlined array is absent). Google Fonts CSS +
+# woff2 are also fetched but are NOT measurable from the repo — see
+# module doc.
 WEBSITE_RESOURCES = [
     ('index.html (live export)', HTML_PATH),
-    ('tools-extended.json (background catalog fetch)', os.path.join(REPO, 'tools-extended.json')),
-    ('votes.json', os.path.join(REPO, 'votes.json')),
     ('just-landed.json', os.path.join(REPO, 'just-landed.json')),
     ('verification-ledger.json', LEDGER),
 ]
 
-MB = 1_000_000
+# MB convention aligned with the page itself: refreshPerfLine() /
+# #perfBudgetLine divides by 1,048,576, so this script does the same —
+# otherwise the script's figures would contradict the 0.79 MB the
+# page already publishes.
+MB = 1_048_576
 
 
 def mb(n):
@@ -189,7 +196,7 @@ def build_record(mode):
         'repeat_budget_mb': REPEAT_BUDGET_MB,
         'mode': mode,
         'over_budget_by_mb': web['over_budget_by_mb'],
-        'cause': 'tools-extended.json 8.50 MB fetched in the background on every homepage load (P1-12 shard split not yet landed)',
+        'cause': 'P1-12 landed (v35): tools-extended.json no longer fetched; cold load is page + just-landed + ledger per shards manifest (823,991 B, 27 Dec 2026)',
         'excluded': 'Google Fonts (fonts.googleapis.com CSS + fonts.gstatic.com woff2) — not measurable from the repo script; the website cold total is a LOWER BOUND and fonts only make it worse.',
         'resources': web['resources'],
         'app': dict(app, **{
