@@ -1,3 +1,4 @@
+// STALE — live website search (solvefind v37) already has background/PDF/CV intents + travel/language/business/email. Do not use for generation; verify against the live export.
 // SolveFind reference search — same logic the site must implement.
 // Node-testable: node search.js "Excel formula problem"
 // Data: tools.json (array of {name,url,category,sub,free,desc,best,limits,steps,source,checked})
@@ -379,13 +380,13 @@ function search(query, opts = {}) {
     const seenHosts = new Set();
     for (const x of genuine) { const h = hostOf(x.t.url); if (seenHosts.has(h)) continue; seenHosts.add(h); genuineDeduped.push(x); }
   }
-  const allGenuine = genuineDeduped.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: true }));
+  const allGenuine = genuineDeduped.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: true, platforms: x.t.platforms || null, platformsCheckedAt: x.t.platformsCheckedAt || null }));
   const genuineCount = top.filter(x => genuineUrls.has(x.t.url)).length;
   // P1-6: per-result genuine flag so the comparison view can mark filled
   // ("related") slots without guessing from position — under Most-voted
   // sort the fill rows move. Additive only: no change to results, count,
   // genuineCount, filledCount, or ranking. (Live port mirrors this.)
-  let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: genuineUrls.has(x.t.url) }));
+  let results = top.map(x => ({ name: x.t.name, url: x.t.url, category: x.t.category, sub: x.t.sub, free: x.t.free, score: x.s, desc: x.t.desc, checked: x.t.checked, verified: x.t.verified !== false, genuine: genuineUrls.has(x.t.url), platforms: x.t.platforms || null, platformsCheckedAt: x.t.platformsCheckedAt || null }));
   // SF-13: community votes (optional voteStore from votes.js). Votes never
   // change WHICH 5 tools are shown — 'most-voted' only re-ranks the same 5,
   // and the Community pick badge goes to the top-voted result when any
@@ -413,9 +414,29 @@ function search(query, opts = {}) {
            genuineCount, filledCount: top.length - genuineCount,
            results, allGenuine };
 }
+// P1-9 platform filter — post-filter on a search() result, same shape
+// as the live artifact's applyPriceFilter pattern: it filters BOTH
+// r.results and r.allGenuine by the same rule and recomputes count +
+// genuineCount/filledCount from the filtered rows (so the whybox stays
+// honest about how many Related slots survive the filter). A tool
+// matches iff its platforms array includes any selected value; null
+// (not yet read) never matches. Empty selection returns the result
+// unchanged. Pure function — no re-run of search(), no ranking change,
+// never adds a tool to the Verified-5.
+function applyPlatformFilter(r, selected) {
+  if (!selected || !selected.length) return r;
+  const keep = t => Array.isArray(t.platforms) && selected.some(v => t.platforms.includes(v));
+  const keepResults = (r.results || []).filter(keep);
+  const keepGenuine = (r.allGenuine || []).filter(keep);
+  const fill = keepResults.filter(t => t.genuine === false).length;
+  return Object.assign({}, r, {
+    results: keepResults, count: keepResults.length, allGenuine: keepGenuine,
+    genuineCount: keepResults.length - fill, filledCount: fill,
+  });
+}
 if (require.main === module) {
   const q = process.argv.slice(2).join(' ') || 'Excel formula problem';
   const freeOnly = process.argv.includes('--free');
   console.log(JSON.stringify(search(q, { freeOnly }), null, 1));
 }
-module.exports = { search, tokenize, detectCategory, detectSub, isGenuine, SUB_CHOICES, answerLink };
+module.exports = { search, tokenize, detectCategory, detectSub, isGenuine, SUB_CHOICES, answerLink, applyPlatformFilter };

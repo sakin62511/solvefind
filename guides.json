@@ -39,21 +39,21 @@
    "date_published": "2026-12-27",
    "faq": [
     {
-     "a": "For a single photo, start with Remove.bg: upload your photo and the background is gone in one click — that is what it is best for, cutting out backgrounds instantly. Keep in mind that removebg.com now redirects to Canva's background remover, the vendor's own sunset redirect, and the free plan gives limited free credits, so it is a good first try rather than a tool for hundreds of images. If you want a tool whose free tier was verified on 26 Dec 2026, use Fotor instead: it is an online photo editor with AI enhance and background tools, and its free plan limits HD exports. For product photos in volume, Claid.ai is the one built for the job — clean product photos at scale.",
+     "a": "For a single photo, start with Fotor: upload your photo and use its background tools — it is an online photo editor with AI enhance and background tools, and it is the one tool in this five whose free tier was verified, on 26 Dec 2026, though its free plan limits HD exports. For product photos in volume, Claid.ai is the one built for the job — clean product photos at scale. Backgroundremoverai and ProRemover are photo-editing tools, and ObjectRemover is the fifth verified option.",
      "q": "Which tool should I try first?"
     },
     {
-     "a": "Only one of the five is verified actually free: Fotor, checked 26 Dec 2026, with its free plan limiting HD exports. The other four — Remove.bg, Claid.ai, Backgroundremoverai and ProRemover — are pricing not verified, which means no dated pricing read is on record for them. Remove.bg's own record does say its free plan gives limited free credits, but that is not a verified free tier, so treat it as a claim to check, not a promise. Before you pay for any of the four, open the tool's pricing page and confirm what the free tier covers — the answer lists them because they were verified alive on 26 Dec 2026, not because their pricing was verified.",
+     "a": "Only one of the five is verified actually free: Fotor, checked 26 Dec 2026, with its free plan limiting HD exports. The other four — Claid.ai, Backgroundremoverai, ProRemover and ObjectRemover — are pricing not verified, which means no dated pricing read is on record for them. Before you pay for any of the four, open the tool's pricing page and confirm what the free tier covers — the answer lists them because they were verified alive on 26 Dec 2026, not because their pricing was verified.",
      "q": "Are these tools really free?"
     },
     {
-     "a": "Follow the same steps for all five tools: upload your photo, pick the fix you need — background removal, enhance, or upscale — then compare the before and after at full size before you download anything. If something looks over-processed, undo it; the instructions for every tool in this five say exactly that. Download the highest-quality version only after the full-size comparison looks right. The free plan limits matter here too: Fotor's free plan limits HD exports, so a cut-out that looks fine at preview size may still need a paid export for full quality — check that before you do a whole batch of photos.",
+     "a": "Follow the same steps for all five tools: upload your photo, pick the fix you need — background removal, enhance, or upscale — then compare the before and after at full size before you download anything. If something looks over-processed, undo it; the instructions for every tool in this five say exactly that. Download the highest-quality version only after the full-size comparison looks right. The free plan limits matter here too: Fotor's free plan limits HD exports, so a cut-out that looks fine at preview size may still need a paid export for full quality — check that before you do a whole batch of photos. ObjectRemover is the exception to the shared steps: its own instructions start from describing the image in plain words rather than uploading a finished photo, so follow its on-screen steps instead of the upload-first routine above.",
      "q": "What if the cut-out looks wrong?"
     }
    ],
    "last_updated": "2026-12-27",
    "query": "Remove image background",
-   "short_answer": "Use Remove.bg — it removes image backgrounds in one click. One thing to know before you open it: removebg.com now redirects to Canva's background remover, which is the vendor's own sunset redirect, and its free plan gives limited free credits. Fotor is the verified-free tool in this five, checked 26 Dec 2026: an online photo editor with AI enhance and background tools, though its free plan limits HD exports. Claid.ai is best for clean product photos at scale, while Backgroundremoverai and ProRemover are photo-editing tools. Pricing for Remove.bg, Claid.ai, Backgroundremoverai and ProRemover is not verified, so check each tool's pricing page before you pay.",
+   "short_answer": "Start with Fotor — it is the first of the five verified tools for removing an image background: an online photo editor with AI enhance and background tools, and its free plan was verified on 26 Dec 2026, though it limits HD exports. Claid.ai is best for clean product photos at scale, while Backgroundremoverai and ProRemover are photo-editing tools and ObjectRemover rounds out the five. Pricing for Claid.ai, Backgroundremoverai, ProRemover and ObjectRemover is not verified, so check each tool's pricing page before you pay.",
    "slug": "remove-background",
    "title": "How to remove an image background (5 verified tools)",
    "verified_five_checked": "2026-12-26",
@@ -238,6 +238,122 @@
    "verified_five_checked": "2026-12-26",
    "verified_five_fingerprint": "https://mailchimp.com|https://mailerlite.com|https://klaviyo.com|https://mailmodo.com|https://activecampaign.com",
    "text_hash": "798c7cb242d095a7"
+  },
+  {
+   "slug": "write-a-cover-letter",
+   "title": "How to write a cover letter (5 verified tools)",
+   "query": "Write a cover letter",
+   "aliases": [
+    "Cover letter for a job",
+    "write cover letter for job application",
+    "AI cover letter generator"
+   ],
+   "date_published": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "verified_five_checked": "2026-12-27",
+   "verified_five_fingerprint": "https://coverletter-ai.com|https://aicoverlettercreator.com|https://coverler.com|https://coverdoc.ai|https://lazyapply.com/cover-letter-generator",
+   "short_answer": "Use Cover Letter AI — upload your CV, paste the job description, and it writes a cover letter you can tune to the job. It is actually free, checked 27 Dec 2026: the free plan gives 1 generation credit with no card, and credits never expire. AI Cover Letter Creator does the same job from a CV and a job ad, though its pricing is not verified, so check its site before you pay. Coverler tailors a letter to one specific job from the description and your experience, but it is paid-only, with a 7-day trial for $2.95 and then $24.95 a month. CoverDoc is the research-first choice: it reads the listing, scores your fit and drafts a letter from your real experience, and its free trial covers 2 job guides with no card. LazyApply is the free workhorse — 5 personalised cover letters a day, free, checked 27 Dec 2026.",
+   "faq": [
+    {
+     "q": "Which tool should I try first?",
+     "a": "Start with Cover Letter AI if you want one letter for one job: upload your CV, paste the job description, set the style, generate, and edit the draft so it sounds like you. Its free plan gives 1 generation credit with no card, checked 27 Dec 2026. If you are applying to many jobs, start with LazyApply instead — it is free for 5 personalised cover letters a day, so you can generate one per application without paying. If the job matters a lot, use CoverDoc: it reads the listing, tells you where you fit and where you do not, and drafts the letter from your real experience, with a free trial of 2 job guides and no card. Coverler is the paid option for a fully tailored letter with recruiter editing, and AI Cover Letter Creator is the simplest choice if you just want to drop in a CV and a job ad."
+    },
+    {
+     "q": "Are these tools really free?",
+     "a": "Three of the five are verified actually free, checked 27 Dec 2026. Cover Letter AI's free plan gives 1 generation credit, no card, and credits never expire. LazyApply is free for 5 personalised cover letters a day. CoverDoc gives a free trial of 2 job guides with no card, then a free Starter plan; Pro is $9.99 a month. Coverler is paid-only, checked 27 Dec 2026: a 7-day trial costs $2.95 and then it renews at $24.95 a month, and trial places are limited. AI Cover Letter Creator is pricing not verified — its pricing page does not exist, so check its site before you pay. None of the five was paid to be listed."
+    },
+    {
+     "q": "Will the letter sound like me, or like a robot?",
+     "a": "Every tool here writes a first draft, not a finished letter — and every one of their instructions says to edit it before you send it. CoverDoc is built for this: it drafts from your resume and real experience, and every letter comes with an Originality score so you can see how much to make your own. Cover Letter AI lets you tune the style and creativity before you generate, and its own users say the letters need a little editing to sound like them. Coverler adapts the letter to the job description so it does not read like a generic template. The rule for all five is the same: generate, read it through, fix anything that is not true about you, and send it yourself."
+    }
+   ]
+  },
+  {
+   "slug": "translate-a-document",
+   "title": "How to translate a document (5 verified tools)",
+   "query": "Translate a document",
+   "aliases": [
+    "translate a PDF",
+    "translate Word document",
+    "document translator"
+   ],
+   "date_published": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "verified_five_checked": "2026-12-27",
+   "verified_five_fingerprint": "https://immersivetranslate.com/en|https://aitranslatedocs.com|https://laratranslate.com/translate|https://deepl.com|https://doc2lang.com",
+   "short_answer": "Use Immersive Translate — a browser extension that translates whole web pages, PDFs and video subtitles side by side with the original, so you can read both languages at once. It is actually free, checked 27 Dec 2026, with a daily request limit on the free plan. AI TranslateDocs translates PDF, Word, Excel and PowerPoint files in 130+ languages and keeps the layout, with the first 10,000 characters free. Lara Translate is the professional choice: 200+ languages, glossaries and translation memory, with a free plan and no card. DeepL is the accuracy pick for text and documents, though its pricing is not verified — its Pro page shows paid plans and a trial only. Doc2Lang translates a whole file and returns it in the same format with layout, tables and formulas intact, with a free plan of 50 credits a month.",
+   "faq": [
+    {
+     "q": "Which tool should I try first?",
+     "a": "It depends on what you are translating. If you need to READ a foreign page or PDF, start with Immersive Translate: install the extension, open the page, and read both languages side by side — its free plan is free to use with a daily limit, checked 27 Dec 2026. If you need to SEND a translated file, start with Doc2Lang: upload the file, check the free preview, and pay only for the full file if you need it — its free plan gives 50 credits a month. For a quick file in 130+ languages, AI TranslateDocs gives you the first 10,000 characters free. For the most accurate translation of important text, use DeepL, and for professional work with glossaries and translation memory, use Lara Translate, which has a free plan with no card."
+    },
+    {
+     "q": "Are these tools really free?",
+     "a": "Four of the five are verified actually free, checked 27 Dec 2026. Immersive Translate's free plan is free to use with a daily request limit. AI TranslateDocs gives you the first 10,000 characters free. Lara Translate has a free plan with no credit card required. Doc2Lang's free plan gives 50 credits every month, enough for one small file. DeepL is pricing not verified: its Pro page read on 27 Dec shows paid plans and a trial only, so check its pricing page before you pay — a free account is claimed by a third-party comparison, not by DeepL's own pricing page. None of the five was paid to be listed."
+    },
+    {
+     "q": "Will my document come back looking the same?",
+     "a": "That is exactly what Doc2Lang and AI TranslateDocs are built for. Doc2Lang returns your file in the same format with layout, tables and formulas intact, and its free preview shows you the first pages before you pay — check headings, table cells and slide text boxes, because translations often run longer than the original. AI TranslateDocs keeps the original layout across PDF, Word, Excel and PowerPoint. Immersive Translate preserves the original formatting in PDF translation too, including bilingual output. DeepL translates Word, PowerPoint and PDF files on its free account, with a one-file-a-month limit claimed by a third-party comparison — check that on DeepL's own site. Whatever tool you use, read the translated file once before you send it: names, numbers and dates are the parts a machine gets wrong."
+    }
+   ]
+  },
+  {
+   "slug": "record-my-screen",
+   "title": "How to record my screen (5 verified tools)",
+   "query": "Record my screen",
+   "aliases": [
+    "screen recorder",
+    "record screen on computer",
+    "free screen recorder"
+   ],
+   "date_published": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "verified_five_checked": "2026-12-27",
+   "verified_five_fingerprint": "https://screenapp.io|https://screenstory.io|https://loom.com|https://obsproject.com|https://gemoo.com/focusee",
+   "short_answer": "Use ScreenApp — record in the browser with nothing to install, and it transcribes the recording and turns it into notes. It is actually free, checked 27 Dec 2026: the free plan gives 2 transcriptions of recordings up to 45 minutes, with no card. ScreenStory is the polished Mac choice: it auto-zooms, smooths your cursor and turns raw recordings into demo videos, but it is paid-only at $19 a month or $89 a year. Loom is the classic screen recorder: record screen, camera or both and share a link, free for 25 videos of up to 5 minutes. OBS Studio is free and open source for Windows, Mac and Linux, with full control over scenes and audio. FocuSee auto-edits screen recordings into finished tutorials, though its pricing is not verified.",
+   "faq": [
+    {
+     "q": "Which tool should I try first?",
+     "a": "If you want the fastest start, use Loom: open it, pick screen, camera or both, talk through what is on screen, trim the ends and share the link — its free Starter plan covers 25 videos of up to 5 minutes, checked 27 Dec 2026. If you need notes from the recording, use ScreenApp instead: it records in the browser and transcribes, and its free plan gives 2 transcriptions of recordings up to 45 minutes. If you want full control and zero cost, install OBS Studio — free and open source on Windows, Mac and Linux — and set up your own scenes and audio. For polished product demos on a Mac, ScreenStory auto-zooms and smooths the cursor for you, but it is paid-only. FocuSee does the same auto-editing on Windows and Mac, though its pricing is not verified."
+    },
+    {
+     "q": "Are these tools really free?",
+     "a": "Three of the five are verified actually free, checked 27 Dec 2026. ScreenApp's free plan gives 2 transcriptions of recordings up to 45 minutes, 3 uploads and 10 AI chats a month, with no card. Loom's free Starter plan gives 25 videos, 5-minute recordings and 720p. OBS Studio is free and open source — there is no paid tier at all. ScreenStory is paid-only: a Month Pass is $19 and a Yearly Pass $89, and while you can trial all features free, payment details are asked before rendering. FocuSee is pricing not verified — no pricing page could be found, so check its site before you pay. None of the five was paid to be listed."
+    },
+    {
+     "q": "Do I need to install anything?",
+     "a": "Not for the first two. ScreenApp works directly in your browser, with a Chrome extension and mobile apps if you prefer them. Loom also records from the browser and from its desktop app. OBS Studio, ScreenStory and FocuSee are downloads: OBS Studio installs on Windows, Mac and Linux; ScreenStory is Mac only, with a Windows version still being worked on; FocuSee runs on Windows and Mac. If you are on a computer you do not own, start with ScreenApp or Loom in the browser. If you record often, a downloaded recorder like OBS Studio is worth the one-time setup."
+    }
+   ]
+  },
+  {
+   "slug": "remove-noise-from-audio",
+   "title": "How to remove noise from audio (5 verified free tools)",
+   "query": "Remove noise from audio",
+   "aliases": [
+    "remove background noise",
+    "clean up audio",
+    "noise remover for audio"
+   ],
+   "date_published": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "verified_five_checked": "2026-12-27",
+   "verified_five_fingerprint": "https://noiseremoval.net|https://podcast.adobe.com/enhance|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai",
+   "short_answer": "Use Noiseremoval.net — upload your audio or video and the AI takes the background noise out in one click. It is actually free, checked 27 Dec 2026: files up to 500 MB and 5 minutes, no sign-up, no watermark. Adobe Podcast Enhance cleans voice recordings up to studio quality from a free Adobe account. Audo AI removes noise and echo in the browser with no sign-up, free for the first minute a few times a day. Voice Cleaner AI removes background noise, echo and hum from audio and video in the browser, free with usage limits. CrystalSound is the live-call choice: it strips noise from your mic in real time on any call app, with a free Starter plan after a 7-day trial. All five are verified actually free, checked 27 Dec 2026.",
+   "faq": [
+    {
+     "q": "Which tool should I try first?",
+     "a": "If you already have a recording, start with Noiseremoval.net: upload the file, click Remove Noise, compare the cleaned version with the original, and download it — free up to 500 MB and 5 minutes, no sign-up, checked 27 Dec 2026. If the recording is a voice that sounds thin or echoey, use Adobe Podcast Enhance instead: sign up for a free account and upload it, and it makes the voice sound studio-recorded. If you want to clean audio without installing anything, Audo AI works in the browser with no sign-up, free for the first minute a few times a day. For calls rather than files, use CrystalSound: install it, pick it as your microphone, and the noise is removed live. Voice Cleaner AI is the other browser option, free with usage limits."
+    },
+    {
+     "q": "Are these tools really free?",
+     "a": "Yes — all five are verified actually free, checked 27 Dec 2026, which is why this guide says free tools. Noiseremoval.net is free up to 500 MB and 5 minutes per file, no sign-up, no watermark. Adobe Podcast Enhance works from a free Adobe account; the Firefly Pro plan only raises the limits. Audo AI is free for the first minute of noise removal a few times a day, with no sign-up, and longer files are pay-as-you-go from $5. Voice Cleaner AI gives free access with usage limits — sign in to see your credits. CrystalSound gives a free Starter plan after a 7-day Premium trial, with no charge on downgrade. None of the five was paid to be listed."
+    },
+    {
+     "q": "Will it change how my voice sounds?",
+     "a": "The file cleaners are built to remove the noise, not your voice. Noiseremoval.net says it removes the noise around your voice and leaves the voice itself as it was recorded, and it works best on speech — podcasts, voiceovers, interviews and classes. Audo AI cleans the voice and balances it, and its own FAQ says uploads are deleted after 24 hours. Adobe Podcast Enhance is the strongest change: it rebuilds the voice to sound studio-recorded, so use its strength setting to keep a natural sound. Voice Cleaner AI lets you pick the noise type and content type before it cleans. Whatever tool you use, listen to the cleaned version before you download it — and if the noise is music or a second voice talking over you, these tools will struggle; that is a different job."
+    }
+   ]
   }
  ],
  "note": "Hand-written text only. The tool list is NEVER stored here — guides render their Verified-5 live from search(query). verified_five_fingerprint / verified_five_checked / last_updated are written by build_guides.py. aliases: extra discovery strings (niche-tile queries) that link to this guide; the guide always renders its canonical query."

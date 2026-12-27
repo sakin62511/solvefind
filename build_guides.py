@@ -38,10 +38,13 @@ OUT = SITE / 'guides'
 CAT_LABEL = {'excel': 'Excel & spreadsheets', 'website': 'Website development',
              'video': 'Video editing', 'design': 'Graphic design', 'research': 'Research',
              'travel': 'Travel & trip planning', 'language': 'Language learning',
-             'business': 'Business tools', 'email': 'Email automation'}
+             'business': 'Business tools', 'email': 'Email automation',
+             'audio': 'Audio tools'}
 SUB_LABEL = {'formula': 'Excel formulas', 'photo': 'Photo editing', 'resume': 'CV / resume',
              'pdf': 'PDF tools', 'trip-planning': 'Trip planning', 'learn': 'Language learning',
-             'crm': 'CRM', 'automation': 'Email automation'}
+             'crm': 'CRM', 'automation': 'Email automation',
+             'translate': 'Document translation', 'record': 'Screen recording',
+             'noise': 'Noise removal'}
 
 
 def text_hash(g):
