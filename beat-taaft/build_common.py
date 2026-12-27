@@ -174,13 +174,17 @@ footer{max-width:720px;margin:0 auto;padding:0 20px 40px;font-size:13px;color:va
 """
 
 
-def page_shell(title, description, canonical, body, json_ld):
+def page_shell(title, description, canonical, body, json_ld, n_tools=None):
     ld = ('<script type="application/ld+json">\n' + json.dumps(json_ld, indent=2, ensure_ascii=False) + '\n</script>') if json_ld else ''
+    # Header honesty: pages listing fewer than five tools must not claim
+    # five. n_tools=None (index pages) keeps the site tagline unchanged.
+    tagline = ('Get the 5 verified tools that solve it.' if n_tools in (None, 5)
+               else 'Get the verified tools that solve it.')
     return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             f'<title>{esc(title)}</title>\n<meta name="description" content="{esc(description)}">\n'
             f'<link rel="canonical" href="{esc(canonical)}">\n<style>\n{CSS}</style>\n{ld}\n</head>\n<body>\n'
-            '<header class="site"><a href="/">SolveFind</a> <span class="mono">· Type your problem. Get the 5 verified tools that solve it.</span></header>\n'
+            f'<header class="site"><a href="/">SolveFind</a> <span class="mono">· Type your problem. {tagline}</span></header>\n'
             f'<main>\n{body}\n</main>\n'
             '<footer>Every tool checked alive by a real link check. We earn nothing from any listing — 0 paid placements. '
             'Method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. '

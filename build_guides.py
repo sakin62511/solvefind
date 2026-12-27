@@ -172,7 +172,7 @@ def main(check_only=False):
         canonical = f'https://solvefind.ai/guides/{g["slug"]}/'
         html = page_shell(g['title'] + ' | SolveFind',
                           g['short_answer'].split('. ')[0].rstrip('.') + '.',
-                          canonical, body, howto_ld(g, tools))
+                          canonical, body, howto_ld(g, tools), n_tools=len(tools))
         d = OUT / g['slug']
         d.mkdir(parents=True, exist_ok=True)
         (d / 'index.html').write_text(html)

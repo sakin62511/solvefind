@@ -208,7 +208,7 @@ def main(check_only=False):
             ld = collection_ld(p, tools5)
             if guide:
                 ld = [ld, faq_ld(guide['faq'])]
-            html = page_shell(p['title'], p['description'], f'{BASE_URL}/tasks/{p["slug"]}/', body, ld)
+            html = page_shell(p['title'], p['description'], f'{BASE_URL}/tasks/{p["slug"]}/', body, ld, n_tools=len(tools5))
         else:
             count = cat_counts[p['category']]
             top_urls = {t['url'] for t in tools5}
@@ -218,7 +218,7 @@ def main(check_only=False):
             rel_cats = [q for q in pages if q['kind'] == 'category' and q['slug'] != p['slug']]
             body = category_body(p, tools5, rest, count, fp, rel_tasks, rel_cats)
             ld = collection_ld(p, tools5, number_of_items=count)
-            html = page_shell(p['title'], p['description'], f'{BASE_URL}/tasks/{p["slug"]}/', body, ld)
+            html = page_shell(p['title'], p['description'], f'{BASE_URL}/tasks/{p["slug"]}/', body, ld, n_tools=len(tools5))
         (d / 'index.html').write_text(html)
         check_no_price_amounts(d / 'index.html')
     # Sitemap + robots.
