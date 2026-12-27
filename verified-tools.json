@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T19:18:10+06:00",
+ "generated": "2026-12-27T19:53:38+06:00",
  "source": "tools.json",
  "verified_count": 750,
  "tools": [
@@ -17435,12 +17435,12 @@
    "sub": "crm",
    "desc": "All-in-one CRM with contacts, deals, email and reporting — the free tools cover the basics for a small team.",
    "best_for": "Running sales and contacts on one CRM",
-   "free": null,
-   "free_label": "Pricing not verified",
-   "pricing_checked_at": null,
+   "free": true,
+   "free_label": "Actually free — checked 27 Dec 2026",
+   "pricing_checked_at": "2026-12-27",
    "verified_alive": true,
    "checked_at": "2026-12-26T21:59:40+06:00",
-   "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay. (Pricing page is a JS shell with no plan data readable on 26 Dec.)",
+   "limits": "Free tier: free Smart CRM — 1,000 contacts, no time limit, up to 2 users. (Pricing page read 27 Dec 2026.)",
    "steps": [
     "Open HubSpot and create your free account.",
     "Add your contacts and the deals you are working on.",
@@ -17451,7 +17451,7 @@
    "related": false,
    "_best": "Running sales and contacts on one CRM",
    "_source": "zerocost",
-   "_free_fresh": false
+   "_free_fresh": true
   },
   {
    "name": "Close",

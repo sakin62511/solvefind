@@ -20523,10 +20523,10 @@
   "url": "https://hubspot.com",
   "category": "business",
   "sub": "crm",
-  "free": null,
+  "free": true,
   "desc": "All-in-one CRM with contacts, deals, email and reporting — the free tools cover the basics for a small team.",
   "best": "Running sales and contacts on one CRM",
-  "limits": "Pricing not verified — check the pricing page on the tool’s site before you pay. (Pricing page is a JS shell with no plan data readable on 26 Dec.)",
+  "limits": "Free tier: free Smart CRM — 1,000 contacts, no time limit, up to 2 users. (Pricing page read 27 Dec 2026.)",
   "steps": [
    "Open HubSpot and create your free account.",
    "Add your contacts and the deals you are working on.",
@@ -20540,8 +20540,8 @@
   "checked_at": "2026-12-26T21:59:40+06:00",
   "verified": true,
   "verified_via": "curl",
-  "pricingCheckedAt": null,
-  "pricingUrl": null,
+  "pricingCheckedAt": "2026-12-27",
+  "pricingUrl": "https://www.hubspot.com/pricing/crm",
   "platforms": [
    "web"
   ],

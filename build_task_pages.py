@@ -19,6 +19,9 @@ not the stale repo search.js). Writes:
 Rules enforced: a task page ships only with a genuine Verified-5 (5/5
 genuine); category pages ship when the category has >= 5 verified tools;
 no unverified tool, no price amount, no unmarked filled slot.
+One exception: the free-crm task page ships a genuine Verified-4
+(FREE_CRM_FOUR below) — the fresh-free CRM pool is exactly 4, per the B8
+fix-round record §4.6 (27 Dec 2026); any other genuine set holds the page.
 
 Usage:
   python3 build_task_pages.py [--check]   # --check: report drift, write nothing
@@ -43,6 +46,20 @@ CAT_LABEL = {'excel': 'Excel & spreadsheets', 'website': 'Website development',
              'travel': 'Travel & trip planning', 'language': 'Language learning',
              'business': 'Business tools', 'email': 'Email automation',
              'audio': 'Audio tools'}
+
+# Per-page override for the free-crm task page ONLY (B8 fix-round record
+# beat-taaft/b8-fix-round-completion-2026-12-27.md §4.6, coordinator decision
+# option 1, 27 Dec 2026): the fresh-free CRM pool is exactly 4 — Attio,
+# EngageBay, Streak, HubSpot (HubSpot's free tier verified on its own
+# pricing page, hubspot.com/pricing/crm, 27 Dec 2026). No 5th verified
+# fresh-free CRM exists, and padding the answer with a paid tool is
+# forbidden by the free-pool rule — so this slug alone ships a genuine 4.
+# The override FAILS unless the live probe returns exactly this set: if a
+# tool drops out (3) or a new one appears (5), the page is held.
+FREE_CRM_FOUR = frozenset({
+    'https://attio.com', 'https://engagebay.com', 'https://streak.com/ai',
+    'https://hubspot.com',
+})
 
 
 def related_links(page, pages):
@@ -134,7 +151,13 @@ def main(check_only=False):
     for p in pages:
         r = results[p['query']]
         if p['kind'] == 'task':
-            if r['count'] != 5 or r['genuineCount'] != 5:
+            if p['slug'] == 'free-crm':
+                # FREE_CRM_FOUR override (see above): exactly 4 genuine,
+                # exactly this set — anything else holds the page.
+                live_urls = {t['url'] for t in r['results']}
+                if r['count'] != 4 or r['genuineCount'] != 4 or live_urls != FREE_CRM_FOUR:
+                    raise SystemExit(f'free-crm: live Verified-4 must be exactly Attio/EngageBay/Streak/HubSpot, got {r["count"]} tools / {r["genuineCount"]} genuine — page held, not generated')
+            elif r['count'] != 5 or r['genuineCount'] != 5:
                 raise SystemExit(f'{p["slug"]}: live Verified-5 is {r["count"]} tools / {r["genuineCount"]} genuine — page held, not generated')
         else:
             if cat_counts.get(p['category'], 0) < 5:
