@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /tasks/
+Allow: /guides/
+Disallow: /*?q=

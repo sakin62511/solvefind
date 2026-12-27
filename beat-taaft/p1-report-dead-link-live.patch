@@ -1,0 +1,204 @@
+--- index.html (live, v30)
++++ index.html (P1-14 report dead link)
+@@ -275,6 +275,17 @@
+ .landed-card .actions{flex-direction:row;align-items:center}
+ @media(max-width:640px){.landed-card{grid-template-columns:1fr}.landed-card .actions{grid-column:1}}
+ 
++/* Report dead link (P1-14) — deliberately quieter than Vote/Save so it
++   is not mistaken for a primary action. */
++.reportbtn{border:0;background:transparent;font-size:13px;font-weight:600;color:var(--muted);padding:8px 6px;min-height:44px;text-decoration:underline;text-underline-offset:3px}
++.reportbtn:hover{color:var(--ink)}
++.reportbtn:disabled{color:var(--muted);text-decoration:none;cursor:default}
++.reportbtn.small{min-height:32px;font-size:12px;padding:4px 2px}
++.row.first .reportbtn{color:var(--on-dark-muted)}
++.row.first .reportbtn:hover{color:var(--on-dark)}
++.compare-table tr.cmp-first .reportbtn{color:var(--on-dark-muted)}
++.compare-table tr.cmp-first .reportbtn:hover{color:var(--on-dark)}
++
+ /* category cards */
+ .catgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+ .catcard{border:1px solid var(--hair-strong);background:#fff;border-radius:4px;padding:18px 16px;text-align:left;min-height:120px;display:flex;flex-direction:column;gap:6px}
+@@ -518,6 +529,7 @@
+       <li><span class="ledger-state blocked">blocked</span> 401 / 403 / 429 (bot protection) or a WAF/login challenge page. NOT dead. Re-check from a second route, pace per host; a blocked read leaves the old date in place so staleness is visible.</li>
+       <li><span class="ledger-state never-checked">never-checked</span> No check yet; labelled &lsquo;Not yet verified&rsquo;, never in a Verified-5.</li>
+     </ul>
++    <p class="note">A visitor report never removes a tool by itself — it only triggers a re-check within 24 hours; only a failed re-check removes the link, and every outcome is written here.</p>
+   </div>
+ </section>
+ 
+@@ -973,6 +985,11 @@
+   if(!m)return String(iso||'');
+   const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+   return parseInt(m[3],10)+' '+months[parseInt(m[2],10)-1]+' '+m[1];
++}
++function reportLedgerHtml(d){
++  const rep=d.reportDead||{};
++  if(!rep.count)return '';
++  return '<p class="note">'+rep.count+' dead link'+(rep.count===1?'':'s')+' removed after visitor reports'+(rep.latestDate?' (latest: '+esc(fmtLedgerDate(rep.latestDate))+')':'')+'. A report only triggers a re-check \u2014 it never removes a tool on its own.</p>';
+ }
+ function renderLedger(d){
+   const block=$('#ledgerBlock');
+@@ -1021,7 +1038,9 @@
+     +'<h4>Blocked, not dead — '+num(d.blockedNotDead.count)+', each with its check</h4>'
+     +'<p class="note">A bot wall is not a death certificate. These '+num(d.blockedNotDead.count)+' answer with bot protection or a login gate; each keeps its last check method and date in the open, so staleness stays visible.</p>'
+     +'<ul class="ledger-tools">'+rows+'</ul>'
+-    +'<h4>Four states, never binary</h4><ul class="ledger-states">'+states+'</ul>';
++    +'<h4>Four states, never binary</h4><ul class="ledger-states">'+states+'</ul>'
++    +reportLedgerHtml(d)
++    +'<p class="note">A visitor report never removes a tool by itself \u2014 it only triggers a re-check within 24 hours; only a failed re-check removes the link, and every outcome is written here.</p>';
+   /* Keep the logline's dead-removed segment in step with the ledger. */
+   ledgerDeadCount=d.deadRemoved.count;
+   const latest=dead.map(e=>e.dateDemoted).sort().pop();
+@@ -1038,6 +1057,7 @@
+      ||!d.deadRemoved||!Array.isArray(d.deadRemoved.entries)
+      ||!d.checkedAndFailed||!d.blockedNotDead||!Array.isArray(d.blockedNotDead.entries))return;
+   renderLedger(d);
++  clearResolvedReports(d);
+ }
+ 
+ /* ---------- Just Landed feed (P1-5) ----------
+@@ -1077,7 +1097,7 @@
+     +'<p class="why">'+esc(e.desc||'')+'</p>'
+     +'<div class="meta"><span class="badge alive">✓ Verified alive — checked '+esc(fmtLedgerDate(e.checkedDate))+'</span>'
+     +'<span class="mono" style="font-size:11.5px;color:var(--muted)">'+tag+'</span></div></div>'
+-    +'<div class="actions"><a class="visit" href="'+esc(e.url||'')+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a></div></li>';
++    +'<div class="actions"><a class="visit" href="'+esc(e.url||'')+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a>'+(e.url?reportBtnHtml(e.url):'')+'</div></li>';
+ }
+ function renderJustLanded(d){
+   const el=document.getElementById('landedList');if(!el)return;
+@@ -1129,6 +1149,7 @@
+   if(!TOOLS.length){resultsArea.innerHTML='<div class="empty"><h3>Catalog could not load</h3><p>The verified tool list failed to load. Check your connection and reload — no results are shown rather than invented ones.</p><p style="margin-top:14px"><button type="button" class="copybtn" onclick="location.reload()">↻ Reload</button></p></div>';return false;}
+   loadExtended();
+   loadJustLanded(); /* P1-5: background, never awaited — the Verified-5 renders first */
++  flushReportQueue(); /* P1-14: background, never awaited — delivers queued reports when the app is reachable */
+   return true;
+ }
+ 
+@@ -1242,6 +1263,7 @@
+     +'<a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a>'
+     +'<button type="button" class="vote" data-vote="'+esc(t.url)+'" aria-pressed="'+voted+'" aria-label="'+(voted?(voteMode==='live'?'Remove your vote for ':'Your vote on this browser — tap to remove it for '):'Vote for ')+esc(t.name)+'">▲ <span>'+vc+'</span> <small>'+(voteFlashUrl===t.url?esc(voteFlashMsg):(vc===0?'be the first':(vc===1?'vote':'votes')))+'</small></button>'
+     +'<button type="button" class="savebtn" data-save="'+esc(t.url)+'">'+(isSaved?'★ Saved':'☆ Save')+'</button>'
++    +reportBtnHtml(t.url)
+     +'</div></li>';
+ }
+ const PRICE_LABELS={free:'Actually free',paid:'Paid',unverified:'Pricing not verified'};
+@@ -1294,6 +1316,7 @@
+     +rows.map((t,i)=>'<tr'+(i===0?' class="cmp-first"':'')+'><td class="cmp-tool"><span class="cmp-rank">'+String(i+1).padStart(2,'0')+'</span><button type="button" data-detail="'+esc(t.url)+'">'+esc(t.name)+'</button>'
+     +(t.genuine===false?' <span class="badge related">Related</span>':'')
+     +(t.limits?'<p class="cmp-limits">Watch out: '+esc(t.limits)+'</p>':'')
++    +reportBtnHtml(t.url,true)
+     +'</td><td>'+badgeFor(t)+'</td><td class="cmp-best">'+esc((t.best||'').replace(/^best for\s+/i,''))+'</td><td class="cmp-verified">\u2713 Verified alive \u2014 checked '+esc(checkedLabel(t))+' \u00b7 '+esc(methodShort(t))+'</td></tr>').join('')
+     +'</tbody></table></div>';
+ }
+@@ -1450,7 +1473,7 @@
+         +'<div><h3><a href="'+esc(t.url)+'" target="_blank" rel="noopener">'+esc(t.name)+'</a></h3>'
+         +'<p class="why">'+esc(t.desc||'')+'</p>'
+         +'<div class="meta"><span class="badge unverified">Not yet verified</span><span class="mono" style="font-size:11.5px;color:var(--muted)">'+esc(t.category)+' &rarr; '+esc(t.sub)+'</span></div></div>'
+-        +'<div class="actions"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">&nearr;</span></a></div></li>').join('')+'</ol></section>';
++        +'<div class="actions"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">&nearr;</span></a>'+reportBtnHtml(t.url)+'</div></li>').join('')+'</ol></section>';
+     }
+   }catch(e){html='';}
+   moreCache={q:query,n:TOOLS.length,html};
+@@ -1524,6 +1547,85 @@
+    never leave a vote displayed the server didn't record. Synced mode:
+    local-only toggle with the velocity cap (10/min); the pressed state
+    means "your vote on this browser". */
++/* ---------- Report dead link (P1-14) — the second net between sweeps ----------
++   One tap, no form, no sign-in, no personal data. The report only
++   triggers a re-check within 24h — it never demotes a tool on its own
++   (only a failed re-check does that, in the app's liveness job).
++   Website reports POST the app's reportDeadLink action (same /actions
++   transport as P0-4 votes). APP_ORIGIN is null today, so the primary
++   path is unreachable and reports queue in localStorage for retry on
++   the next load; the button still shows "Reported…" immediately. The
++   queue drops entries older than 7 days (the daily sweep covers the
++   URL by then). */
++const REPORT_KEY='solvefind-reported-v1';
++const REPORT_QUEUE_KEY='solvefind-reported-pending-v1';
++let reportTimes=[];
++function reportedUrls(){try{return new Set(JSON.parse(localStorage.getItem(REPORT_KEY)||'[]'));}catch(e){return new Set();}}
++function markReported(url){try{const s=reportedUrls();s.add(canonicalUrl(url));localStorage.setItem(REPORT_KEY,JSON.stringify([...s]));}catch(e){}}
++function isReported(url){return reportedUrls().has(canonicalUrl(url));}
++function reportBtnHtml(url,small){
++  if(!url)return '';
++  return isReported(url)
++    ?'<button type="button" class="reportbtn'+(small?' small':'')+'" data-report="'+esc(url)+'" disabled>Reported \u2014 we\u2019ll re-check within 24h</button>'
++    :'<button type="button" class="reportbtn'+(small?' small':'')+'" data-report="'+esc(url)+'">Report dead link</button>';
++}
++function reportBtnState(url){
++  document.querySelectorAll('[data-report]').forEach(b=>{
++    if(canonicalUrl(b.getAttribute('data-report'))===canonicalUrl(url)){
++      b.disabled=true;b.textContent='Reported \u2014 we\u2019ll re-check within 24h';
++    }
++  });
++}
++async function postReport(url,name){
++  if(!APP_ORIGIN)return false;
++  try{
++    const ctrl=new AbortController();const timer=setTimeout(()=>ctrl.abort(),5000);
++    let res;
++    try{res=await fetch(String(APP_ORIGIN).replace(/\/+$/,'')+'/actions',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'reportDeadLink',args:{url,name,browserToken:getBrowserToken()}}),signal:ctrl.signal});}finally{clearTimeout(timer);}
++    return !!(res&&res.ok);
++  }catch(e){return false;}
++}
++async function submitReport(url){
++  const now=Date.now();
++  reportTimes=reportTimes.filter(t=>now-t<60000);
++  if(reportTimes.length>=10)return; /* client velocity cap, mirrors the vote cap */
++  reportTimes.push(now);
++  markReported(url);
++  reportBtnState(url);
++  const t=TOOLS.find(x=>x.url===url);
++  const sent=await postReport(url,t?t.name:null);
++  if(!sent){
++    try{
++      const q=JSON.parse(localStorage.getItem(REPORT_QUEUE_KEY)||'[]');
++      q.push({url,name:t?t.name:null,reportedAt:new Date().toISOString()});
++      localStorage.setItem(REPORT_QUEUE_KEY,JSON.stringify(q));
++    }catch(e){}
++  }
++}
++async function flushReportQueue(){
++  if(!APP_ORIGIN)return;
++  let q=[];
++  try{q=JSON.parse(localStorage.getItem(REPORT_QUEUE_KEY)||'[]');}catch(e){q=[];}
++  if(!Array.isArray(q)||!q.length)return;
++  const cutoff=Date.now()-7*24*60*60*1000;
++  const fresh=q.filter(x=>{try{return new Date(x.reportedAt).getTime()>cutoff;}catch(e){return false;}});
++  let rest=[];
++  for(let i=0;i<fresh.length;i++){
++    const ok=await postReport(fresh[i].url,fresh[i].name);
++    if(!ok){rest=fresh.slice(i);break;} /* one failed delivery stops this load's retry */
++  }
++  try{localStorage.setItem(REPORT_QUEUE_KEY,JSON.stringify(rest));}catch(e){}
++}
++function clearResolvedReports(d){
++  const resolved=d&&Array.isArray(d.reportsResolved)?d.reportsResolved:[];
++  if(!resolved.length)return;
++  try{
++    const s=reportedUrls();
++    let changed=false;
++    for(const u of resolved){if(s.delete(canonicalUrl(u)))changed=true;}
++    if(changed)localStorage.setItem(REPORT_KEY,JSON.stringify([...s]));
++  }catch(e){}
++}
+ async function handleVote(url){
+   const wasVoted=voteStore.hasVoted(url);
+   const r=voteStore.toggle(url);
+@@ -1547,6 +1649,8 @@
+ 
+ /* ---------- events ---------- */
+ document.addEventListener('click',e=>{
++  const rp=e.target.closest('[data-report]');
++  if(rp&&!rp.disabled){submitReport(rp.getAttribute('data-report'));return;}
+   const v=e.target.closest('[data-vote]');
+   if(v){handleVote(v.getAttribute('data-vote'));return;}
+   const s=e.target.closest('[data-save]');
+@@ -1638,6 +1742,7 @@
+     +(steps?'<h4>How to solve it</h4><ol>'+steps+'</ol>':'')
+     +'<h4>Verification</h4><p>Last checked '+esc(checkedLabel(t))+' · HTTP '+(t.http||'200')+' · method: '+esc(methodLabel(t))+'. This proves the link is alive; it does not claim the tool&rsquo;s features were tested.</p>'
+     +pricingModalLine(t)
++    +'<p style="margin-top:14px">'+reportBtnHtml(t.url)+'</p>'
+     +'<p style="margin-top:18px"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a></p>';
+   $('#modal').classList.add('open');
+ }

@@ -1,0 +1,120 @@
+--- index.html (live, v30)
++++ index.html (P1-10 detail depth)
+@@ -274,6 +274,13 @@
+ .landed-card .why{margin-top:4px}
+ .landed-card .actions{flex-direction:row;align-items:center}
+ @media(max-width:640px){.landed-card{grid-template-columns:1fr}.landed-card .actions{grid-column:1}}
++
++/* Tool detail depth (P1-10) — verifiable metadata only. One line per
++   known field; unknown fields are omitted, never placeholders. */
++.details{margin-top:16px;border-top:1px solid var(--hair);padding-top:14px}
++.details p{margin-top:6px}
++.details .mono{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
++.details a{overflow-wrap:anywhere}
+ 
+ /* category cards */
+ .catgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+@@ -863,6 +870,7 @@
+ const APP_ORIGIN=null;
+ let voteMode='synced'; /* 'live' once signalCounts answers with tool ids */
+ let serverVotesByUrl={};
++let serverSavesByUrl={}; /* P1-10: server save counts by URL (live signalCounts or votes.json saves) */
+ let votesSyncDate='26 Dec 2026';
+ let voteFlashUrl=null,voteFlashMsg='';
+ function updateVoteSourceLine(){
+@@ -1125,6 +1133,11 @@
+     if(votes&&votes.generated)votesSyncDate=fmtLedgerDate(votes.generated);
+     voteStore=createVoteStore(baseFromVotesJson(TOOLS,votes));
+   }
++  /* P1-10: server save counts for the "Saved by N" line — live mode
++     reads signalCounts saves, synced mode reads votes.json saves. */
++  serverSavesByUrl={};
++  if(voteMode==='live'){for(const u of Object.keys(server.byUrl))if(server.byUrl[u].saves>0)serverSavesByUrl[u]=server.byUrl[u].saves;}
++  else if(votes&&votes.saves&&typeof votes.saves==='object'){for(const u of Object.keys(votes.saves))if(votes.saves[u]>0)serverSavesByUrl[u]=votes.saves[u];}
+   updateVoteSourceLine();
+   if(!TOOLS.length){resultsArea.innerHTML='<div class="empty"><h3>Catalog could not load</h3><p>The verified tool list failed to load. Check your connection and reload — no results are shown rather than invented ones.</p><p style="margin-top:14px"><button type="button" class="copybtn" onclick="location.reload()">↻ Reload</button></p></div>';return false;}
+   loadExtended();
+@@ -1222,6 +1235,67 @@
+   if(!Array.isArray(t.platforms)||!t.platforms.length)return '';
+   return '<p><b>Works with:</b> '+esc(t.platforms.map(v=>PLATFORM_LABEL[v]||v).join(', '))+'</p>';
+ }
++
++/* ---------- Tool detail depth (P1-10) — verifiable metadata only ----------
++   Every field is optional and omitted when unknown. No field here is
++   populated from memory or from TAAFT: releasedAt / version / country /
++   priceFrom exist only when a dated vendor-page read recorded them
++   (metadata-reads / pricing-reads logs). Today no tool carries any of
++   them, so detailsHtml returns '' until the first population run lands.
++   Release age is computed at render time, never stored. No star rating,
++   no video demo, no view count — none of those has verified evidence. */
++function saveCountFor(t){return (serverSavesByUrl&&serverSavesByUrl[t.url])||0;}
++function fmtReleased(d){
++  const m=String(d||'').match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);
++  if(!m)return null;
++  const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
++  return m[3]?parseInt(m[3],10)+' '+months[parseInt(m[2],10)-1]+' '+m[1]:months[parseInt(m[2],10)-1]+' '+m[1];
++}
++function releaseAge(d){
++  const m=String(d||'').match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/);
++  if(!m)return '';
++  const then=new Date(Date.UTC(+m[1],+m[2]-1,+(m[3]||1)));
++  const now=new Date();
++  const months=(now.getUTCFullYear()-then.getUTCFullYear())*12+(now.getUTCMonth()-then.getUTCMonth());
++  if(months<0)return '';
++  if(months<1)return 'this month';
++  if(months<12)return months+'mo ago';
++  return Math.floor(months/12)+'y ago';
++}
++function countryName(code){
++  if(!code)return null;
++  try{return new Intl.DisplayNames(['en'],{type:'region'}).of(code)||code;}catch(e){return code;}
++}
++function priceFromLine(t){
++  const p=t.priceFrom;
++  if(!p||typeof p.amount!=='number'||!pricingFresh(t))return '';
++  const sym={USD:'$',EUR:'\u20ac',GBP:'\u00a3'}[p.currency]||'';
++  const amt=sym?sym+p.amount:p.amount+' '+(p.currency||'');
++  const per=p.period==='month'?'/mo':p.period==='year'?'/yr':p.period?'/'+p.period:'';
++  const d=pricingDateLabel({pricingCheckedAt:p.readAt||t.pricingCheckedAt});
++  const src=p.readUrl||t.pricingUrl;
++  const link=src?'<a href="'+esc(src)+'" target="_blank" rel="noopener">'+esc(src)+'</a>':'the vendor pricing page';
++  return '<p><span class="mono">From price \u2014 </span>'+esc(amt+per)+' \u00b7 read on '+link+(d?' on '+esc(d):'')+'.</p>';
++}
++function detailsHtml(t){
++  const lines=[];
++  const rel=fmtReleased(t.releasedAt);
++  if(rel)lines.push('<p><span class="mono">Released \u2014 </span>'+esc(rel)+(releaseAge(t.releasedAt)?' ('+esc(releaseAge(t.releasedAt))+')':'')+'</p>');
++  if(t.version)lines.push('<p><span class="mono">Version \u2014 </span>'+esc(t.version)+'</p>');
++  const c=countryName(t.country);
++  if(c)lines.push('<p><span class="mono">Based in \u2014 </span>'+esc(c)+'</p>');
++  const pf=priceFromLine(t);
++  if(pf)lines.push(pf);
++  const sv=saveCountFor(t);
++  if(sv>0)lines.push('<p><span class="mono">Saved by \u2014 </span>'+sv+' visitor'+(sv===1?'':'s')+'</p>');
++  lines.push('<p><span class="mono">Verified alive \u2014 </span>checked '+esc(checkedLabel(t))+' (HTTP '+(t.http||'200')+', '+esc(methodShort(t))+')</p>');
++  /* Zero metadata fields means no block at all — the verified-alive line
++     alone does not earn one, because the Verification paragraph above
++     already carries the alive check. A tool with no metadata read yet
++     shows no Details block (impl §5). */
++  if(lines.length<=1)return '';
++  return '<div class="details"><h4>Details</h4>'+lines.join('')+'</div>';
++}
+ function rowHtml(t,i){
+   const voted=voteStore.hasVoted(t.url),vc=voteStore.count(t.url),isSaved=saved.has(t.url);
+   const steps=stepsFor(t).map(s=>'<li>'+esc(s)+'</li>').join('');
+@@ -1235,6 +1309,7 @@
+     +(t.genuine===false?'<span class="badge related">Related</span>':'')
+     +'<span class="badge alive">✓ Verified alive — checked '+esc(checkedLabel(t))+' · '+esc(methodShort(t))+'</span>'
+     +'<span class="mono" style="font-size:11.5px;color:var(--muted)">'+esc(t.category)+' → '+esc(t.sub)+'</span></div>'
++    +(saveCountFor(t)>0?'<p class="limits">Saved by '+saveCountFor(t)+' visitor'+(saveCountFor(t)===1?'':'s')+'</p>':'')
+     +(t.limits?'<p class="limits">Watch out: '+esc(t.limits)+'</p>':'')
+     +(steps?'<details class="steps"><summary>How to solve it <span class="arr">›</span></summary><ol>'+steps+'</ol></details>':'')
+     +'</div>'
+@@ -1637,6 +1712,7 @@
+     +(t.limits?'<p><b>Watch out:</b> '+esc(t.limits)+'</p>':'')
+     +(steps?'<h4>How to solve it</h4><ol>'+steps+'</ol>':'')
+     +'<h4>Verification</h4><p>Last checked '+esc(checkedLabel(t))+' · HTTP '+(t.http||'200')+' · method: '+esc(methodLabel(t))+'. This proves the link is alive; it does not claim the tool&rsquo;s features were tested.</p>'
++    +detailsHtml(t)
+     +pricingModalLine(t)
+     +'<p style="margin-top:18px"><a class="visit" href="'+esc(t.url)+'" target="_blank" rel="noopener">Visit tool <span class="arr">↗</span></a></p>';
+   $('#modal').classList.add('open');

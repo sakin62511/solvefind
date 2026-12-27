@@ -1,0 +1,202 @@
+{
+  "generated": "2026-12-27",
+  "catalogVersion": 35107,
+  "totals": {
+    "total": 35107,
+    "alive": 733,
+    "pending": 34374,
+    "inlinedUnverified": 5,
+    "shardedUnverified": 34369,
+    "freeN": 86,
+    "paidN": 21,
+    "unverN": 625,
+    "checkedTotal": 738,
+    "overdue": {
+      "count": 6,
+      "oldestDated": null,
+      "undated": 6
+    },
+    "asOf": "2026-12-26"
+  },
+  "minisearch": {
+    "version": "7.3.0",
+    "minBytes": 19014,
+    "minGzipBytes": 6290,
+    "runtime": "worker-built from shard records (prebuilt index JSON measured 1.5-2.5x larger; see build report)",
+    "vendor": "beat-taaft/p1-12/vendor/minisearch-7.3.0.min.js"
+  },
+  "largestShard": {
+    "key": "research-papers",
+    "bytes": 2682521,
+    "gzipBytes": 576060
+  },
+  "measured": {
+    "date": "2026-12-27",
+    "pageBytes": 799230,
+    "justLandedBytes": 92,
+    "ledgerBytes": 24669,
+    "homepageBytes": 823991,
+    "largestFile": "index.html",
+    "largestBytes": 799230,
+    "budgetBytes": 1500000,
+    "note": "Cold homepage load: page + background JSON fetches (just-landed + ledger). Shards excluded (on demand, per search). tools-extended.json no longer fetched."
+  },
+  "shards": {
+    "design": {
+      "file": "shards/design.json",
+      "bytes": 513586,
+      "gzipBytes": 95988,
+      "tools": 4131,
+      "sha256": "69ce0e3a73728fb09809d2899289ea738f63475c3f7dc7e4985d9d62a2decc13"
+    },
+    "excel": {
+      "file": "shards/excel.json",
+      "bytes": 312084,
+      "gzipBytes": 60026,
+      "tools": 2348,
+      "sha256": "9b1d2fb18edfd4c8db45bacea59cfa188ea78e8d2003472ac478bea09e2a7692"
+    },
+    "research-notes": {
+      "file": "shards/research-notes.json",
+      "bytes": 81547,
+      "gzipBytes": 18596,
+      "tools": 517,
+      "sha256": "dae13db9d522eed7204993b0de9fd5d572335a0d04c8a9af07a120b92c55a1ef"
+    },
+    "research-papers": {
+      "file": "shards/research-papers.json",
+      "bytes": 2682521,
+      "gzipBytes": 576060,
+      "tools": 16837,
+      "sha256": "4252b2ab4db1670b2b56959bc04ac0b325341261ba8c84d13e5aa911da3f49d6"
+    },
+    "research-search": {
+      "file": "shards/research-search.json",
+      "bytes": 229546,
+      "gzipBytes": 51031,
+      "tools": 1397,
+      "sha256": "66e87ed55715a41bb43b4a1b100d57b52a8cb591acc12df104c408efea022893"
+    },
+    "research-summarize": {
+      "file": "shards/research-summarize.json",
+      "bytes": 217297,
+      "gzipBytes": 45169,
+      "tools": 1261,
+      "sha256": "609157435e60d602cf5fec549ccd29a3f5382c1116b556f48d036dc921173c7f"
+    },
+    "video": {
+      "file": "shards/video.json",
+      "bytes": 270421,
+      "gzipBytes": 55210,
+      "tools": 2016,
+      "sha256": "8042d2d78643b64691051aef0e4be6a1743b5b2dfbdec98ad09526e69210364e"
+    },
+    "website": {
+      "file": "shards/website.json",
+      "bytes": 705287,
+      "gzipBytes": 144399,
+      "tools": 5862,
+      "sha256": "0f2553a996778aeebeb6ba612db5737c087c4ad9d6312843fb43ae98ed98a439"
+    },
+    "names": {
+      "file": "shards/names.json",
+      "bytes": 1247629,
+      "gzipBytes": 354085,
+      "tools": 34369,
+      "sha256": "1bea90f4d2ed94485e45850e6c05757d9f04429fb528a756ff879df3e2768a7e"
+    }
+  },
+  "intents": {
+    "cv-resume": {
+      "file": "shards/intent-cv-resume.json",
+      "bytes": 8585,
+      "gzipBytes": 1353,
+      "records": 334,
+      "sha256": "bbce4f7b1a09604d518c9217a7396fc173a1ae435583e87295858f8f60ac237b"
+    },
+    "background-removal": {
+      "file": "shards/intent-background-removal.json",
+      "bytes": 3277,
+      "gzipBytes": 709,
+      "records": 149,
+      "sha256": "e4f30c8dd6196232c093f1ac3158fd8417e359eafd725aeff8cd959687d44043"
+    },
+    "pdf-compress": {
+      "file": "shards/intent-pdf-compress.json",
+      "bytes": 124,
+      "gzipBytes": 127,
+      "records": 1,
+      "sha256": "6f9249630ea514494d65666938377e4aaa37965a265d07f41e7e454cd6177156"
+    },
+    "pdf-merge": {
+      "file": "shards/intent-pdf-merge.json",
+      "bytes": 121,
+      "gzipBytes": 124,
+      "records": 1,
+      "sha256": "da96d372d06c8433e950262389ce5a9f24af7fc95779346e09c03bd9b64482ab"
+    },
+    "pdf-convert": {
+      "file": "shards/intent-pdf-convert.json",
+      "bytes": 541,
+      "gzipBytes": 211,
+      "records": 19,
+      "sha256": "a318fa9d5ea358c9fc27dfaf8d0c4057485de3a9d3d777fda24b69d10d3d5dad"
+    },
+    "pdf-split": {
+      "file": "shards/intent-pdf-split.json",
+      "bytes": 121,
+      "gzipBytes": 126,
+      "records": 1,
+      "sha256": "7f21ba98bfb35ea5c1ab6ac7372de80b6d4a5a0c0b49c0e2695dd1474432768d"
+    },
+    "pdf-rotat": {
+      "file": "shards/intent-pdf-rotat.json",
+      "bytes": 93,
+      "gzipBytes": 104,
+      "records": 0,
+      "sha256": "d27b97486d16a70f581fd01f1056f38deaf60a3960e2632bf45854e14eb4c5cf"
+    },
+    "pdf-sign": {
+      "file": "shards/intent-pdf-sign.json",
+      "bytes": 92,
+      "gzipBytes": 104,
+      "records": 0,
+      "sha256": "fc8bdb2d2f2d1277a78869bf20b2861b494932e4295c36a9f7171d2107960c09"
+    },
+    "pdf-extract": {
+      "file": "shards/intent-pdf-extract.json",
+      "bytes": 474,
+      "gzipBytes": 195,
+      "records": 14,
+      "sha256": "1c069e580040629d8e3ed1d6c9ddbc1ba92be4103d2bcedca4ea38b0ea6c74cb"
+    },
+    "pdf-unlock": {
+      "file": "shards/intent-pdf-unlock.json",
+      "bytes": 94,
+      "gzipBytes": 105,
+      "records": 0,
+      "sha256": "a264c3c5d303a3e6d0d14229e3467f4d96a2a0d5d7f872741f0d63a54b580742"
+    },
+    "pdf-protect": {
+      "file": "shards/intent-pdf-protect.json",
+      "bytes": 95,
+      "gzipBytes": 105,
+      "records": 0,
+      "sha256": "a1164c2c285544eaed507e7a18b36ba0d9170bc4593ab05fdc749fce46fac15e"
+    },
+    "pdf-watermark": {
+      "file": "shards/intent-pdf-watermark.json",
+      "bytes": 97,
+      "gzipBytes": 109,
+      "records": 0,
+      "sha256": "151a65cff00dd062d101491a07744267bceec6a0906715eeef0ec57e49611f64"
+    },
+    "pdf-resize": {
+      "file": "shards/intent-pdf-resize.json",
+      "bytes": 94,
+      "gzipBytes": 107,
+      "records": 0,
+      "sha256": "b517284d16632a5d416a60abb785c2f34b8d6161bbbc36c987a74a303f2e8232"
+    }
+  }
+}

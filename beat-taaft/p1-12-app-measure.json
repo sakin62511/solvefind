@@ -1,0 +1,50 @@
+{
+  "measured": "2026-12-27",
+  "method": "simulated from derived 723-tool active set (tools.json verified minus 10 app-demoted) + exact .space-build shell bytes; app unpublished, live network re-measurement owed once published",
+  "activeTools": 723,
+  "catalogBytes": 734171,
+  "catalogGz": 51413,
+  "catalogMeanBytes": 1015.4508990318119,
+  "shellBytes": 430488,
+  "shellDetail": [
+    {
+      "name": "index.html",
+      "bytes": 1731
+    },
+    {
+      "name": "assets/index-znera86t.js",
+      "bytes": 374469
+    },
+    {
+      "name": "assets/index-y786mek6.css",
+      "bytes": 45721
+    },
+    {
+      "name": "manifest.webmanifest",
+      "bytes": 671
+    },
+    {
+      "name": "icon-192.png",
+      "bytes": 1888
+    },
+    {
+      "name": "icon-512.png",
+      "bytes": 6008
+    }
+  ],
+  "homepageBytes": 1164659,
+  "homepageGz": 481901,
+  "budgetBytes": 1500000,
+  "passesCold": true,
+  "searchMsPerRun": [
+    246.94074,
+    104.55593199999998,
+    103.23211500000002
+  ],
+  "searchMeanMsPerQuery": 4.330750352380953,
+  "slowestQuery": {
+    "q": "fix my broken website",
+    "ms": 46.814797
+  },
+  "workerDecision": "no worker"
+}

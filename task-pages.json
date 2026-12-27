@@ -1,0 +1,138 @@
+{
+ "base_url": "https://solvefind.ai",
+ "base_url_note": "ASSUMPTION — footer says solvefind.ai is our future home; the live artifact host URL was not confirmed. Coordinator: confirm before publishing sitemap/canonicals.",
+ "generated": "2026-12-27T00:00:00+06:00",
+ "note": "Page manifest for build_task_pages.py. Titles: the impl template says '5 verified free tools' — that wording is used ONLY where all five are free=true (cv-resume); every other task page says '5 verified tools', because its five include pricing-not-verified or paid tools and the template would lie. Category titles likewise say 'verified tools', not 'verified free tools'. PDF page uses query 'Compress / merge / convert a PDF' (genuine 5/5) instead of the impl table's 'Compress a PDF' (3 genuine + 2 filled) — see build report. date_published is first-generation date, never changed after; lastmod is written by the generator.",
+ "pages": [
+  {
+   "category": "excel",
+   "date_published": "2026-12-27",
+   "description": "Use GPTExcel — type what you want the formula to do and it writes it for you, and it explains formulas too.",
+   "kind": "task",
+   "query": "Excel formula problem",
+   "slug": "excel-formula-problem",
+   "title": "Excel formula problem — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://gptexcel.uk/|https://chatgpt.com/|https://betteranalyst.com/|https://claude.ai|https://aiexceltranslator.com/"
+  },
+  {
+   "category": "design",
+   "date_published": "2026-12-27",
+   "description": "Use Remove.bg — it removes image backgrounds in one click.",
+   "kind": "task",
+   "query": "Remove image background",
+   "slug": "remove-background",
+   "title": "Remove image background — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://removebg.com|https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/"
+  },
+  {
+   "category": "business",
+   "date_published": "2026-12-27",
+   "description": "Use Resume.io — build a professional resume from a template and download it, with examples for every industry.",
+   "kind": "task",
+   "query": "Make a CV / resume",
+   "slug": "cv-resume",
+   "title": "Make a CV / resume — 5 verified free tools | SolveFind",
+   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://rezi.ai"
+  },
+  {
+   "category": "research",
+   "date_published": "2026-12-27",
+   "description": "Use iLovePDF — everyday PDF tools in one place: compress, merge, split, convert and edit PDFs online.",
+   "kind": "task",
+   "query": "Compress / merge / convert a PDF",
+   "slug": "pdf-tools",
+   "title": "Compress / merge / convert a PDF — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://ilovepdf.com|https://pdfcandy.com/edit-pdf.html|https://pdf-converter.ai|https://toppdf.co|https://updf.com"
+  },
+  {
+   "category": "travel",
+   "date_published": "2026-12-27",
+   "description": "Use Tripplanner AI — it turns a short trip description into a day-by-day itinerary with places to see and things to do.",
+   "kind": "task",
+   "query": "Plan a trip",
+   "slug": "plan-a-trip",
+   "title": "Plan a trip — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://tripplanner.ai|https://hertripplanner.ai|https://tripetta.com|https://layla.ai|https://aitinerary.ai"
+  },
+  {
+   "category": "language",
+   "date_published": "2026-12-27",
+   "description": "Use Memrise — language learning with real-life video clips and spaced repetition, built around words you will actually use.",
+   "kind": "task",
+   "query": "Learn a language",
+   "slug": "learn-a-language",
+   "title": "Learn a language — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://memrise.com|https://mondly.com|https://lingolooper.com|https://lingvist.com|https://hellotalk.com"
+  },
+  {
+   "category": "business",
+   "date_published": "2026-12-27",
+   "description": "Use Attio — a modern CRM that builds itself from your inbox and lets you shape pipelines, records and views to fit.",
+   "kind": "task",
+   "query": "Find a free CRM",
+   "slug": "free-crm",
+   "title": "Find a free CRM — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://attio.com|https://engagebay.com|https://streak.com/ai|https://hubspot.com|https://close.com"
+  },
+  {
+   "category": "email",
+   "date_published": "2026-12-27",
+   "description": "Use Mailchimp — email and SMS marketing with automation journeys: welcome emails, abandoned carts and follow-ups that send themselves.",
+   "kind": "task",
+   "query": "Automate emails",
+   "slug": "automate-emails",
+   "title": "Automate emails — 5 verified tools | SolveFind",
+   "verified_five_fingerprint": "https://mailchimp.com|https://mailerlite.com|https://klaviyo.com|https://mailmodo.com|https://activecampaign.com"
+  },
+  {
+   "category": "excel",
+   "date_published": "2026-12-27",
+   "description": "Excel formulas, cleaning, charts and automation — the verified tools that solve spreadsheet problems.",
+   "kind": "category",
+   "query": "Excel formula problem",
+   "slug": "category-excel",
+   "title": "Excel & spreadsheets — verified tools | SolveFind",
+   "verified_five_fingerprint": "https://gptexcel.uk/|https://chatgpt.com/|https://betteranalyst.com/|https://claude.ai|https://aiexceltranslator.com/"
+  },
+  {
+   "category": "website",
+   "date_published": "2026-12-27",
+   "description": "Build, fix, rank and redesign a website — the verified tools for website problems.",
+   "kind": "category",
+   "query": "Website problem",
+   "slug": "category-website",
+   "title": "Website development — verified tools | SolveFind",
+   "verified_five_fingerprint": "https://cursor.com/|https://github.com/features/copilot|https://devin.ai/desktop|https://jules.google/|https://docs.tabnine.com/main"
+  },
+  {
+   "category": "video",
+   "date_published": "2026-12-27",
+   "description": "Cut, caption, generate and repurpose video — the verified tools for video editing problems.",
+   "kind": "category",
+   "query": "Video editing problem",
+   "slug": "category-video",
+   "title": "Video editing — verified tools | SolveFind",
+   "verified_five_fingerprint": "https://www.capcut.com/|https://www.descript.com/|https://www.kapwing.com/|https://animoto.com/|https://clipchamp.com/en/"
+  },
+  {
+   "category": "design",
+   "date_published": "2026-12-27",
+   "description": "Logos, images, social posts and photos — the verified tools for graphic design problems.",
+   "kind": "category",
+   "query": "Design problem",
+   "slug": "category-design",
+   "title": "Graphic design — verified tools | SolveFind",
+   "verified_five_fingerprint": "https://removebg.com|https://pixlr.com/|https://www.fotor.com/|https://flair.ai/|https://pebblely.com/"
+  },
+  {
+   "category": "research",
+   "date_published": "2026-12-27",
+   "description": "Papers, summaries, search and notes — the verified tools for research problems.",
+   "kind": "category",
+   "query": "Research problem",
+   "slug": "category-research",
+   "title": "Research — verified tools | SolveFind",
+   "verified_five_fingerprint": "https://www.perplexity.ai/|https://you.com/|https://openai.com/index/introducing-deep-research/|https://www.researchgate.net/|https://matrices.app/"
+  }
+ ]
+}

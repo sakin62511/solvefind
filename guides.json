@@ -1,0 +1,244 @@
+{
+ "generated": "2026-12-27T00:00:00+06:00",
+ "guides": [
+  {
+   "aliases": [
+    "Excel formula",
+    "fix Excel formula",
+    "Excel formula not working"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with GPTExcel. It is made for generating and explaining Excel and Sheets formulas: describe what you want in plain words — for example, add up sales by month, ignoring blanks — and it gives you a formula to copy into your spreadsheet. Its free tier needs no card and was checked free on 26 Dec 2026, but it has a daily generation limit, so save the working formulas you get. If you hit that limit, ChatGPT does the same job from a plain-English description, and Better Analyst is the fastest option when you just want a formula without learning syntax. Claude is the one to open when a formula already exists and returns an error — explaining and fixing broken formulas is what it is best for.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "Four of the five are verified actually free, checked 26 Dec 2026: GPTExcel, ChatGPT, Better Analyst and Claude. Each of their free tiers needs no card, and each has a usage limit — GPTExcel a daily generation limit, ChatGPT slower responses at peak times with usage caps, Better Analyst a monthly limit, and Claude a daily message limit. The fifth tool, AI Excel Translator, is pricing not verified: no dated pricing read is on record for it, so check its pricing page before you pay. None of the five was paid to be listed, and no tool here charges you to read the answer.",
+     "q": "Are these tools really free?"
+    },
+    {
+     "a": "Check the first result by hand before you trust it — that step is in the instructions for all five tools. If the result is wrong, paste the error back and ask for a fix; that is exactly how the steps tell you to work with GPTExcel, ChatGPT, Better Analyst, Claude and AI Excel Translator alike. Claude is the strongest choice for this, because its best use is understanding why a formula works and fixing broken ones. Once a formula works, save it so you can reuse it next time instead of generating it again — and remember the free tiers have daily or monthly limits, so a saved formula also saves you generations.",
+     "q": "What if the formula it gives me is wrong?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Excel formula problem",
+   "short_answer": "Use GPTExcel — type what you want the formula to do and it writes it for you, and it explains formulas too. It is actually free, checked 26 Dec 2026, and its free tier needs no card, though it has a daily generation limit. The other four cover the cases GPTExcel doesn't: ChatGPT writes any formula from a plain-English description; Better Analyst turns plain English into formulas fast, without you learning syntax; Claude explains why a formula works and fixes the ones that return errors; AI Excel Translator writes Excel formulas too, though its pricing is not verified, so check its pricing page before you pay.",
+   "slug": "excel-formula-problem",
+   "title": "How to fix an Excel formula problem (free tools that work)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://gptexcel.uk/|https://chatgpt.com/|https://betteranalyst.com/|https://claude.ai|https://aiexceltranslator.com/",
+   "text_hash": "49b5864d58c29fa7"
+  },
+  {
+   "aliases": [
+    "Remove background from photo",
+    "remove background from image"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "For a single photo, start with Remove.bg: upload your photo and the background is gone in one click — that is what it is best for, cutting out backgrounds instantly. Keep in mind that removebg.com now redirects to Canva's background remover, the vendor's own sunset redirect, and the free plan gives limited free credits, so it is a good first try rather than a tool for hundreds of images. If you want a tool whose free tier was verified on 26 Dec 2026, use Fotor instead: it is an online photo editor with AI enhance and background tools, and its free plan limits HD exports. For product photos in volume, Claid.ai is the one built for the job — clean product photos at scale.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "Only one of the five is verified actually free: Fotor, checked 26 Dec 2026, with its free plan limiting HD exports. The other four — Remove.bg, Claid.ai, Backgroundremoverai and ProRemover — are pricing not verified, which means no dated pricing read is on record for them. Remove.bg's own record does say its free plan gives limited free credits, but that is not a verified free tier, so treat it as a claim to check, not a promise. Before you pay for any of the four, open the tool's pricing page and confirm what the free tier covers — the answer lists them because they were verified alive on 26 Dec 2026, not because their pricing was verified.",
+     "q": "Are these tools really free?"
+    },
+    {
+     "a": "Follow the same steps for all five tools: upload your photo, pick the fix you need — background removal, enhance, or upscale — then compare the before and after at full size before you download anything. If something looks over-processed, undo it; the instructions for every tool in this five say exactly that. Download the highest-quality version only after the full-size comparison looks right. The free plan limits matter here too: Fotor's free plan limits HD exports, so a cut-out that looks fine at preview size may still need a paid export for full quality — check that before you do a whole batch of photos.",
+     "q": "What if the cut-out looks wrong?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Remove image background",
+   "short_answer": "Use Remove.bg — it removes image backgrounds in one click. One thing to know before you open it: removebg.com now redirects to Canva's background remover, which is the vendor's own sunset redirect, and its free plan gives limited free credits. Fotor is the verified-free tool in this five, checked 26 Dec 2026: an online photo editor with AI enhance and background tools, though its free plan limits HD exports. Claid.ai is best for clean product photos at scale, while Backgroundremoverai and ProRemover are photo-editing tools. Pricing for Remove.bg, Claid.ai, Backgroundremoverai and ProRemover is not verified, so check each tool's pricing page before you pay.",
+   "slug": "remove-background",
+   "title": "How to remove an image background (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://removebg.com|https://www.fotor.com/|https://claid.ai/|https://backgroundremoverai.com/|https://proremover.io/",
+   "text_hash": "9f79f4e8c7cce71d"
+  },
+  {
+   "aliases": [
+    "write a CV",
+    "Make a CV",
+    "CV resume",
+    "build a resume"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with Resume.io if you want the fastest route: pick a template, fill in your experience, follow its tips to phrase each job properly, preview the resume, and download it. Its free plan covers one resume and one cover letter, but downloads are TXT only. If you need a PDF — which most applications do — start with Novoresume instead: it builds a one-page resume that stays readable to recruiters, its free Basic plan covers one resume, one page and 8 templates, and you download the PDF. FlowCV is the other PDF-first choice: a free resume builder with clean templates and no paywall on the core features, and its free plan needs no card.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "Rezi is the tool in this five built for that: it is an AI resume builder that writes ATS-friendly resumes and scores them against the job. Its steps tell you to paste the job description you are targeting, let it draft a resume matched to that job, check its score, fix the weak sections it flags, and download the PDF — you get 3 free downloads. The other four tools help in a different way: Resume.io gives you examples for every industry and tips to phrase each job properly, Novoresume keeps the layout to one readable page, Kickresume's AI suggests better wording, and FlowCV's checks spot weak phrasing and gaps. Use Rezi for the screening score, then any of the others for the wording and layout.",
+     "q": "Will my resume pass screening software?"
+    },
+    {
+     "a": "If the job asks for one, two tools in this five cover it free. Resume.io's free plan covers one resume and one cover letter, though its downloads are TXT only. Kickresume is the stronger cover-letter choice: it is a resume and cover-letter builder with AI writing help and 4 free templates to start, and its steps tell you to add a matching cover letter for the job and download both, tailoring them per application. Rezi's cover letters are paid — its free plan gives 3 PDF downloads of the resume, and cover letters and unlimited downloads are paid. Novoresume and FlowCV are resume-only in their records, so pair either with Kickresume when a cover letter is required.",
+     "q": "Do I need a cover letter too?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Make a CV / resume",
+   "short_answer": "Use Resume.io — build a professional resume from a template and download it, with examples for every industry. It is actually free, checked 26 Dec 2026, and its free tier needs no card. Its free plan covers one resume and one cover letter, and downloads are TXT only — so if you need a PDF, start with Novoresume or FlowCV instead, which both download PDFs on their free plans. Kickresume adds AI writing help and a matching cover letter, and Rezi writes ATS-friendly resumes and scores them against the job. All five tools in this guide are verified actually free, checked 26 Dec 2026.",
+   "slug": "cv-resume",
+   "title": "How to make a CV / resume (free tools that work)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://resume.io|https://novoresume.com|https://kickresume.com/en|https://flowcv.com|https://rezi.ai",
+   "text_hash": "54a6f35e0e961cd9"
+  },
+  {
+   "aliases": [
+    "Compress a PDF",
+    "compress a pdf",
+    "merge a PDF",
+    "convert a PDF"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with iLovePDF for almost any PDF job: pick the tool you need — Compress, Merge, Split or Convert — upload your PDF, choose the settings, run the tool, check the result before downloading, and download the finished file. It is actually free, checked 26 Dec 2026, and its free tier needs no card. If your job is conversion rather than compression — turning a PDF into a Word or Excel file you can edit — start with PDF Converter instead, which is built for exactly that. If you need translation as well as compression, TopPDF does both in one place. If you want an app on every device rather than a browser tool, use UPDF, which is actually free, checked 26 Dec 2026, and runs on web, iOS and Android.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "Three tools in this five compress PDFs. iLovePDF has a Compress tool: upload your PDF, choose the settings, run it, and check the result before downloading — it is actually free, checked 26 Dec 2026, with its free tier needing no card. TopPDF also compresses: pick Compress, upload your PDF, run the tool, and compare the file sizes to confirm it actually shrank — its pricing is not verified, so check its pricing page before you pay. PDFCandy compresses too, in the browser, alongside editing, merging, splitting and converting; its pricing is also not verified. Whichever you use, check the result in the preview before downloading, because heavy compression can make text or images look worse.",
+     "q": "I just need a smaller file. Which tool compresses a PDF?"
+    },
+    {
+     "a": "Two of the five are verified actually free, checked 26 Dec 2026: iLovePDF, whose free plan covers the core tools with limits, and UPDF, whose free plan exists with limits and whose Pro plan removes them. Both need no card on the free tier. The other three — PDFCandy, PDF Converter and TopPDF — are pricing not verified, which means no dated pricing read is on record. Their homepages make free claims — PDFCandy says 90+ free tools, PDF Converter says converting is free with a 7-day trial — but those are the vendors' own words, not verified reads, and TopPDF's pricing page shows no plan details at all. Use the free tools first, and check the pricing page before you pay for any of the three.",
+     "q": "Are these tools really free?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Compress / merge / convert a PDF",
+   "short_answer": "Use iLovePDF — everyday PDF tools in one place: compress, merge, split, convert and edit PDFs online. It is actually free, checked 26 Dec 2026, and its free tier needs no card; its free plan covers the core tools with limits, and Premium removes them. PDFCandy edits, compresses, merges, splits and converts PDFs in the browser. PDF Converter turns PDFs into Word, Excel, images and more. TopPDF compresses a PDF and translates it in one place. UPDF edits, annotates, converts and chats with PDFs on any device. Pricing for PDFCandy, PDF Converter and TopPDF is not verified, so check each tool's pricing page before you pay.",
+   "slug": "pdf-tools",
+   "title": "How to compress, merge or convert a PDF (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://ilovepdf.com|https://pdfcandy.com/edit-pdf.html|https://pdf-converter.ai|https://toppdf.co|https://updf.com",
+   "text_hash": "3956ba9d6f52cf7a"
+  },
+  {
+   "aliases": [
+    "plan my trip",
+    "trip planner"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with Tripplanner AI if you want a day-by-day plan: describe your trip — destination, dates, interests — read the day-by-day plan it returns, move days around until the order makes sense for you, check opening times and prices for the places it lists, and save or print the plan to follow while travelling. If you want the whole trip in one plan — days, places, flights and hotels — use Layla AI instead: describe your trip in plain words, read the itinerary it builds, change anything that does not fit, check the flight and hotel prices it shows before you book, and save the finished plan. If safety information matters to you, Her Trip Planner is the one that includes it.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "None of the five has a verified free tier. All five are pricing not verified, checked 26 Dec 2026, which means no dated pricing read is on record for any of them — so check each tool's pricing page before you pay. Their own pages say friendlier things, and those claims are recorded in the answer rather than verified: Tripetta's homepage says trips are free to plan, though its pricing page is an error page; Layla AI's pricing page was rate-limited on the 26 Dec check, so nothing could be read; Aitinerary's pricing page needs sign-in to view; Her Trip Planner's pricing page lists no prices; and no pricing page was found for Tripplanner AI. The five were verified alive on 26 Dec 2026 — their pricing was not.",
+     "q": "Are these tools free?"
+    },
+    {
+     "a": "Yes — Her Trip Planner is built for that. It is an AI travel planner built for women adventurers, with safety reports alongside the itinerary, and its best use is planning a trip with safety information built in. Its steps tell you to say where you want to go, read the itinerary and the safety report for each place, book the flights and hotels it suggests — or swap them for your own — save the plan, and share it with someone at home. That last step is the one to take seriously whatever tool you use: share your finished plan with someone at home before you travel. The other four tools in this five do not mention safety reports in their records, so if safety information matters, start with Her Trip Planner.",
+     "q": "I am travelling alone. Is there anything for safety?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Plan a trip",
+   "short_answer": "Use Tripplanner AI — it turns a short trip description into a day-by-day itinerary with places to see and things to do. Her Trip Planner adds safety reports alongside the itinerary. Tripetta turns a trip description into a schedule, with no spreadsheets and no manual searching. Layla AI builds a full itinerary from one description — days, places, flights and hotels in one plan. Aitinerary drafts a personalised itinerary in seconds from your dream trip description. None of the five has a verified free tier: pricing is not verified for any of them, checked 26 Dec 2026, so check each tool's pricing page before you pay.",
+   "slug": "plan-a-trip",
+   "title": "How to plan a trip (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://tripplanner.ai|https://hertripplanner.ai|https://tripetta.com|https://layla.ai|https://aitinerary.ai",
+   "text_hash": "c7f1f7f1ce3bee34"
+  },
+  {
+   "aliases": [
+    "learn a new language",
+    "learn Spanish"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "It depends on how you learn. If you remember words best by hearing real people say them, start with Memrise: pick the language, start with the free lessons, learn words from real video clips, repeat the words when it asks — that is how they stick — and practise speaking the phrases out loud as you go. If you want short daily lessons, use Mondly: choose your language and level, do the first daily lesson in a few minutes, say the phrases out loud when it asks you to speak, and repeat the lesson the next day to lock the words in. If you want to learn by speaking, use LingoLooper's conversation game or HelloTalk's native speakers. If vocabulary is your weak point, Lingvist adapts to what you already know — but it is paid-only.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "None of the five has a verified free tier. Lingvist is paid-only — no free tier on its pricing page, with a trial before subscribing — and it was checked on 26 Dec 2026. The other four are pricing not verified, which means no dated pricing read is on record: Memrise's homepage says you can start learning for free, Mondly's says learn languages for free, and HelloTalk's says practise for free, but none of those pages could be read as a pricing page on 26 Dec. LingoLooper's record is the most specific: its first conversations are free and a subscription is needed to continue, per the vendor FAQ, though no pricing page was readable. Check each tool's pricing page before you pay for anything.",
+     "q": "Are these tools free?"
+    },
+    {
+     "a": "Yes — four of the five are built around speaking. LingoLooper is a speaking game: play your first conversation, speak your answers, check your score and the words you missed, replay the conversation until you can say it smoothly, and move to harder conversations as your score improves. Mondly asks you to say the phrases out loud when it asks you to speak, and tracks your streak. HelloTalk pairs you with native speakers: chat in the language you are learning, let them correct you, correct their messages in your language in return, and move to a voice call once you are comfortable chatting. Memrise asks you to practise speaking the phrases out loud as you go. Lingvist is the exception — it focuses on vocabulary, not speaking.",
+     "q": "Can I practise speaking, not just reading?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Learn a language",
+   "short_answer": "Use Memrise — language learning with real-life video clips and spaced repetition, built around words you will actually use. Mondly teaches 41 languages with short daily lessons, speech practice and real conversations. LingoLooper teaches through a conversation game you play, with scores and progress tracking. Lingvist adapts to the words you already know and serves the next ones at the right moment. HelloTalk pairs you with native speakers to practise by chatting, calling and correcting each other. None of the five has a verified free tier: Lingvist is paid-only, with a trial before subscribing, and the other four are pricing not verified, checked 26 Dec 2026.",
+   "slug": "learn-a-language",
+   "title": "How to learn a language (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://memrise.com|https://mondly.com|https://lingolooper.com|https://lingvist.com|https://hellotalk.com",
+   "text_hash": "e2e5bdde4bfa65da"
+  },
+  {
+   "aliases": [
+    "free CRM",
+    "best free CRM",
+    "CRM for small business"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with Attio. Connect your inbox so it builds your contact records, shape a pipeline that matches how you actually sell, add the deals you are working on and their next step, and check the pipeline daily, keeping every record current. Its free plan covers up to 3 seats and needs no card, and it was checked free on 26 Dec 2026. If you work alone and live in Gmail, Streak is the better first try — it is a CRM inside Gmail, and its free plan works inside Gmail at no cost. If you need email marketing in the same account, start with EngageBay instead: it is an all-in-one CRM for small business, and its free plan covers the basics.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "HubSpot is in this five because it genuinely does the job: an all-in-one CRM with contacts, deals, email and reporting, and its description says the free tools cover the basics for a small team. But its pricing is not verified — its pricing page was a JavaScript shell with no plan data readable on 26 Dec 2026, so no dated free read is on record for it. That does not mean it is paid; it means the free claim could not be verified from its pricing page. If you want HubSpot, open it, create your free account, add your contacts and the deals you are working on, move each deal across the pipeline as it progresses, log emails and calls on the contact record, and check the dashboard weekly — and confirm on its pricing page what the free account actually includes before you rely on it.",
+     "q": "What about HubSpot? Everyone recommends it."
+    },
+    {
+     "a": "Close is paid-only, checked 26 Dec 2026, with a 14-day trial — and it is listed because the answer ranks the five best-matching verified CRM tools, not the five cheapest. Its best use is closing deals with calls, SMS and email in one CRM, and it is a sales CRM with calling, SMS and email built in, so follow-ups happen from the same inbox as the deal. The badge on its card says Paid, checked 26 Dec 2026, so the price is not hidden. Start with the trial if you want to test it: import your leads, put them in a pipeline, call or email a lead from inside the deal, set a follow-up task so no lead goes cold, and work the pipeline daily. If the trial ends and you need free, Attio, EngageBay and Streak are the verified-free three.",
+     "q": "Why is a paid tool in a free-CRM answer?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Find a free CRM",
+   "short_answer": "Use Attio — a modern CRM that builds itself from your inbox and lets you shape pipelines, records and views to fit. It is actually free, checked 26 Dec 2026, and its free plan covers up to 3 seats. EngageBay and Streak are also verified free, checked 26 Dec 2026: EngageBay is an all-in-one CRM for small business, and Streak is a CRM that lives inside Gmail. HubSpot's pricing is not verified — its pricing page was a JavaScript shell with no readable plan data on 26 Dec — so check its pricing page before you pay. Close is paid-only, with a 14-day trial. Three of the five are free; the other two are listed because they genuinely do CRM, and their badges say so.",
+   "slug": "free-crm",
+   "title": "How to find a free CRM (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://attio.com|https://engagebay.com|https://streak.com/ai|https://hubspot.com|https://close.com",
+   "text_hash": "41a79af988c10b77"
+  },
+  {
+   "aliases": [
+    "email automation",
+    "automate email marketing"
+   ],
+   "date_published": "2026-12-27",
+   "faq": [
+    {
+     "a": "Start with Mailchimp if you sell anything: import your audience or connect your store, pick a ready-made journey like a welcome series, write the emails in the journey and set when each sends, then check opens and clicks and fix the weakest email. Its free plan covers a small audience and needs no card, and it was checked free on 26 Dec 2026. If you want something simpler, start with MailerLite: import your subscribers and group them, build a landing page to grow the list, set up a welcome automation for new subscribers, and send your first campaign and check the opens. If your store already has shoppers, Klaviyo is the better first try — its flows trigger on what shoppers actually do.",
+     "q": "Which tool should I try first?"
+    },
+    {
+     "a": "The limits are in each tool's own record, checked 26 Dec 2026. Mailchimp's free plan covers a small audience, and sending limits grow with paid plans — no subscriber number is stated in its record, so do not assume one. MailerLite's free plan covers up to 1,000 subscribers; more is paid. Klaviyo's free plan covers up to 250 profiles and 500 emails a month. Mailmodo and ActiveCampaign have no free plan at all: Mailmodo is paid-only, and ActiveCampaign is paid-only with a trial first. If your list is under 1,000 subscribers, MailerLite's free plan fits on paper; if it is under 250 profiles, Klaviyo's does. Check the numbers against your actual list before you import it anywhere.",
+     "q": "What are the free limits?"
+    },
+    {
+     "a": "A list of people to email — every tool's steps begin with one. Mailchimp asks you to import your audience or connect your store. MailerLite asks you to import your subscribers and group them, and to build a landing page to grow the list. Klaviyo asks you to connect your store so it sees what shoppers do. Mailmodo asks you to import your contacts and segment them. ActiveCampaign asks you to import your contacts and segment them by behaviour. You do not need the automation designed in advance: all five offer ready-made journeys or flows — a welcome series, an abandoned cart, a welcome automation — that you turn on and edit. Start with one journey, send it, check the opens and clicks, and fix the weakest email before you build a second one.",
+     "q": "What do I need before I start?"
+    }
+   ],
+   "last_updated": "2026-12-27",
+   "query": "Automate emails",
+   "short_answer": "Use Mailchimp — email and SMS marketing with automation journeys: welcome emails, abandoned carts and follow-ups that send themselves. It is actually free, checked 26 Dec 2026, and its free plan covers a small audience. MailerLite and Klaviyo are also verified free, checked 26 Dec 2026: MailerLite for simple automated emails and landing pages, Klaviyo for automated ecommerce emails that follow shopper behaviour. Mailmodo and ActiveCampaign are paid-only — trial first — and they are in this five because they genuinely do email automation, not because they are free.",
+   "slug": "automate-emails",
+   "title": "How to automate emails (5 verified tools)",
+   "verified_five_checked": "2026-12-26",
+   "verified_five_fingerprint": "https://mailchimp.com|https://mailerlite.com|https://klaviyo.com|https://mailmodo.com|https://activecampaign.com",
+   "text_hash": "798c7cb242d095a7"
+  }
+ ],
+ "note": "Hand-written text only. The tool list is NEVER stored here — guides render their Verified-5 live from search(query). verified_five_fingerprint / verified_five_checked / last_updated are written by build_guides.py. aliases: extra discovery strings (niche-tile queries) that link to this guide; the guide always renders its canonical query."
+}

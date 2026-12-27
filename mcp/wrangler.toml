@@ -1,0 +1,7 @@
+# SolveFind MCP — Cloudflare Workers config (free tier).
+# Deploy needs the owner's Cloudflare login tap (see mcp/README.md §2).
+# No account id, no API token, no secrets live in this file.
+name = "solvefind-mcp"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+workers_dev = true

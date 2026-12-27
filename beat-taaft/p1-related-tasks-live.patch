@@ -1,0 +1,91 @@
+--- index.html (live, v30)
++++ index.html (P1-11 related tasks)
+@@ -274,6 +274,17 @@
+ .landed-card .why{margin-top:4px}
+ .landed-card .actions{flex-direction:row;align-items:center}
+ @media(max-width:640px){.landed-card{grid-template-columns:1fr}.landed-card .actions{grid-column:1}}
++
++/* Related problems (P1-11) — bottom-of-answer pivot to a neighbouring
++   problem. Compact tile-style buttons; counts are SolveFind's own
++   genuine-match totals, computed at render time. */
++.related{margin-top:28px;border-top:2px solid var(--ink);padding-top:16px}
++.related h3{font-size:clamp(1.3rem,2.6vw,1.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-top:6px}
++.related-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
++.related-link{border:1px solid var(--hair-strong);background:var(--card);border-radius:4px;padding:14px 16px;min-height:64px;display:flex;flex-direction:column;gap:4px;text-align:left;min-width:180px;flex:1 1 200px}
++.related-link:hover{border-color:var(--ink)}
++.related-link b{font-size:15.5px;font-weight:700;letter-spacing:-.01em}
++.related-link .mono{font-size:11.5px;color:var(--muted);letter-spacing:.06em}
+ 
+ /* category cards */
+ .catgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:16px}
+@@ -905,6 +916,60 @@
+  {cat:'business',q:'write a CV',t:'Write a CV',d:'A resume recruiters actually read.'},
+  {cat:'research',q:'compress a pdf',t:'Compress a PDF',d:'Smaller file, same document.'}
+ ];
++/* ---------- Related problems (P1-11) — the task graph, derived ----------
++   Rule 1: same-category tiles (at most 3). Rule 2: exactly one
++   cross-category neighbour, fixed by workflow in RELATED_NEIGHBOUR.
++   Every candidate is run through search() at render time: the count is
++   SolveFind's own genuine-match total (allGenuine.length), and a tile
++   whose query returns an empty answer is excluded. The current problem
++   is never linked — neither by exact query match nor by a tile that
++   resolves to the same category+sub as the answer. */
++const RELATED_NEIGHBOUR={
++  excel:{q:'summarise a pdf',t:'Summarise a document'},
++  website:{q:'make a logo',t:'Make a logo'},
++  video:{q:'generate an image',t:'Generate an image'},
++  design:{q:'edit a video',t:'Edit a video'},
++  research:{q:'Excel formula problem',t:'Excel formulas'},
++  travel:{q:'search for answers',t:'Search with sources'},
++  language:{q:'organise my notes',t:'Organise my notes'},
++  business:{q:'Excel formula problem',t:'Excel formulas'},
++  email:{q:'find a free CRM',t:'Find a free CRM'}
++};
++let relatedCache={q:'',n:-1,html:''};
++function relatedProblems(r){
++  if(!r||!r.category||!r.count)return [];
++  const q0=(state.query||'').trim().toLowerCase();
++  const out=[];
++  const consider=tile=>{
++    if(!tile)return;
++    if(tile.q.trim().toLowerCase()===q0)return;
++    if(out.some(o=>o.q===tile.q))return;
++    let rr=null;
++    try{rr=search(tile.q,{voteStore,sort:'best',freeOnly:false});}catch(e){rr=null;}
++    if(!rr)return;
++    const n=(rr.allGenuine?rr.allGenuine.length:rr.genuineCount)||0;
++    if(n<1)return; /* never link to an honest-empty problem */
++    if(r.sub&&rr.category===r.category&&rr.sub===r.sub)return; /* same job, different wording — not a pivot */
++    out.push({q:tile.q,t:tile.t,cat:tile.cat,count:n});
++  };
++  const same=NICHE_TILES.filter(t=>t.cat===r.category);
++  for(const t of same){if(out.length>=3)break;consider(t);}
++  const nb=RELATED_NEIGHBOUR[r.category];
++  if(nb&&out.length<4){const tile=NICHE_TILES.find(t=>t.q===nb.q);if(tile)consider(tile);}
++  return out.slice(0,4);
++}
++function relatedHtml(r){
++  if(relatedCache.q===state.query&&relatedCache.n===TOOLS.length)return relatedCache.html;
++  let html='';
++  const links=relatedProblems(r);
++  if(links.length){
++    html='<section class="related" aria-label="Related problems"><p class="eyebrow">Related problems</p><h3>Not quite it? Try a neighbouring problem.</h3><div class="related-links">'
++      +links.map(l=>'<button type="button" class="related-link" data-niche="'+esc(l.q)+'"><b>'+esc(l.t)+'</b><span class="mono">'+esc(l.cat)+' \u00b7 '+l.count+' verified tool'+(l.count===1?'':'s')+'</span></button>').join('')
++      +'</div></section>';
++  }
++  relatedCache={q:state.query,n:TOOLS.length,html};
++  return html;
++}
+ const qInput=$('#q'),resultsArea=$('#resultsArea'),demoBadge=$('#demoBadge'),demoTitle=$('#demoTitle');
+ 
+ /* ---------- data load ---------- */
+@@ -1397,7 +1462,8 @@
+     +compareHtml(shown)
+     +'<div class="whybox"><h3>Why these '+(shown.count===VERIFIED_COUNT?VERIFIED_COUNT:shown.count)+'?</h3><p>Ranked by genuine match to &ldquo;'+esc(state.query)+'&rdquo; — '+(r.intent?('intent <b>'+esc(r.intent)+'</b>'):(r.category?('category <b>'+esc(CATS[r.category].name)+'</b>'+(r.sub?' · job <b>'+esc(r.sub)+'</b>':'')):'name match'))+'. '+(shown.filledCount>0?(shown.filledCount+' slot'+(shown.filledCount===1?' is':'s are')+' marked &ldquo;Related&rdquo; above — '+(shown.filledCount===1?'a related tool':'related tools')+' from the same category, not '+(shown.filledCount===1?'an exact match':'exact matches')+' — the catalog has fewer than 5 exact matches for this problem.'):(shown.count===VERIFIED_COUNT?'All five are exact matches.':'All '+shown.count+' shown are exact matches — fewer than five verified tools genuinely do this, so the list stops there instead of padding.'))+' Each card shows the date, time and method of its own last alive-check. No tool paid to be here — there is no paid slot to buy. Most voted ranks by Wilson score, so one vote can&rsquo;t crown a tool.</p><p class="nopay"><b>No paid placements — ever.</b></p></div>'
+     +showAllHtml(shown)
+-    +moreToolsHtml(state.query);
++    +moreToolsHtml(state.query)
++    +relatedHtml(shown);
+   const cb=$('#copyAnswer');
+   if(cb)cb.addEventListener('click',()=>copyAnswerList(cb));
+ }
