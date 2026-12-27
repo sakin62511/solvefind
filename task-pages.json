@@ -133,6 +133,46 @@
    "slug": "category-research",
    "title": "Research — verified tools | SolveFind",
    "verified_five_fingerprint": "https://www.perplexity.ai/|https://you.com/|https://openai.com/index/introducing-deep-research/|https://www.researchgate.net/|https://matrices.app/"
+  },
+  {
+   "slug": "write-a-cover-letter",
+   "title": "Write a cover letter — 5 verified tools | SolveFind",
+   "query": "Write a cover letter",
+   "description": "Use Cover Letter AI — upload your CV, paste the job description, and it writes a cover letter you can tune to the job.",
+   "category": "business",
+   "kind": "task",
+   "date_published": "2026-12-27",
+   "verified_five_fingerprint": "https://coverletter-ai.com|https://aicoverlettercreator.com|https://coverler.com|https://coverdoc.ai|https://lazyapply.com/cover-letter-generator"
+  },
+  {
+   "slug": "translate-a-document",
+   "title": "Translate a document — 5 verified tools | SolveFind",
+   "query": "Translate a document",
+   "description": "Use Immersive Translate — a browser extension that translates whole web pages, PDFs and video subtitles side by side with the original.",
+   "category": "language",
+   "kind": "task",
+   "date_published": "2026-12-27",
+   "verified_five_fingerprint": "https://immersivetranslate.com/en|https://aitranslatedocs.com|https://laratranslate.com/translate|https://deepl.com|https://doc2lang.com"
+  },
+  {
+   "slug": "record-my-screen",
+   "title": "Record my screen — 5 verified tools | SolveFind",
+   "query": "Record my screen",
+   "description": "Use ScreenApp — record in the browser with nothing to install, and it transcribes the recording and turns it into notes.",
+   "category": "video",
+   "kind": "task",
+   "date_published": "2026-12-27",
+   "verified_five_fingerprint": "https://screenapp.io|https://screenstory.io|https://loom.com|https://obsproject.com|https://gemoo.com/focusee"
+  },
+  {
+   "slug": "remove-noise-from-audio",
+   "title": "Remove noise from audio — 5 verified free tools | SolveFind",
+   "query": "Remove noise from audio",
+   "description": "Use Noiseremoval.net — upload your audio or video and the AI takes the background noise out in one click.",
+   "category": "audio",
+   "kind": "task",
+   "date_published": "2026-12-27",
+   "verified_five_fingerprint": "https://noiseremoval.net|https://podcast.adobe.com/enhance|https://audo.ai|https://voicecleaner.ai|https://crystalsound.ai"
   }
  ]
 }

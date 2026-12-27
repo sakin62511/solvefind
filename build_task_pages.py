@@ -41,7 +41,8 @@ BASE_URL = 'https://solvefind.ai'  # see task-pages.json base_url_note
 CAT_LABEL = {'excel': 'Excel & spreadsheets', 'website': 'Website development',
              'video': 'Video editing', 'design': 'Graphic design', 'research': 'Research',
              'travel': 'Travel & trip planning', 'language': 'Language learning',
-             'business': 'Business tools', 'email': 'Email automation'}
+             'business': 'Business tools', 'email': 'Email automation',
+             'audio': 'Audio tools'}
 
 
 def related_links(page, pages):
