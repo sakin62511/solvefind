@@ -198,6 +198,10 @@
   {
    "change": "P0-1 tranche 2 (27 Dec 2026): Jules, Remove.bg and Matrices demoted as dead (website 733 -> 730); 20 tools promoted to verified (website 730 -> 750: cover letter x5, translate x5, record x5, noise x5); checked in last 30 days 738 -> 758; not yet verified 34,374 -> 34,357; dead removed 1 -> 4. App unchanged at 723 (app migration is a separate fix); website/app difference 10 -> 27 (9 named divergences + 20 tranche-2 tools not yet in the app DB, minus Jules/Matrices, now website-demoted but still app-active). tools-extended.json flags synced in both copies (737 -> 750).",
    "date": "2026-12-27"
+  },
+  {
+   "change": "VideoAI (https://videoai.work) demoted as dead on the APP 27 Dec 2026 by the vm-lychee guard-test import — HTTP 500 repeated 5xx after retries (retry-then-dead rule working, not an error). Recorded directly in deadRemoved (demotedOn: app) because imports cannot write the export newlyDead, so the merge script never sees import demotions; dead removed 4 -> 5. No headline numbers changed: ledger headlines update only on a sweepComplete export.",
+   "date": "2026-12-27"
   }
  ],
  "checkedAndFailed": {
@@ -262,7 +266,7 @@
   "App count 723 verified via migration 0013 (Wix AI re-promoted) + catalogVersion action (version 12); previously 676 was parent-reported from migration 0011."
  ],
  "deadRemoved": {
-  "count": 4,
+  "count": 5,
   "entries": [
    {
     "category": "excel",
@@ -308,6 +312,17 @@
     "reason": "Domain expired and parked: browser text fetch + curl of https://matrices.app/ on 27 Dec 2026 return the Porkbun \"domain for sale\" page — \"matrices.app is registered at Porkbun. It has expired and is currently for sale at auction.\" No tool content remains.",
     "url": "https://matrices.app/",
     "checkMethod": "browser text fetch + web search, body inspected, 2026-12-27"
+   },
+   {
+    "category": "video",
+    "dateDemoted": "2026-12-27",
+    "demotedOn": [
+     "app"
+    ],
+    "name": "VideoAI",
+    "reason": "HTTP 500 (repeated 5xx after retries) — demoted by the vm-lychee guard-test import 27 Dec 2026 (retry-then-dead rule: 5xx is dead only after retries). The rule working, not an error. Recorded directly in this file because the import path cannot write the export newlyDead (known gap: imports patch the stored export in place but never write newlyDead, so update-ledger-from-export.mjs never sees import demotions). Source file: beat-taaft/vm-liveness-import-guard-test-2026-12-27.json.",
+    "url": "https://videoai.work",
+    "checkMethod": "VM lychee checker (guard-test import), retry-then-dead rule, 2026-12-27"
    }
   ]
  },
@@ -350,7 +365,7 @@
   "Whether Remove.bg's listing should keep the Remove.bg name while its stored URL is Canva's background remover (vendor sunset) — the redirect is verified vendor-owned; the naming/presentation call is open."
  ],
  "verifiedAlive": {
-  "app": 723,
+  "app": 757,
   "difference": 27,
   "differenceTools": [
    "Julius AI",
@@ -365,7 +380,45 @@
   ],
   "reconciliation": "The website keeps 10 of the former 11 verified (733) because its stored evidence for 9 of them is a real browser fetch that returned the live page on 26 Dec 2026 02:22 +06:00 (browser_verified.json). The app demoted all 11 (676 = 687 - 11) via migration 0011 after its live curl re-checks returned bot walls, then re-promoted Wix AI via migration 0013 after two-route curl re-checks returned HTTP 200 with the real homepage (723 = 722 + 1). The two surfaces used different check methods on the same live sites and got different answers: curl is bot-walled, a real browser fetch is not. Neither count is wrong as a record of its own method; the counts differ because the methods differ. This ledger's second-route re-check (26 Dec 2026 ~21:34-21:40 Dhaka) reproduces the app's curl result for 9 of the former 11 (8x 403 Cloudflare 'Just a moment...' challenge, SciSpace 202 AWS WAF challenge, Remove.bg destination 403) and contradicts it for 1 (Wix AI: HTTP 200, 2.7 MB real homepage, on both curl routes) — Wix has since been re-promoted on the app. None of the 10 is dead: all 10 are blocked-not-dead. The app's demotion was a conservative curl-only call, not a death verdict; the website's keep-verified rests on the 02:22 browser-fetch evidence, which this re-check neither confirms nor refutes (curl cannot see past the bot wall). The honest public line is: website 733 verified (9 of them browser-fetch-only among the former 11), app 723 verified (10 demoted on curl evidence, Wix re-promoted on curl-alive evidence), 0 of the 10 dead.",
   "website": 750,
-  "reconciliationAddendum20261227": "27 Dec 2026 (tranche 2): website 750, app 723, difference 27 = 9 named divergences (the 10 of 26 Dec minus Remove.bg, now demoted on both surfaces) + 20 tranche-2 tools not yet in the app DB - 2 (Jules, Matrices: website-demoted, still app-active until the app migration lands). The 26 Dec reconciliation string above is the pre-tranche-2 record and is left as written."
+  "reconciliationAddendum20261227": "27 Dec 2026 (tranche 2): website 750, app 723, difference 27 = 9 named divergences (the 10 of 26 Dec minus Remove.bg, now demoted on both surfaces) + 20 tranche-2 tools not yet in the app DB - 2 (Jules, Matrices: website-demoted, still app-active until the app migration lands). The 26 Dec reconciliation string above is the pre-tranche-2 record and is left as written.",
+  "verifiedAliveTrue": 754,
+  "unearnedAliveCount": 3,
+  "aliveDateWithdrawn": [
+   {
+    "flipWithdrawn": true,
+    "name": "SciSpace",
+    "priorAliveCheckedAt": "2026-12-27",
+    "reason": "Alive date 2026-12-27 rests on wrong-URL evidence: the 21:03 batch checked aifiesta.ai, not scispace.com. Real-URL re-check 27 Dec 2026: blocked 403. See Phase 1 close (beat-taaft/phase1-close-2026-12-27.md).",
+    "restoredTo": null,
+    "status": "unearned-pending",
+    "toolId": 703,
+    "url": "https://scispace.com/",
+    "withdrawnAt": null
+   },
+   {
+    "flipWithdrawn": true,
+    "name": "Scholarcy",
+    "priorAliveCheckedAt": "2026-12-27",
+    "reason": "Alive date 2026-12-27 rests on wrong-URL evidence: the 21:03 batch checked gita.kishans.in, not scholarcy.com. Real-URL re-check 27 Dec 2026: blocked 403. See Phase 1 close (beat-taaft/phase1-close-2026-12-27.md).",
+    "restoredTo": null,
+    "status": "unearned-pending",
+    "toolId": 706,
+    "url": "https://www.scholarcy.com/",
+    "withdrawnAt": null
+   },
+   {
+    "flipWithdrawn": true,
+    "name": "Claude",
+    "priorAliveCheckedAt": "2026-12-27",
+    "reason": "Alive date 2026-12-27 rests on wrong-URL evidence: the 21:03 batch checked hubspot.com, not claude.ai. Real-URL re-check 27 Dec 2026: blocked 403. See Phase 1 close (beat-taaft/phase1-close-2026-12-27.md).",
+    "restoredTo": null,
+    "status": "unearned-pending",
+    "toolId": 715,
+    "url": "https://claude.ai",
+    "withdrawnAt": null
+   }
+  ],
+  "qualifier": "757 app / 3 unearned, pending passphrase / 754 true-evidence"
  },
  "promotions": {
   "count": 20,
@@ -572,5 +625,21 @@
     "checkedDate": "2026-12-27"
    }
   ]
- }
+ },
+ "sweepHistory": [
+  {
+   "runDate": "2026-12-28",
+   "sweepStarted": "2026-12-27",
+   "sweepComplete": false,
+   "checkedThisRun": 675,
+   "newlyVerified": 0,
+   "newlyDeadAdded": 0,
+   "blocked": 0,
+   "inconclusive": 675,
+   "pending": 34396,
+   "verifiedAliveApp": 757,
+   "verifiedAliveTrue": 754,
+   "unearnedAliveCount": 3
+  }
+ ]
 }

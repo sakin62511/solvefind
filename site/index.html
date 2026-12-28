@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SolveFind — Type your problem. Get the 5 verified tools that solve it.</title>
-<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, audio, design, research, travel, language, business, email — and get the 5 verified AI tools that solve it. 35,107 tools listed, 750 verified alive, 34,357 not yet verified, 27 Dec 2026. No paid placements, ever. Search in English or Bangla.">
+<meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, audio, design, research, travel, language, business, email — and get the 5 verified AI tools that solve it. 35,107 tools listed, 750 verified alive (website browser-fetch), 34,357 not yet verified, 27 Dec 2026. No paid placements, ever. Search in English or Bangla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
@@ -135,6 +135,9 @@ button{font-family:inherit;cursor:pointer}
 .trust .stat b.small{font-size:clamp(1.35rem,2.6vw,2rem);letter-spacing:0;white-space:nowrap}
 .trust .stat>span{display:block;margin-top:6px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--on-dark-muted)}
 .trust .stat>span.src{display:block;margin-top:2px;letter-spacing:.04em;text-transform:none;color:var(--on-dark-muted);font-size:11px}
+/* trust-strip qualifier (Phase 2): the app's true verified-alive count — static text, see the HTML comment where it renders */
+.trust-qual{margin:10px 0 0;font-size:14px;font-weight:600;color:var(--on-dark)}
+.trust-qual span{font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.04em;color:var(--on-dark-muted)}
 @media(max-width:720px){ .trust{grid-template-columns:repeat(2,1fr)} }
 
 /* ---------- live demo / results ---------- */
@@ -547,11 +550,13 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <!-- trust strip: oversized mono numbers, each labelled with its source -->
     <div class="trust" id="trustStrip" aria-label="Verification numbers">
       <div class="stat"><b><span class="count" data-count="35107">0</span></b><span>Tools listed</span><span class="src">Source: catalog, 26 Dec 2026</span></div>
-      <div class="stat"><b><span class="count" data-count="750">0</span></b><span>Verified alive</span><span class="src">Source: link check, 27 Dec 2026</span></div>
+      <div class="stat"><b><span class="count" data-count="750">0</span></b><span>Verified alive</span><span class="src">Source: website browser-fetch, 27 Dec 2026</span></div>
       <div class="stat"><b><span class="count" data-count="101">0</span></b><span>Actually free</span><span class="src">Source: vendor pricing page read 27 Dec 2026, no card</span></div>
       <div class="stat"><b class="small">27 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 758 tools checked</span></div>
       <div class="stat"><b><span class="count" data-count="0">0</span></b><span>Paid placements</span><span class="src">Source: SolveFind policy — ever</span></div>
     </div>
+    <!-- QUALIFIER (static, 27 Dec 2026 — Phase 2): the app's true verified-alive count, from the live liveness export triple (verifiedAliveTrue / unearnedAliveCount). The strip's 750 above is the WEBSITE count (separate surface, separate evidence) — this line is the app count, labelled as such so the two numbers never read as one. Static text: regenerate from the live export whenever the triple moves, then republish (publish is owner-only). The ledger-driven renderLedger qualifier updates itself from verification-ledger.json on the next merge. -->
+    <p class="trust-qual">754 verified alive (3 unearned dates pending re-check) <span>Source: app liveness export, 27 Dec 2026</span></p>
   </div>
 </section>
 
@@ -568,6 +573,8 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
 <!-- ============ 01 · JUST LANDED ============ -->
 <section class="block" id="just-landed">
   <div class="sec-head"><span class="num">01</span><h2>Just landed — newly verified</h2><p>Newly verified tools appear here first.</p></div>
+  <!-- QUALIFIER (static, 27 Dec 2026 — Phase 2): same static text as the trust strip; regenerate from the live liveness export triple (verifiedAliveTrue / unearnedAliveCount) when the counts move, then republish. This line sits outside #landedList, so renderJustLanded never overwrites it. -->
+  <p class="note"><b>754 verified alive (3 unearned dates pending re-check)</b> — app count. Source: app liveness export, 27 Dec 2026; see verification ledger.</p>
   <div id="landedList"><div class="empty"><p>No new verifications yet — newly verified tools appear here first after the next daily batch (~04:10).</p></div></div>
 </section>
 
@@ -597,7 +604,7 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
     <article><h3>4 · Votes, ranked honestly</h3><p>Votes are a community signal, not a verified fact — one vote per tool per browser, and they re-order the five, never choose them. &ldquo;Most voted&rdquo; ranks by Wilson score, so one vote can&rsquo;t crown a tool: a tool with 1 vote never outranks one with 95. <span id="voteSourceLine">Vote counts: last synced 27 Dec 2026 — votes cast here count on this browser until the next server sync.</span></p><span class="mono">RULE: WILSON SCORE · ONE VOTE PER TOOL PER BROWSER</span></article>
     <article><h3>5 · Light by design</h3><p id="perfBudgetLine">This page loads in under 1.5 MB. The verified tools ship with the page; the full 35,107-tool directory is searched from small index files that load only when your search needs them. Last measured 27 Dec 2026: 0.79 MB transferred, largest file index.html (799,230 B).</p><span class="mono">BUDGET: HOMEPAGE &lt; 1.5 MB · LARGEST SHARD research-papers (2,682,521 B / 576,060 B gz)</span></article>
   </div>
-  <p class="logline" id="verifyLog">Verification log — last run 27 Dec 2026 · 35,107 tools listed · 750 verified alive · 34,357 not yet verified, being checked in daily batches · 101 actually free · 6 free badges overdue for re-check (no dated read on record) · 23 paid-only · 628 pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · 4 dead removed (latest: 27 Dec 2026) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
+  <p class="logline" id="verifyLog">Verification log — last run 27 Dec 2026 · 35,107 tools listed · 750 verified alive (website browser-fetch, 27 Dec 2026) · 34,357 not yet verified, being checked in daily batches · 101 actually free · 6 free badges overdue for re-check (no dated read on record) · 23 paid-only · 628 pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · 4 dead removed (latest: 27 Dec 2026) · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool&rsquo;s features were tested.</p>
   <p class="perf-budget" id="perfBudget"><b>Performance budget.</b> Our homepage must load in under 1.5 MB total, measured cold on a Moto G Power over Slow 4G. Last measured 27 Dec 2026: 0.79 MB cold, 0.76 MB repeat. We count everything the page fetches, including the tool catalog in the background — a budget that ignored it would be a lie. If a change would push the homepage over budget, it doesn&rsquo;t ship until something else gets smaller.</p>
   <!-- Public verification ledger: static last-known values (27 Dec 2026) render
        immediately; verification-ledger.json refreshes this block in the
@@ -1500,7 +1507,7 @@ function refreshTrustStatsFromManifest(m){
   if(counts[2])counts[2].setAttribute('data-count',String(t.freeN));
   $$('#trustStrip .count').forEach(function(el){const target=parseInt(el.getAttribute('data-count'),10);if(!Number.isNaN(target))el.textContent=target.toLocaleString('en-US');});
   const log=$('#verifyLog');
-  if(log)log.textContent='Verification log — last run 27 Dec 2026 · '+t.total.toLocaleString('en-US')+' tools listed · '+alive+' verified alive · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+t.freeN+' actually free · '+overdueSegmentFromManifest(t.overdue)+' · '+t.paidN+' paid-only · '+t.unverN+' pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · '+ledgerDeadCount+' dead removed (latest: '+ledgerDeadLatest+') · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
+  if(log)log.textContent='Verification log — last run 27 Dec 2026 · '+t.total.toLocaleString('en-US')+' tools listed · '+alive+' verified alive (website browser-fetch, 27 Dec 2026) · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+t.freeN+' actually free · '+overdueSegmentFromManifest(t.overdue)+' · '+t.paidN+' paid-only · '+t.unverN+' pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · '+ledgerDeadCount+' dead removed (latest: '+ledgerDeadLatest+') · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
 }
 /* Performance line: data-driven from the manifest measurement. If a later
    change pushes the homepage over the 1.5 MB budget, the paragraph says so
@@ -1563,6 +1570,15 @@ function renderLedger(d){
     +'</span></li>').join('');
   const states=['ok','broken','blocked','never-checked'].filter(k=>legend[k])
     .map(k=>'<li><span class="ledger-state '+k+'">'+k+'</span> '+esc(legend[k])+'</li>').join('');
+  /* Phase 2 qualifier: the ledger's "Verified alive — this app" stat is
+     the app count, which still includes the unearned alive dates. The
+     triple (verifiedAliveTrue / unearnedAliveCount) arrives via the
+     ledger merge from the live liveness export — render the qualifier
+     from those numbers only when they are present; older ledgers show
+     nothing rather than a guessed number. */
+  const qualHtml=(Number.isFinite(d.verifiedAlive.verifiedAliveTrue)&&Number.isFinite(d.verifiedAlive.unearnedAliveCount)&&d.verifiedAlive.unearnedAliveCount>0)
+    ?'<p class="note"><b>'+num(d.verifiedAlive.verifiedAliveTrue)+' verified alive ('+num(d.verifiedAlive.unearnedAliveCount)+' unearned date'+(d.verifiedAlive.unearnedAliveCount===1?'':'s')+' pending re-check)</b>. The app count above still includes '+num(d.verifiedAlive.unearnedAliveCount)+' tool'+(d.verifiedAlive.unearnedAliveCount===1?'':'s')+' whose alive date rests on wrong-URL evidence, pending the owner\u2019s re-check.</p>'
+    :'';
   block.innerHTML='<h3>Verification ledger — the receipts.</h3>'
     +'<p class="ledger-sub">Other directories only ever count up. This is the full account, dated: what was checked, what is alive, what is blocked, and what died and was removed. A dead count only moves on evidence — a named tool, a reason, a date.</p>'
     +'<div class="ledger-stats">'
@@ -1581,7 +1597,7 @@ function renderLedger(d){
     +'<h4>Website vs app — reconciled, not merged</h4>'
     +'<p class="note">Website: <b>'+num(d.verifiedAlive.website)+' verified</b>. App: <b>'+num(d.verifiedAlive.app)+' verified</b>. The difference is '+num(d.verifiedAlive.difference)+' tools demoted on the app on curl evidence alone — curl hits their bot walls (403, one 202 WAF challenge), while the website&rsquo;s stored evidence is a real browser fetch that returned the live page on '+esc(fmtLedgerDate(d.lastSweepDate))+'. <b>0 of the '+num(d.verifiedAlive.difference)+' is dead</b> — all '+num(d.verifiedAlive.difference)+' are blocked, not dead.'
     +okHtml
-    +' Neither count is silently merged into the other; the methods differ, so the counts differ, and both are stated.</p>'
+    +' Neither count is silently merged into the other; the methods differ, so the counts differ, and both are stated.</p>'+qualHtml
     +'<h4>Blocked, not dead — '+num(d.blockedNotDead.count)+', each with its check</h4>'
     +'<p class="note">A bot wall is not a death certificate. These '+num(d.blockedNotDead.count)+' answer with bot protection or a login gate; each keeps its last check method and date in the open, so staleness stays visible.</p>'
     +'<ul class="ledger-tools">'+rows+'</ul>'
@@ -1834,8 +1850,11 @@ function platformModalLine(t){
    Every field is optional and omitted when unknown. No field here is
    populated from memory or from TAAFT: releasedAt / version / country /
    priceFrom exist only when a dated vendor-page read recorded them
-   (metadata-reads / pricing-reads logs). Today no tool carries any of
-   them, so detailsHtml returns '' until the first population run lands.
+   (metadata-reads / pricing-reads logs). Populated 27 Dec 2026 (P1-10):
+   49 Verified-5 tools carry at least one field — priceFrom 36,
+   releasedAt 16, version 6, country 25 — each from a dated vendor-page
+   read. detailsHtml renders a Details block whenever at least one
+   metadata field exists, and returns '' only for tools with none.
    Release age is computed at render time, never stored. No star rating,
    no video demo, no view count — none of those has verified evidence. */
 function saveCountFor(t){return (serverSavesByUrl&&serverSavesByUrl[t.url])||0;}
@@ -2798,7 +2817,7 @@ function refreshTrustStatsFromManifest(m){
   if(counts[1])counts[1].setAttribute('data-count',String(alive));
   if(counts[2])counts[2].setAttribute('data-count',String(t.freeN));
   const log=$('#verifyLog');
-  if(log)log.textContent='Verification log — last run 27 Dec 2026 · '+t.total.toLocaleString('en-US')+' tools listed · '+alive+' verified alive · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+t.freeN+' actually free · '+overdueSegmentFromManifest(t.overdue)+' · '+t.paidN+' paid-only · '+t.unverN+' pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · '+ledgerDeadCount+' dead removed (latest: '+ledgerDeadLatest+') · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
+  if(log)log.textContent='Verification log — last run 27 Dec 2026 · '+t.total.toLocaleString('en-US')+' tools listed · '+alive+' verified alive (website browser-fetch, 27 Dec 2026) · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+t.freeN+' actually free · '+overdueSegmentFromManifest(t.overdue)+' · '+t.paidN+' paid-only · '+t.unverN+' pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · '+ledgerDeadCount+' dead removed (latest: '+ledgerDeadLatest+') · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
 }
 
 /* ---------- count-up trust strip ---------- */

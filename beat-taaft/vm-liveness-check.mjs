@@ -6,7 +6,11 @@
 //   URLs, maps EACH lychee result through the decideCheck classifier rules
 //   from server/src/actions.ts, and writes a JSON results file in the
 //   recordLivenessResults input shape ({source: "vm-lychee", results: [...]}),
-//   ready for the coordinator to import into the app.
+//   ready for the coordinator to import into the app. Each result carries
+//   the exact URL actually checked (Fix 1.5, URL-vs-id guard): the import
+//   action canonicalizes it against the live catalog row for the toolId
+//   and rejects a mismatch, so a mis-zipped url list can never flip the
+//   wrong tools again.
 //
 // INPUT (documented choice)
 //   --input <file>: a JSON array of tool URLs. Each element is either:
@@ -367,6 +371,12 @@ async function main() {
     counts[m.kind] += 1;
     return {
       toolId: tool.toolId,
+      // Fix 1.5 (URL-vs-id guard): the exact URL actually checked for
+      // this toolId. recordLivenessResults canonicalizes this against
+      // the live catalog row for the toolId and rejects a mismatch —
+      // the 21:03 batch zipped a url list onto the wrong toolIds and
+      // the import accepted it. Never drop or re-derive this field.
+      url: tool.url,
       kind: m.kind,
       reason: m.reason,
       httpStatus: m.httpStatus,

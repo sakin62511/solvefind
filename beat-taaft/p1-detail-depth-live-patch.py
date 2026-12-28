@@ -87,8 +87,11 @@ EDITS.append(('detailsHtml + helpers', """function platformModalLine(t){
    Every field is optional and omitted when unknown. No field here is
    populated from memory or from TAAFT: releasedAt / version / country /
    priceFrom exist only when a dated vendor-page read recorded them
-   (metadata-reads / pricing-reads logs). Today no tool carries any of
-   them, so detailsHtml returns '' until the first population run lands.
+   (metadata-reads / pricing-reads logs). Populated 27 Dec 2026 (P1-10):
+   49 Verified-5 tools carry at least one field — priceFrom 36,
+   releasedAt 16, version 6, country 25 — each from a dated vendor-page
+   read. detailsHtml renders a Details block whenever at least one
+   metadata field exists, and returns '' only for tools with none.
    Release age is computed at render time, never stored. No star rating,
    no video demo, no view count — none of those has verified evidence. */
 function saveCountFor(t){return (serverSavesByUrl&&serverSavesByUrl[t.url])||0;}
