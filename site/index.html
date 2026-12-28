@@ -7,7 +7,8 @@
 <meta name="description" content="Don't pick from 100 tools. Type your problem — Excel, website, video, audio, design, research, travel, language, business, email — and get the 5 verified AI tools that solve it. 35,107 tools listed, 750 verified alive (website browser-fetch), 34,357 not yet verified, 27 Dec 2026. No paid placements, ever. Search in English or Bangla.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;500;700&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"SolveFind","description":"Type your problem. Get the 5 verified AI tools that solve it.","inLanguage":["en","bn"]}
 </script>
@@ -549,9 +550,9 @@ footer .mono{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
 
     <!-- trust strip: oversized mono numbers, each labelled with its source -->
     <div class="trust" id="trustStrip" aria-label="Verification numbers">
-      <div class="stat"><b><span class="count" data-count="35107">0</span></b><span>Tools listed</span><span class="src">Source: catalog, 26 Dec 2026</span></div>
-      <div class="stat"><b><span class="count" data-count="750">0</span></b><span>Verified alive</span><span class="src">Source: website browser-fetch, 27 Dec 2026</span></div>
-      <div class="stat"><b><span class="count" data-count="102">0</span></b><span>Actually free</span><span class="src">Source: vendor pricing page read 27 Dec 2026, no card</span></div>
+      <div class="stat"><b><span class="count" data-count="35107">35,107</span></b><span>Tools listed</span><span class="src">Source: catalog, 26 Dec 2026</span></div>
+      <div class="stat"><b><span class="count" data-count="750">750</span></b><span>Verified alive</span><span class="src">Source: website browser-fetch, 27 Dec 2026</span></div>
+      <div class="stat"><b><span class="count" data-count="102">102</span></b><span>Actually free</span><span class="src">Source: vendor pricing page read 27 Dec 2026, no card</span></div>
       <div class="stat"><b class="small">27 DEC 2026</b><span>Last checked</span><span class="src">Source: verification run, 758 tools checked</span></div>
       <div class="stat"><b><span class="count" data-count="0">0</span></b><span>Paid placements</span><span class="src">Source: SolveFind policy — ever</span></div>
     </div>
@@ -2816,21 +2817,22 @@ function refreshTrustStatsFromManifest(m){
   if(counts[0])counts[0].setAttribute('data-count',String(t.total));
   if(counts[1])counts[1].setAttribute('data-count',String(alive));
   if(counts[2])counts[2].setAttribute('data-count',String(t.freeN));
+  countUp(); /* DeepSeek 28 Dec 2026: manifest refresh re-syncs displayed numbers instantly, no animation */
   const log=$('#verifyLog');
   if(log)log.textContent='Verification log — last run 27 Dec 2026 · '+t.total.toLocaleString('en-US')+' tools listed · '+alive+' verified alive (website browser-fetch, 27 Dec 2026) · '+pending.toLocaleString('en-US')+' not yet verified, being checked in daily batches · '+t.freeN+' actually free · '+overdueSegmentFromManifest(t.overdue)+' · '+t.paidN+' paid-only · '+t.unverN+' pricing not verified · 8 of the 758 checked tools are kept in the catalog but never badged and never in a Verified-5 (4 bot-blocked / login-gated, 4 dead sites) · '+ledgerDeadCount+' dead removed (latest: '+ledgerDeadLatest+') · method: automated link check (curl, one retry) + browser fetch for bot-blocked sites. An HTTP check proves the link is alive — it does not claim the tool’s features were tested.';
 }
 
-/* ---------- count-up trust strip ---------- */
+/* ---------- trust strip numbers: final values, instantly ---------- */
+/* DeepSeek 28 Dec 2026 (Major): the 900 ms count-up made the strip read
+   0, then intermediate numbers, then the final values on every load.
+   The static HTML now carries the final values, so first paint is
+   already correct; this only re-syncs the text from data-count (e.g.
+   after the shard-manifest refresh) — no animation, no intermediate
+   numbers, ever. Name kept so the boot call site is unchanged. */
 function countUp(){
   $$('.count').forEach(el=>{
-    if(reduceMotion){const t=parseInt(el.getAttribute('data-count'),10);if(!Number.isNaN(t))el.textContent=t.toLocaleString('en-US');return;}
-    const start=performance.now(),dur=900;
-    (function tick(now){
-      /* Read the target fresh each frame: the background shard-manifest
-         refresh updates data-count while this may still be animating. */
-      const target=parseInt(el.getAttribute('data-count'),10);
-      if(Number.isNaN(target))return;
-      const p=Math.min(1,(now-start)/dur);el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('en-US');if(p<1)requestAnimationFrame(tick);})(start);
+    const target=parseInt(el.getAttribute('data-count'),10);
+    if(!Number.isNaN(target))el.textContent=target.toLocaleString('en-US');
   });
 }
 
