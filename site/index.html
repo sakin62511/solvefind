@@ -1551,6 +1551,12 @@ function renderLedger(d){
   if(!block)return;
   const num=n=>Number(n).toLocaleString('en-US');
   const diff=new Set(d.verifiedAlive.differenceTools||[]);
+  /* Net gap vs demoted count: difference is the net count gap (4), while
+     diff.size is how many named tools are demoted on the app (9) — the two
+     are not the same number, so never render one as the other. */
+  const netDiffHtml=Number.isFinite(d.verifiedAlive.verifiedAliveTrue)
+    ?' (app '+num(d.verifiedAlive.verifiedAliveTrue)+' verified alive on true evidence vs website '+num(d.verifiedAlive.website)+')'
+    :'';
   const dead=d.deadRemoved.entries||[];
   const failed=d.checkedAndFailed.entries||[];
   const failedBlocked=failed.filter(e=>e.state==='blocked');
@@ -1596,7 +1602,7 @@ function renderLedger(d){
     +failedBlocked.map(e=>esc(e.name)).join(', ')+') and <b>'+num(d.checkedAndFailed.dead)+' dead</b> ('
     +failedDead.map(e=>esc(e.name)).join(', ')+', above). Checked '+esc(fmtLedgerDate(d.lastSweepDate))+'.</p>'
     +'<h4>Website vs app — reconciled, not merged</h4>'
-    +'<p class="note">Website: <b>'+num(d.verifiedAlive.website)+' verified</b>. App: <b>'+num(d.verifiedAlive.app)+' verified</b>. The difference is '+num(d.verifiedAlive.difference)+' tools demoted on the app on curl evidence alone — curl hits their bot walls (403, one 202 WAF challenge), while the website&rsquo;s stored evidence is a real browser fetch that returned the live page on '+esc(fmtLedgerDate(d.lastSweepDate))+'. <b>0 of the '+num(d.verifiedAlive.difference)+' is dead</b> — all '+num(d.verifiedAlive.difference)+' are blocked, not dead.'
+    +'<p class="note">Website: <b>'+num(d.verifiedAlive.website)+' verified</b>. App: <b>'+num(d.verifiedAlive.app)+' verified</b>. '+num(diff.size)+' tools are demoted on the app on curl evidence alone — curl hits their bot walls (403, one 202 WAF challenge), while the website&rsquo;s stored evidence is a real browser fetch that returned the live page on '+esc(fmtLedgerDate(d.lastSweepDate))+'. <b>0 of the '+num(diff.size)+' is dead</b> — all '+num(diff.size)+' are blocked, not dead. The net difference between the two counts is '+num(d.verifiedAlive.difference)+netDiffHtml+'.'
     +okHtml
     +' Neither count is silently merged into the other; the methods differ, so the counts differ, and both are stated.</p>'+qualHtml
     +'<h4>Blocked, not dead — '+num(d.blockedNotDead.count)+', each with its check</h4>'
