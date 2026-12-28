@@ -184,7 +184,7 @@
    "runDate": "2026-12-26",
    "runWindowDhaka": "2026-12-26 ~21:34-21:40 +06:00"
   },
-  "summary": "14 tools answer with a bot wall or login gate (401/403/429/202-challenge) and are therefore blocked, NOT dead. 4 are the blocked members of checkedAndFailed above; 10 are members of the 10 still-demoted app tools. The entries array holds 15 items: the 14 blocked plus Wix AI (state ok, included because it was one of the 11 — its app demotion was contradicted by this re-check and reversed by migration 0013). A blocked read leaves the old check date in place so staleness stays visible; only 'broken' (404/410/repeated 5xx after retries) counts as dead."
+  "summary": "14 entries hold blocked reads (401/403/429/202-challenge). 4 are the blocked members of checkedAndFailed above; 9 are members of the 9 still-demoted app tools; the 14th is Remove.bg, blocked on 26 Dec and since confirmed closed (see deadRemoved). The entries array holds 15 items: the 14 blocked plus Wix AI (state ok, included because it was one of the 11 — its app demotion was contradicted by this re-check and reversed by migration 0013). A blocked read leaves the old check date in place so staleness stays visible; only 'broken' (404/410/repeated 5xx after retries) counts as dead."
  },
  "changelog": [
   {
@@ -202,6 +202,10 @@
   {
    "change": "VideoAI (https://videoai.work) demoted as dead on the APP 27 Dec 2026 by the vm-lychee guard-test import — HTTP 500 repeated 5xx after retries (retry-then-dead rule working, not an error). Recorded directly in deadRemoved (demotedOn: app) because imports cannot write the export newlyDead, so the merge script never sees import demotions; dead removed 4 -> 5. No headline numbers changed: ledger headlines update only on a sweepComplete export.",
    "date": "2026-12-27"
+  },
+  {
+   "change": "Ledger reconciliation corrected 28 Dec 2026: the 28 Dec merge moved app verified-alive 723 -> 757 but never recomputed difference, so the file still said 27 (the 27 Dec website-minus-app gap, 750 - 723) while the app home derived net difference 4 (app 754 true evidence vs website 750). difference is now 4; reconciliationSummary.differenceExplained rewritten to the current 9 named divergences (all blocked-not-dead, 0 dead; Remove.bg now dead in deadRemoved); blockedNotDead summary corrected 10 -> 9 still-demoted; appVerified/websiteVerified 723/733 -> 757/750. No catalog data changed; 754 true-evidence headline unchanged.",
+   "date": "2026-12-28"
   }
  ],
  "checkedAndFailed": {
@@ -347,11 +351,11 @@
  "notYetVerifiedBasis": "35,107 unique tools - 750 verified alive = 34,357. These are labelled 'Not yet verified' and are never in a Verified-5.",
  "note": "Evidence + ledger data only. No tool was demoted or promoted by this file. Website and app counts are stated separately and reconciled; they must never be silently merged.",
  "reconciliationSummary": {
-  "appVerified": 723,
+  "appVerified": 757,
   "claudeNote": "Claude is the highest-profile divergence: gone from the app's Excel Verified-5 on curl-403 evidence, kept on the website on the 26 Dec 02:22 browser-fetch that returned its plans/sign-in page. Both are records of their own method; neither proves the other wrong. A fresh browser re-check is the only way to settle it — pending.",
-  "differenceExplained": "10 tools, all named in verifiedAlive.differenceTools. All 10 blocked-not-dead by bot wall (curl 403 / SciSpace 202 / Remove.bg destination 403). 0 dead. (Wix AI, the 11th, was re-promoted on the app by migration 0013 after two-route curl proved it alive.)",
+  "differenceExplained": "9 tools, all named in verifiedAlive.differenceTools. All 9 blocked-not-dead by bot wall (curl 403 / SciSpace 202). 0 dead. (Remove.bg, the 10th of 26 Dec, is now dead — see deadRemoved. Wix AI, the 11th, was re-promoted on the app by migration 0013 after two-route curl proved it alive.) Net difference is 4: app 754 verified alive on true evidence vs website 750.",
   "fiveVsEleven": "The spec's '5 checked-and-failed' (Sora, Freepik AI, LansiAI, YouTube to Chatbot, Excelformularizer) and the '10 app-demoted' are DISJOINT sets — no overlap. Across both surfaces the full failed/blocked picture is 16 tools: 1 dead (Excelformularizer), 14 blocked / login-gated, 1 alive (Wix AI — app demotion contradicted by re-check, re-promoted by migration 0013). The 5 stay exactly as the spec discloses them (4 blocked, 1 dead); the 10 are a separate, app-only demotion whose justification this ledger tests tool by tool.",
-  "websiteVerified": 733
+  "websiteVerified": 750
  },
  "statesLegend": {
   "blocked": "401 / 403 / 429 (bot protection) or a WAF/login challenge page. NOT dead. Re-check from a second route, pace per host; a blocked read leaves the old date in place so staleness is visible.",
@@ -366,7 +370,7 @@
  ],
  "verifiedAlive": {
   "app": 757,
-  "difference": 27,
+  "difference": 4,
   "differenceTools": [
    "Julius AI",
    "Lovable",
@@ -381,6 +385,7 @@
   "reconciliation": "The website keeps 10 of the former 11 verified (733) because its stored evidence for 9 of them is a real browser fetch that returned the live page on 26 Dec 2026 02:22 +06:00 (browser_verified.json). The app demoted all 11 (676 = 687 - 11) via migration 0011 after its live curl re-checks returned bot walls, then re-promoted Wix AI via migration 0013 after two-route curl re-checks returned HTTP 200 with the real homepage (723 = 722 + 1). The two surfaces used different check methods on the same live sites and got different answers: curl is bot-walled, a real browser fetch is not. Neither count is wrong as a record of its own method; the counts differ because the methods differ. This ledger's second-route re-check (26 Dec 2026 ~21:34-21:40 Dhaka) reproduces the app's curl result for 9 of the former 11 (8x 403 Cloudflare 'Just a moment...' challenge, SciSpace 202 AWS WAF challenge, Remove.bg destination 403) and contradicts it for 1 (Wix AI: HTTP 200, 2.7 MB real homepage, on both curl routes) — Wix has since been re-promoted on the app. None of the 10 is dead: all 10 are blocked-not-dead. The app's demotion was a conservative curl-only call, not a death verdict; the website's keep-verified rests on the 02:22 browser-fetch evidence, which this re-check neither confirms nor refutes (curl cannot see past the bot wall). The honest public line is: website 733 verified (9 of them browser-fetch-only among the former 11), app 723 verified (10 demoted on curl evidence, Wix re-promoted on curl-alive evidence), 0 of the 10 dead.",
   "website": 750,
   "reconciliationAddendum20261227": "27 Dec 2026 (tranche 2): website 750, app 723, difference 27 = 9 named divergences (the 10 of 26 Dec minus Remove.bg, now demoted on both surfaces) + 20 tranche-2 tools not yet in the app DB - 2 (Jules, Matrices: website-demoted, still app-active until the app migration lands). The 26 Dec reconciliation string above is the pre-tranche-2 record and is left as written.",
+  "reconciliationAddendum20261228": "28 Dec 2026: app 723 -> 757 via the live-export ledger merge (repo commit 0124bc9); the 20 tranche-2 tools are now in the app DB and Jules/Matrices are now demoted on the app too, so the 27 Dec composition (9 + 20 - 2 = 27) no longer holds. Net difference is now 4 (app 754 true evidence vs website 750); the 9 named divergences are all blocked-not-dead; Remove.bg is dead (deadRemoved). difference is now 4.",
   "verifiedAliveTrue": 754,
   "unearnedAliveCount": 3,
   "aliveDateWithdrawn": [
